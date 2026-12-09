@@ -107,6 +107,29 @@ The old 1.3-prototype prefabs were replaced; `L0StoryOpeningCeremony` was remove
 Fonts: the 1.4 build uses Avenir Next / PingFang SC / Georgia; this project keeps
 the existing Fredoka + ChillRoundGothic (accepted visual deviation).
 
+## Minigame 脚本目录约定
+
+小游戏脚本根目录：`Assets/Deer/Scripts/Hotfix/L0Scripts/Runtime/Minigame/`
+（2026-12-09 由 `Runtime/Arcade/` 重命名并拆分）。
+
+- **框架脚本放根目录**：`L0ArcadeGameBase`、`L0ArcadeScreen`、`L0ArcadeBackdrop`、
+  `L0ArcadeBeatClock`，以及被多个小游戏共用的图元（`L0ProgressLeaf`、`L0RoundedMask`）。
+- **每个小游戏一个子目录**，只放该游戏专属脚本（含其专用图元）：
+
+| 目录 | 脚本 |
+|---|---|
+| `Magic/` | `L0GameMagic`、`L0MagicStageView`、`L0MagicRoundFactory`、`L0MagicLightGraphic` |
+| `Listen/` | `L0GameListen`、`L0BalloonRing`、`L0ConcertRay`、`L0FourPointStar`、`L0SpotlightWash`、`L0Triangle` |
+| `Teddy/` | `L0GameTeddy`、`L0DoorGuide`、`L0EllipseOutline`、`L0RoundedBorder`、`L0TimerRing`、`L0ToyDrag` |
+| `Dessert/` | `L0GameDessert` |
+| `Pairs/` | `L0GamePairs` |
+| `Sequence/` | `L0GameSequence` |
+
+- **新增/导入的小游戏脚本必须新建 `Minigame/<GameName>/` 目录存放**，不要直接堆在
+  `Minigame` 根目录，也不要再新建 `Arcade` 目录。
+- 命名空间保持 `L0Demo`（只移动目录、不改 namespace，避免影响现有引用）。
+- 移动脚本时 `.cs` 与 `.cs.meta` 成对移动，保留 GUID（prefab/scene 引用不丢）。
+
 ## 回灌 client（Export / Port-back）准则
 
 本工程是 `vala_unity_stable/client` 的**并行分支**，不是镜像。回灌前必须先 diff，
@@ -225,6 +248,7 @@ client 侧重建顺序（`Tools/Level 0/V14/`）：
 |---|---|
 | `L0Scripts/Runtime/V14` | `> L0V14KeywordCounterStrip.cs`、`> L0V14NarrationPopup.cs` |
 | `L0Scripts/Editor` | `< L0InteractionTypeExporter.cs` |
+| `L0Scripts/Runtime/Minigame` | client 仍为 `Runtime/Arcade`（本工程已重命名并按游戏拆分） |
 | `Prefabs/Story` | `> L0StoryKeywordCounter.prefab`、`> L0StoryNarrationPopup.prefab`、`> L0StoryOpeningCeremony.prefab` |
 | `Scenes/V14` | `< L0Story1.unity` |
 | `Resources/L0V14` | 完全一致 |
