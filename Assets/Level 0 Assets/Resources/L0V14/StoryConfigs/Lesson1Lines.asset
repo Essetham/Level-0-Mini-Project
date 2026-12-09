@@ -1,0 +1,310 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d265f0e8a9134e438ff4d0e5b7909462, type: 3}
+  m_Name: Lesson1Lines
+  m_EditorClassIdentifier: 
+  storyId: lesson1
+  headerTitleEn: LUNA'S ROOM
+  headerTitleZh: "LUNA \u7684\u623F\u95F4"
+  titleEn: Wake up, Luna!
+  titleZh: "Luna\uFF0C\u8D77\u5E8A\u5566\uFF01"
+  endingEn: Rise and shine!
+  endingZh: "\u65E9\u5B89\uFF0C\u592A\u9633\u51FA\u6765\u5566\uFF01"
+  lines:
+  - beatId: wake-opening
+    en: Good morning!
+    zh: "\u65E9\u4E0A\u597D\uFF01"
+    audioEn: en_wake-opening.mp3
+    audioZh: zh_wake-opening.mp3
+    speaker: narrator
+  - beatId: wake-meet-luna
+    en: This is Luna.
+    zh: "\u8FD9\u662F Luna\u3002"
+    audioEn: en_wake-meet-luna.mp3
+    audioZh: zh_wake-meet-luna.mp3
+    speaker: narrator
+  - beatId: wake-sleeping
+    en: Luna is sleeping.
+    zh: "Luna \u5728\u7761\u89C9\u3002"
+    audioEn: en_wake-sleeping.mp3
+    audioZh: zh_wake-sleeping.mp3
+    speaker: narrator
+  - beatId: wake-bear-sleeping
+    en: Bear is sleeping, too.
+    zh: "\u5C0F\u718A\u4E5F\u5728\u7761\u89C9\u3002"
+    audioEn: en_wake-bear-sleeping.mp3
+    audioZh: zh_wake-bear-sleeping.mp3
+    speaker: narrator
+  - beatId: sleep
+    en: Which picture shows Luna sleeping?
+    zh: "\u54EA\u5F20\u56FE\u91CC\u7684 Luna \u5728\u7761\u89C9\uFF1F"
+    audioEn: en_wake-sleep-picture.mp3
+    audioZh: zh_wake-sleep-picture.mp3
+    speaker: 
+  - beatId: wake-curtain
+    en: Where is the sun?
+    zh: "\u592A\u9633\u5728\u54EA\u513F\uFF1F"
+    audioEn: en_wake-curtain.mp3
+    audioZh: zh_wake-curtain.mp3
+    speaker: narrator
+  - beatId: wake-tap-curtain
+    en: Can you let the sun in?
+    zh: "\u80FD\u8BA9\u592A\u9633\u8FDB\u6765\u5417\uFF1F"
+    audioEn: en_wake-tap-curtain.mp3
+    audioZh: zh_wake-tap-curtain.mp3
+    speaker: narrator
+  - beatId: wake-tap-curtain
+    en: Can you let the sun in?
+    zh: "\u80FD\u8BA9\u592A\u9633\u8FDB\u6765\u5417\uFF1F"
+    audioEn: en_wake-tap-curtain.mp3
+    audioZh: zh_wake-tap-curtain.mp3
+    speaker: 
+  - beatId: wake-sun
+    en: There is the sun!
+    zh: "\u592A\u9633\u51FA\u6765\u5566\uFF01"
+    audioEn: en_wake-sun.mp3
+    audioZh: zh_wake-sun.mp3
+    speaker: narrator
+  - beatId: wake-sun-bright
+    en: The sun is bright.
+    zh: "\u592A\u9633\u4EAE\u4EAE\u7684\u3002"
+    audioEn: en_wake-sun-bright.mp3
+    audioZh: zh_wake-sun-bright.mp3
+    speaker: narrator
+  - beatId: sun
+    en: "Which one is \u201Csun\u201D?"
+    zh: "\u54EA\u4E00\u4E2A\u662F\u592A\u9633\uFF1F"
+    audioEn: en_wake-sun-picture.mp3
+    audioZh: zh_wake-sun-picture.mp3
+    speaker: 
+  - beatId: wake-sun-up
+    en: The sun is up.
+    zh: "\u592A\u9633\u5347\u8D77\u6765\u4E86\u3002"
+    audioEn: en_wake-sun-up.mp3
+    audioZh: zh_wake-sun-up.mp3
+    speaker: narrator
+  - beatId: wake-sun-still
+    en: Luna is still sleeping.
+    zh: "Luna \u8FD8\u5728\u7761\u89C9\u3002"
+    audioEn: en_wake-sun-still.mp3
+    audioZh: zh_wake-sun-still.mp3
+    speaker: narrator
+  - beatId: wake-tap-toy
+    en: Can you help Toy?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u4EBA\u5417\uFF1F"
+    audioEn: en_wake-tap-toy.mp3
+    audioZh: zh_wake-tap-toy.mp3
+    speaker: narrator
+  - beatId: wake-tap-toy
+    en: Can you help Toy?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u4EBA\u5417\uFF1F"
+    audioEn: en_wake-tap-toy.mp3
+    audioZh: zh_wake-tap-toy.mp3
+    speaker: 
+  - beatId: wake-toy-call
+    en: Wake up, Bear!
+    zh: Wake up, Bear!
+    audioEn: en_wake-toy-call.mp3
+    audioZh: zh_wake-toy-call.mp3
+    speaker: toy
+  - beatId: wake-bear-up
+    en: Bear is up!
+    zh: "\u5C0F\u718A\u8D77\u6765\u5566\uFF01"
+    audioEn: en_wake-bear-up.mp3
+    audioZh: zh_wake-bear-up.mp3
+    speaker: narrator
+  - beatId: bear-choice
+    en: Which picture shows Bear?
+    zh: "\u54EA\u5F20\u56FE\u91CC\u662F\u5C0F\u718A\uFF1F"
+    audioEn: en_wake-bear-picture.mp3
+    audioZh: zh_wake-bear-picture.mp3
+    speaker: 
+  - beatId: wake-tap-bear
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_wake-tap-bear.mp3
+    audioZh: zh_wake-tap-bear.mp3
+    speaker: narrator
+  - beatId: wake-tap-bear
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_wake-tap-bear.mp3
+    audioZh: zh_wake-tap-bear.mp3
+    speaker: 
+  - beatId: wake-bear-call
+    en: Wake up, Bird!
+    zh: Wake up, Bird!
+    audioEn: en_wake-bear-call.mp3
+    audioZh: zh_wake-bear-call.mp3
+    speaker: bear
+  - beatId: wake-bird-up
+    en: Bird is up!
+    zh: "\u5C0F\u9E1F\u8D77\u6765\u5566\uFF01"
+    audioEn: en_wake-bird-up.mp3
+    audioZh: zh_wake-bird-up.mp3
+    speaker: narrator
+  - beatId: wake-try-luna
+    en: Can they wake up Luna?
+    zh: "\u5B83\u4EEC\u80FD\u53EB\u9192 Luna \u5417\uFF1F"
+    audioEn: en_wake-try-luna.mp3
+    audioZh: zh_wake-try-luna.mp3
+    speaker: narrator
+  - beatId: wake-toy-calls-luna
+    en: Wake up, Luna!
+    zh: Wake up, Luna!
+    audioEn: en_wake-toy-calls-luna.mp3
+    audioZh: zh_wake-toy-calls-luna.mp3
+    speaker: toy
+  - beatId: wake-bear-calls-luna
+    en: Wake up, Luna!
+    zh: Wake up, Luna!
+    audioEn: en_wake-bear-calls-luna.mp3
+    audioZh: zh_wake-bear-calls-luna.mp3
+    speaker: bear
+  - beatId: wake-rolled-away
+    en: Luna is still sleeping.
+    zh: "Luna \u8FD8\u5728\u7761\u89C9\u3002"
+    audioEn: en_wake-rolled-away.mp3
+    audioZh: zh_wake-rolled-away.mp3
+    speaker: narrator
+  - beatId: wake-bear-again
+    en: Try again, Bear.
+    zh: "\u5C0F\u718A\uFF0C\u518D\u8BD5\u4E00\u6B21\u5427\u3002"
+    audioEn: en_wake-bear-again.mp3
+    audioZh: zh_wake-bear-again.mp3
+    speaker: narrator
+  - beatId: wake-tap-bear
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_wake-tap-bear.mp3
+    audioZh: zh_wake-tap-bear.mp3
+    speaker: narrator
+  - beatId: wake-tap-bear
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_wake-tap-bear.mp3
+    audioZh: zh_wake-tap-bear.mp3
+    speaker: 
+  - beatId: wake-bear-asks-luna
+    en: Please wake up, Luna.
+    zh: Please wake up, Luna.
+    audioEn: en_wake-bear-asks-luna.mp3
+    audioZh: zh_wake-bear-asks-luna.mp3
+    speaker: bear
+  - beatId: wake-luna-hiding
+    en: Where is Luna?
+    zh: "Luna \u5728\u54EA\u513F\u5462\uFF1F"
+    audioEn: en_wake-luna-hiding.mp3
+    audioZh: zh_wake-luna-hiding.mp3
+    speaker: narrator
+  - beatId: wake-stumped
+    en: The toys need help.
+    zh: "\u73A9\u5177\u4EEC\u9700\u8981\u5E2E\u5FD9\u3002"
+    audioEn: en_wake-stumped.mp3
+    audioZh: zh_wake-stumped.mp3
+    speaker: narrator
+  - beatId: wake-handoff
+    en: Help Luna wake up.
+    zh: "\u5E2E Luna \u8D77\u5E8A\u5427\u3002"
+    audioEn: en_wake-handoff.mp3
+    audioZh: zh_wake-handoff.mp3
+    speaker: narrator
+  - beatId: wake-toy-needs-you
+    en: Can you help the toys?
+    zh: "\u4F60\u80FD\u5E2E\u5E2E\u73A9\u5177\u4EEC\u5417\uFF1F"
+    audioEn: en_wake-toy-needs-you.mp3
+    audioZh: zh_wake-toy-needs-you.mp3
+    speaker: narrator
+  - beatId: wake-bear-magic-words
+    en: Use your magic words!
+    zh: "\u7528\u4F60\u7684\u9B54\u6CD5\u5492\u8BED\u5427\uFF01"
+    audioEn: en_wake-bear-magic-words.mp3
+    audioZh: zh_wake-bear-magic-words.mp3
+    speaker: narrator
+  - beatId: wake-voice-magic
+    en: Your voice has magic.
+    zh: "\u4F60\u7684\u58F0\u97F3\u6709\u9B54\u6CD5\u3002"
+    audioEn: en_wake-voice-magic.mp3
+    audioZh: zh_wake-voice-magic.mp3
+    speaker: narrator
+  - beatId: wake-say-with-me
+    en: Can you say it with me?
+    zh: "\u4F60\u80FD\u8DDF\u6211\u4E00\u8D77\u8BF4\u5417\uFF1F"
+    audioEn: en_wake-say-with-me.mp3
+    audioZh: zh_wake-say-with-me.mp3
+    speaker: narrator
+  - beatId: wake-model
+    en: Wake up!
+    zh: Wake up!
+    audioEn: en_wake-model.mp3
+    audioZh: zh_wake-model.mp3
+    speaker: narrator
+  - beatId: wake-say-with-me
+    en: Wake up!
+    zh: Wake up!
+    audioEn: en_wake-model.mp3
+    audioZh: zh_wake-model.mp3
+    speaker: 
+  - beatId: wake-try-again
+    en: Luna heard you!
+    zh: "Luna \u542C\u89C1\u4F60\u5566\uFF01"
+    audioEn: en_wake-try-again.mp3
+    audioZh: zh_wake-try-again.mp3
+    speaker: narrator
+  - beatId: wake-again
+    en: Can you say it again?
+    zh: "\u4F60\u80FD\u518D\u8BF4\u4E00\u6B21\u5417\uFF1F"
+    audioEn: en_wake-again.mp3
+    audioZh: zh_wake-again.mp3
+    speaker: narrator
+  - beatId: wake-again
+    en: Wake up!
+    zh: Wake up!
+    audioEn: en_wake-model.mp3
+    audioZh: zh_wake-model.mp3
+    speaker: 
+  - beatId: wake-luna-sits
+    en: Luna is sitting up!
+    zh: "Luna \u5750\u8D77\u6765\u5566\uFF01"
+    audioEn: en_wake-luna-sits.mp3
+    audioZh: zh_wake-luna-sits.mp3
+    speaker: narrator
+  - beatId: wake-one-more
+    en: Can you call to Luna one more time?
+    zh: "\u4F60\u80FD\u518D\u53EB Luna \u4E00\u6B21\u5417\uFF1F"
+    audioEn: en_wake-one-more.mp3
+    audioZh: zh_wake-one-more.mp3
+    speaker: narrator
+  - beatId: wake-one-more
+    en: Wake up!
+    zh: Wake up!
+    audioEn: en_wake-model.mp3
+    audioZh: zh_wake-model.mp3
+    speaker: 
+  - beatId: wake-luna-up
+    en: Luna is up!
+    zh: "Luna \u8D77\u5E8A\u5566\uFF01"
+    audioEn: en_wake-luna-up.mp3
+    audioZh: zh_wake-luna-up.mp3
+    speaker: narrator
+  - beatId: wake-success
+    en: You did it!
+    zh: "\u4F60\u53EB\u9192\u5979\u5566\uFF01"
+    audioEn: en_wake-success.mp3
+    audioZh: zh_wake-success.mp3
+    speaker: narrator
+  - beatId: wake-good-morning
+    en: Good morning, Luna!
+    zh: Good morning, Luna!
+    audioEn: en_wake-good-morning.mp3
+    audioZh: zh_wake-good-morning.mp3
+    speaker: bear

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a70d71c8fc0ffa4f93011ff70870eb3, type: 3}
+  m_Name: L0AnimatorLibrary
+  m_EditorClassIdentifier: 
+  posterDrift: {fileID: 9100000, guid: b281889d35d1bf543a19cc32927af59d, type: 2}
+  goWiggle: {fileID: 9100000, guid: a522766f4fea6634dae274c46b3daa17, type: 2}
+  tileCurrent: {fileID: 9100000, guid: 5ed5de79a30dabe4dbe032e75407a9ca, type: 2}
+  pouchBreathe: {fileID: 9100000, guid: bfee7c407ebc2244e8b1114311af67a8, type: 2}
+  newBadgePulse: {fileID: 9100000, guid: b4a3edabb561e3d4bba95da97ff6eae8, type: 2}
+  starTwinkle: {fileID: 9100000, guid: 7898bfc1813301d45830ab9d6fb6bb37, type: 2}

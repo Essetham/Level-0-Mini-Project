@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="tp-contact-art" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <g class="tp-in-mark" fill="none" stroke="#ffdd9a" stroke-width="3.5" stroke-linecap="round" opacity="0">
+      <path d="m145 246-9-8m6 17-13 1m21-12 2-10"></path>
+    </g>
+    <g class="tp-out-dust" fill="#ffeed4" stroke="#ba8865" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M294 360q-10-2-6-8 3-5 10-1-2-8 5-9 6 0 8 8 9 0 8 6-1 5-25 4Z"></path>
+      <path d="M329 367q-9-3-6-8 3-7 13-4-1-8 7-9 8-1 8 8 9-3 14 3 4 7-9 9Z"></path>
+      <path d="M365 375q-11-4-7-10 4-6 13-2-1-11 9-11 7 0 9 8 9-2 14 5 2 7-10 9Z"></path>
+    </g>
+    <g class="tp-on-mark" fill="none" stroke="#fff0b7" stroke-width="5" stroke-linecap="round" opacity="0">
+      <path d="m691 230-16-11m10 21-22 1m105-12 17-12m-10 23 23 1"></path>
+    </g>
+    <g class="tp-under-mark" fill="none" stroke="#ffffdc" stroke-linecap="round" opacity="0">
+      <path d="M615 365q60-2 127-1" stroke-width="4"></path>
+      <path d="M631 375q54-3 96-2m-95 9 56-1" stroke-width="2.6"></path>
+    </g>
+  </svg>

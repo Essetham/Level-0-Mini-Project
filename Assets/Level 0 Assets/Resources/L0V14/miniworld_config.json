@@ -1,0 +1,896 @@
+{
+  "version": "1.4-miniworld",
+  "total": 24,
+  "milestoneFirst": 12,
+  "milestoneFinal": 24,
+  "words": [
+    {
+      "word": "open",
+      "anchor": "curtains",
+      "titleEn": "open",
+      "titleZh": "打开",
+      "ipa": "/ˈoʊpən/",
+      "hintEn": "Find the word by the curtains.",
+      "hintZh": "去窗帘旁边找找这个词。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "open",
+          "labelEn": "open",
+          "labelZh": "打开",
+          "artKey": "word.open"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 260,
+      "roomY": 235,
+      "audioEn": "en_word-open.mp3",
+      "artKey": "word.open"
+    },
+    {
+      "word": "close",
+      "anchor": "curtains",
+      "titleEn": "close",
+      "titleZh": "关上",
+      "ipa": "/kloʊz/",
+      "hintEn": "Look near the curtains.",
+      "hintZh": "看看窗帘附近。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "close",
+          "labelEn": "close",
+          "labelZh": "关上",
+          "artKey": "word.close"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 330,
+      "roomY": 245,
+      "audioEn": "en_word-close.mp3",
+      "artKey": "word.close"
+    },
+    {
+      "word": "listen",
+      "anchor": "lamp",
+      "titleEn": "listen",
+      "titleZh": "听",
+      "ipa": "/ˈlɪsən/",
+      "hintEn": "The lamp likes quiet listening.",
+      "hintZh": "台灯喜欢安静聆听。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "listen",
+          "labelEn": "listen",
+          "labelZh": "听",
+          "artKey": "word.listen"
+        },
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 720,
+      "roomY": 320,
+      "audioEn": "en_word-listen.mp3",
+      "artKey": "word.listen"
+    },
+    {
+      "word": "run",
+      "anchor": "rug",
+      "titleEn": "run",
+      "titleZh": "跑",
+      "ipa": "/rʌn/",
+      "hintEn": "Something fast is on the rug.",
+      "hintZh": "地毯上有跑得很快的东西。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "run",
+          "labelEn": "run",
+          "labelZh": "跑",
+          "artKey": "word.run"
+        },
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 430,
+      "roomY": 500,
+      "audioEn": "en_word-run.mp3",
+      "artKey": "word.run"
+    },
+    {
+      "word": "ball",
+      "anchor": "ball",
+      "titleEn": "ball",
+      "titleZh": "球",
+      "ipa": "/bɔːl/",
+      "hintEn": "A round toy is near the rug.",
+      "hintZh": "地毯旁边有个圆圆的玩具。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "ball",
+          "labelEn": "ball",
+          "labelZh": "球",
+          "artKey": "word.ball"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 500,
+      "roomY": 480,
+      "audioEn": "en_word-ball.mp3",
+      "artKey": "word.ball"
+    },
+    {
+      "word": "puppy",
+      "anchor": "puppy",
+      "titleEn": "puppy",
+      "titleZh": "小狗",
+      "ipa": "/ˈpʌpi/",
+      "hintEn": "A little friend is waiting on the floor.",
+      "hintZh": "一个小伙伴在地板上等你。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "puppy",
+          "labelEn": "puppy",
+          "labelZh": "小狗",
+          "artKey": "word.puppy"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 610,
+      "roomY": 470,
+      "audioEn": "en_word-puppy.mp3",
+      "artKey": "word.puppy"
+    },
+    {
+      "word": "moon",
+      "anchor": "window",
+      "titleEn": "moon",
+      "titleZh": "月亮",
+      "ipa": "/muːn/",
+      "hintEn": "Look through the window at night.",
+      "hintZh": "看看窗外夜晚的月亮。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "ball",
+          "labelEn": "ball",
+          "labelZh": "球",
+          "artKey": "word.ball"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 520,
+      "roomY": 205,
+      "audioEn": "en_word-moon.mp3",
+      "artKey": "word.moon"
+    },
+    {
+      "word": "sleep",
+      "anchor": "bed",
+      "titleEn": "sleep",
+      "titleZh": "睡觉",
+      "ipa": "/sliːp/",
+      "hintEn": "The bed is ready for a nap.",
+      "hintZh": "小床准备好睡觉啦。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "sleep",
+          "labelEn": "sleep",
+          "labelZh": "睡觉",
+          "artKey": "word.sleep"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 680,
+      "roomY": 370,
+      "audioEn": "en_word-sleep.mp3",
+      "artKey": "word.sleep"
+    },
+    {
+      "word": "bear",
+      "anchor": "bear",
+      "titleEn": "bear",
+      "titleZh": "熊",
+      "ipa": "/ber/",
+      "hintEn": "A soft friend is sitting near the bed.",
+      "hintZh": "床边坐着一个软软的朋友。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "bear",
+          "labelEn": "bear",
+          "labelZh": "熊",
+          "artKey": "word.bear"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 640,
+      "roomY": 430,
+      "audioEn": "en_word-bear.mp3",
+      "artKey": "word.bear"
+    },
+    {
+      "word": "walk",
+      "anchor": "rug",
+      "titleEn": "walk",
+      "titleZh": "走",
+      "ipa": "/wɔːk/",
+      "hintEn": "Tiny steps cross the rug.",
+      "hintZh": "小脚步走过地毯。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "walk",
+          "labelEn": "walk",
+          "labelZh": "走",
+          "artKey": "word.walk"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 400,
+      "roomY": 545,
+      "audioEn": "en_word-walk.mp3",
+      "artKey": "word.walk"
+    },
+    {
+      "word": "round",
+      "anchor": "table",
+      "titleEn": "round",
+      "titleZh": "圆的",
+      "ipa": "/raʊnd/",
+      "hintEn": "Find a round shape by the table.",
+      "hintZh": "在桌子附近找一个圆形。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "round",
+          "labelEn": "round",
+          "labelZh": "圆的",
+          "artKey": "word.round"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 535,
+      "roomY": 390,
+      "audioEn": "en_word-round.mp3",
+      "artKey": "word.round"
+    },
+    {
+      "word": "in",
+      "anchor": "tent",
+      "titleEn": "in",
+      "titleZh": "在里面",
+      "ipa": "/ɪn/",
+      "hintEn": "Peek inside the little tent.",
+      "hintZh": "往小帐篷里面看看。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "in",
+          "labelEn": "in",
+          "labelZh": "在里面",
+          "artKey": "word.in"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 310,
+      "roomY": 380,
+      "audioEn": "en_word-in.mp3",
+      "artKey": "word.in"
+    },
+    {
+      "word": "bird",
+      "anchor": "bird",
+      "titleEn": "bird",
+      "titleZh": "鸟",
+      "ipa": "/bɝːd/",
+      "hintEn": "A bird is singing by the window.",
+      "hintZh": "小鸟正在窗边唱歌。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "bird",
+          "labelEn": "bird",
+          "labelZh": "鸟",
+          "artKey": "word.bird"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 570,
+      "roomY": 250,
+      "audioEn": "en_word-bird.mp3",
+      "artKey": "word.bird"
+    },
+    {
+      "word": "sit",
+      "anchor": "chair",
+      "titleEn": "sit",
+      "titleZh": "坐下",
+      "ipa": "/sɪt/",
+      "hintEn": "The chair is waiting for someone to sit.",
+      "hintZh": "椅子在等人坐下。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sit",
+          "labelEn": "sit",
+          "labelZh": "坐下",
+          "artKey": "word.sit"
+        },
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 310,
+      "roomY": 450,
+      "audioEn": "en_word-sit.mp3",
+      "artKey": "word.sit"
+    },
+    {
+      "word": "stand",
+      "anchor": "floor",
+      "titleEn": "stand",
+      "titleZh": "站起来",
+      "ipa": "/stænd/",
+      "hintEn": "Look for a tall shape near the rug.",
+      "hintZh": "找地毯旁边高高的形状。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "stand",
+          "labelEn": "stand",
+          "labelZh": "站起来",
+          "artKey": "word.stand"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 450,
+      "roomY": 430,
+      "audioEn": "en_word-stand.mp3",
+      "artKey": "word.stand"
+    },
+    {
+      "word": "out",
+      "anchor": "tent",
+      "titleEn": "out",
+      "titleZh": "出来",
+      "ipa": "/aʊt/",
+      "hintEn": "The tent flap points outside.",
+      "hintZh": "帐篷口指向外面。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "out",
+          "labelEn": "out",
+          "labelZh": "出来",
+          "artKey": "word.out"
+        },
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 350,
+      "roomY": 420,
+      "audioEn": "en_word-out.mp3",
+      "artKey": "word.out"
+    },
+    {
+      "word": "sun",
+      "anchor": "sun",
+      "titleEn": "sun",
+      "titleZh": "太阳",
+      "ipa": "/sʌn/",
+      "hintEn": "The sun shines in the corner.",
+      "hintZh": "太阳在角落里发光。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "ball",
+          "labelEn": "ball",
+          "labelZh": "球",
+          "artKey": "word.ball"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 250,
+      "roomY": 185,
+      "audioEn": "en_word-sun.mp3",
+      "artKey": "word.sun"
+    },
+    {
+      "word": "wake-up",
+      "anchor": "bed",
+      "titleEn": "wake-up",
+      "titleZh": "起床啦！",
+      "ipa": "/weɪk ʌp/",
+      "hintEn": "Morning begins beside the bed.",
+      "hintZh": "早晨从床边开始。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "wake-up",
+          "labelEn": "wake-up",
+          "labelZh": "起床啦！",
+          "artKey": "word.wake-up"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 650,
+      "roomY": 320,
+      "audioEn": "en_word-wake-up.mp3",
+      "artKey": "word.wake-up"
+    },
+    {
+      "word": "good-night",
+      "anchor": "moon",
+      "titleEn": "good-night",
+      "titleZh": "晚安！",
+      "ipa": "/ɡʊd naɪt/",
+      "hintEn": "Moonlight says good night.",
+      "hintZh": "月光在说晚安。",
+      "promptEn": "Listen and tap the matching action.",
+      "promptZh": "听一听，点一点匹配的动作。",
+      "challengeKind": "action",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "good-night",
+          "labelEn": "good-night",
+          "labelZh": "晚安！",
+          "artKey": "word.good-night"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 550,
+      "roomY": 240,
+      "audioEn": "en_word-good-night.mp3",
+      "artKey": "word.good-night"
+    },
+    {
+      "word": "big",
+      "anchor": "bed",
+      "titleEn": "big",
+      "titleZh": "大",
+      "ipa": "/bɪɡ/",
+      "hintEn": "The biggest shape is near the bed.",
+      "hintZh": "最大的形状在床附近。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "big",
+          "labelEn": "big",
+          "labelZh": "大",
+          "artKey": "word.big"
+        },
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 0,
+      "roomX": 700,
+      "roomY": 440,
+      "audioEn": "en_word-big.mp3",
+      "artKey": "word.big"
+    },
+    {
+      "word": "small",
+      "anchor": "pillow",
+      "titleEn": "small",
+      "titleZh": "小",
+      "ipa": "/smɔːl/",
+      "hintEn": "A tiny thing rests on the pillow.",
+      "hintZh": "一个小东西靠在枕头上。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "small",
+          "labelEn": "small",
+          "labelZh": "小",
+          "artKey": "word.small"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 720,
+      "roomY": 390,
+      "audioEn": "en_word-small.mp3",
+      "artKey": "word.small"
+    },
+    {
+      "word": "book",
+      "anchor": "book",
+      "titleEn": "book",
+      "titleZh": "书",
+      "ipa": "/bʊk/",
+      "hintEn": "A story waits near the shelf.",
+      "hintZh": "书架旁有一本故事书。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "book",
+          "labelEn": "book",
+          "labelZh": "书",
+          "artKey": "word.book"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        }
+      ],
+      "correctIndex": 1,
+      "roomX": 590,
+      "roomY": 330,
+      "audioEn": "en_word-book.mp3",
+      "artKey": "word.book"
+    },
+    {
+      "word": "on",
+      "anchor": "desk",
+      "titleEn": "on",
+      "titleZh": "在上面",
+      "ipa": "/ɑːn/",
+      "hintEn": "Something is on top of the desk.",
+      "hintZh": "有东西在桌子上面。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "on",
+          "labelEn": "on",
+          "labelZh": "在上面",
+          "artKey": "word.on"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 610,
+      "roomY": 290,
+      "audioEn": "en_word-on.mp3",
+      "artKey": "word.on"
+    },
+    {
+      "word": "under",
+      "anchor": "rug",
+      "titleEn": "under",
+      "titleZh": "在下面",
+      "ipa": "/ˈʌndər/",
+      "hintEn": "Something hides under the rug.",
+      "hintZh": "有东西藏在地毯下面。",
+      "promptEn": "Which card matches the word?",
+      "promptZh": "哪张卡片和这个词相匹配？",
+      "challengeKind": "choice",
+      "options": [
+        {
+          "word": "sun",
+          "labelEn": "sun",
+          "labelZh": "太阳",
+          "artKey": "word.sun"
+        },
+        {
+          "word": "moon",
+          "labelEn": "moon",
+          "labelZh": "月亮",
+          "artKey": "word.moon"
+        },
+        {
+          "word": "under",
+          "labelEn": "under",
+          "labelZh": "在下面",
+          "artKey": "word.under"
+        }
+      ],
+      "correctIndex": 2,
+      "roomX": 470,
+      "roomY": 530,
+      "audioEn": "en_word-under.mp3",
+      "artKey": "word.under"
+    }
+  ]
+}

@@ -1,0 +1,4735 @@
+{
+ "version": "1.4",
+ "lesson1": {
+  "id": "lesson1",
+  "words": [
+   "sleep",
+   "sun",
+   "bear",
+   "wake-up"
+  ],
+  "endingArt": "sun",
+  "bgm": "bgm_lesson1.mp3",
+  "beats": [
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-morning",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-opening",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-luna",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-meet-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-luna",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-sleeping",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sleepers",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-bear-sleeping",
+    "kind": "line",
+    "words": [
+     "bear",
+     "sleep"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sleepers",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "sleep",
+    "kind": "choose",
+    "target": "sleep",
+    "mode": "picture",
+    "answer": "sleep",
+    "correctId": "wake-sleep-found",
+    "choices": [
+     {
+      "id": "awake",
+      "art": "awake"
+     },
+     {
+      "id": "sleep",
+      "art": "sleep"
+     }
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-window",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-curtain",
+    "kind": "line",
+    "words": [
+     "sun"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-window",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-tap-curtain",
+    "kind": "line",
+    "words": [
+     "sun"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-window",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-tap-curtain",
+    "kind": "click",
+    "target": "curtain"
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sun-focus",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-sun",
+    "kind": "line",
+    "words": [
+     "sun"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sun-focus",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-sun-bright",
+    "kind": "line",
+    "words": [
+     "sun"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sun-focus",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "sun",
+    "kind": "choose",
+    "target": "sun",
+    "mode": "text-to-picture",
+    "answer": "sun",
+    "correctId": "wake-sun-found",
+    "choices": [
+     {
+      "id": "sun",
+      "art": "sun"
+     },
+     {
+      "id": "moon",
+      "art": "moon"
+     }
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sun-stretch",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-sun-up",
+    "kind": "line",
+    "words": [
+     "sun"
+    ]
+   },
+   {
+    "act": "wake-act-1",
+    "actTitleEn": "Morning in Luna’s Room",
+    "actTitleZh": "Luna 房间的早晨",
+    "scene": "wake-sun-stretch",
+    "sceneTitle": "Morning in Luna’s Room",
+    "sceneTitleZh": "Luna 房间的早晨",
+    "id": "wake-sun-still",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-toy",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-toy",
+    "kind": "click",
+    "target": "toy"
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-toy-call",
+    "kind": "line",
+    "words": [
+     "bear"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bear-up",
+    "kind": "line",
+    "words": [
+     "bear"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "bear-choice",
+    "kind": "choose",
+    "target": "bear-choice",
+    "mode": "picture",
+    "answer": "bear",
+    "correctId": "wake-bear-found",
+    "choices": [
+     {
+      "id": "toy",
+      "art": "morning-toy"
+     },
+     {
+      "id": "bear",
+      "art": "bear-awake"
+     }
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-bear",
+    "kind": "line",
+    "words": [
+     "bear"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toy-bear",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-bear",
+    "kind": "click",
+    "target": "bear"
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-bear-bird",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bear-call",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-bear-bird",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bird-up",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-bedside",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-try-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-toy-calls-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bear-calls-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-rolled-away",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bear-again",
+    "kind": "line",
+    "words": [
+     "bear"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-bear",
+    "kind": "line",
+    "words": [
+     "bear"
+    ]
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-toys-try",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-tap-bear",
+    "kind": "click",
+    "target": "bear"
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-luna-hides",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-bear-asks-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-2",
+    "actTitleEn": "The Toys Try",
+    "actTitleZh": "玩具们先试一试",
+    "scene": "wake-luna-hides",
+    "sceneTitle": "The Toys Try",
+    "sceneTitleZh": "玩具们先试一试",
+    "id": "wake-luna-hiding",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-toys-stumped",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-stumped",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-toys-stumped",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-handoff",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-toy-needs-you",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-bear-magic-words",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-voice-magic",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-say-with-me",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-model",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-player-turn",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-say-with-me",
+    "kind": "speak",
+    "target": "wake-up",
+    "mode": "",
+    "art": "sleep",
+    "promptId": "wake-say-with-me"
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-bedside",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-try-again",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-bedside",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-again",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-bedside",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-again",
+    "kind": "speak",
+    "target": "wake-up",
+    "mode": "text-to-speech",
+    "art": "sleep",
+    "promptId": "wake-again"
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-response-two",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-luna-sits",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-response-two",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-one-more",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-response-two",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-one-more",
+    "kind": "speak",
+    "target": "wake-up",
+    "mode": "",
+    "art": "awake",
+    "promptId": "wake-one-more"
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-finale",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-luna-up",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-finale",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-success",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "wake-act-3",
+    "actTitleEn": "Can You Wake Luna?",
+    "actTitleZh": "轮到你叫 Luna 起床啦",
+    "scene": "wake-finale",
+    "sceneTitle": "Can You Wake Luna?",
+    "sceneTitleZh": "轮到你叫 Luna 起床啦",
+    "id": "wake-good-morning",
+    "kind": "line",
+    "words": []
+   }
+  ]
+ },
+ "lesson2": {
+  "id": "lesson2",
+  "words": [
+   "ball",
+   "puppy",
+   "walk",
+   "run"
+  ],
+  "endingArt": "puppy",
+  "bgm": "bgm_lesson1.mp3",
+  "beats": [
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-opening",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-luna-up",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-opening",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-what-to-do",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-opening",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-new-toy",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "dog",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-meet-puppy",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "dog",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-puppy-wants-play",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "dog",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-friends",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "bear",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-there",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "bear",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-hello-puppy",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "ball",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-ball",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-ball-focus",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-ball-bounces",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-1",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-ball-focus",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-ball-check",
+    "kind": "choose",
+    "target": "relay-ball-check",
+    "mode": "audio-to-text",
+    "answer": "ball",
+    "correctId": "relay-found-ball",
+    "choices": [
+     {
+      "id": "book"
+     },
+     {
+      "id": "ball"
+     }
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-walk",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-toy-walks",
+    "kind": "line",
+    "words": [
+     "walk"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-walk",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-can-walk",
+    "kind": "line",
+    "words": [
+     "walk"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-walk",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-walk-to-ball",
+    "kind": "line",
+    "words": [
+     "walk",
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-walk",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-walk-check",
+    "kind": "choose",
+    "target": "relay-walk-check",
+    "mode": "picture",
+    "answer": "walk",
+    "correctId": "relay-walk-correct",
+    "choices": [
+     {
+      "id": "walk",
+      "art": "walk"
+     },
+     {
+      "id": "run",
+      "art": "run"
+     }
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-toy-back",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-walks-back",
+    "kind": "line",
+    "words": [
+     "walk"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-run",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-can-run",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-run",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-toy-runs",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-run",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-too-far",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-demo-run",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-run-check",
+    "kind": "choose",
+    "target": "relay-run-check",
+    "mode": "text-to-picture",
+    "answer": "run",
+    "correctId": "relay-run-correct",
+    "choices": [
+     {
+      "id": "walk",
+      "art": "walk"
+     },
+     {
+      "id": "run",
+      "art": "run"
+     }
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "dog",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-dog-can-run",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-dog-practice",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-dog-runs",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "pair",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-practice-question",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "pair",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-practice-run",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "pair",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-practice-question",
+    "kind": "speak",
+    "target": "relay-run-practice",
+    "mode": "",
+    "art": "day-puppy-run",
+    "promptId": "relay-practice-question"
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-dog-rehearsal",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-practice-result",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "bear",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-shows",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "bear",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-shows",
+    "kind": "click",
+    "target": "bear"
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-bear-practice",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-can-stop",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-bear-practice",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-stops",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-2",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-bear-practice",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-roll-back",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-come-here",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-play",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-play-goal",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-toy-ready",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-help-luna",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-walk",
+    "kind": "line",
+    "words": [
+     "walk"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-lead",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-help-luna",
+    "kind": "speak",
+    "target": "relay-walk",
+    "mode": "",
+    "art": "walk",
+    "promptId": "relay-help-luna"
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-pass",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-walk-command",
+    "kind": "line",
+    "words": [
+     "walk",
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-pass",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-stop-by-ball",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-pass",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-kick-ball",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-player-turn",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-ball-stopped",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "dog",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-dog-ready",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "pair",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-your-turn",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "pair",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-run-prompt",
+    "kind": "speak",
+    "target": "relay-run",
+    "mode": "picture-to-speech",
+    "art": "day-puppy-run",
+    "promptId": "relay-run-prompt"
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "overview",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-go-dog",
+    "kind": "line",
+    "words": [
+     "run"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "overview",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-roll-to-bear",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "bear",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-bear-gets",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-bear-return",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-back-to-luna",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-bear-return",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-luna-catches",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-luna-play",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-tease-puppy",
+    "kind": "line",
+    "words": [
+     "ball"
+    ]
+   },
+   {
+    "act": "relay-act-3",
+    "actTitleEn": "",
+    "actTitleZh": "",
+    "scene": "relay-luna-play",
+    "sceneTitle": "",
+    "sceneTitleZh": "",
+    "id": "relay-played",
+    "kind": "line",
+    "words": []
+   }
+  ]
+ },
+ "story3": {
+  "id": "story3",
+  "words": [
+   "moon",
+   "open",
+   "close",
+   "good-night"
+  ],
+  "endingArt": "moon",
+  "bgm": "bgm_lesson1.mp3",
+  "beats": [
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "curtains",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-moon",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "curtains",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-night",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "curtains",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-can-close",
+    "kind": "line",
+    "words": [
+     "close"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "curtains",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-close-help",
+    "kind": "line",
+    "words": [
+     "close"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "curtains",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-close-help",
+    "kind": "click",
+    "target": "curtain"
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "bedtime-close-curtain",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-close",
+    "kind": "line",
+    "words": [
+     "close"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "bedtime-close-curtain",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-closed",
+    "kind": "line",
+    "words": [
+     "close"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "pair",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-time",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "pair",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-still-play",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "pair",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-toy-goal",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-1",
+    "actTitleEn": "Time to Sleep",
+    "actTitleZh": "该睡觉了",
+    "scene": "pair",
+    "sceneTitle": "Time to Sleep",
+    "sceneTitleZh": "该睡觉了",
+    "id": "bedtime-bear-goal",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-2",
+    "actTitleEn": "Luna Wants to Play",
+    "actTitleZh": "Luna 还想玩",
+    "scene": "bedtime-toy-rest",
+    "sceneTitle": "Luna Wants to Play",
+    "sceneTitleZh": "Luna 还想玩",
+    "id": "bedtime-toy-urge",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-2",
+    "actTitleEn": "Luna Wants to Play",
+    "actTitleZh": "Luna 还想玩",
+    "scene": "bedtime-toy-rest",
+    "sceneTitle": "Luna Wants to Play",
+    "sceneTitleZh": "Luna 还想玩",
+    "id": "bedtime-bear-urge",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-2",
+    "actTitleEn": "Luna Wants to Play",
+    "actTitleZh": "Luna 还想玩",
+    "scene": "bedtime-toy-rest",
+    "sceneTitle": "Luna Wants to Play",
+    "sceneTitleZh": "Luna 还想玩",
+    "id": "bedtime-play-more",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-2",
+    "actTitleEn": "Luna Wants to Play",
+    "actTitleZh": "Luna 还想玩",
+    "scene": "bedtime-show-sleep",
+    "sceneTitle": "Luna Wants to Play",
+    "sceneTitleZh": "Luna 还想玩",
+    "id": "bedtime-bear-tired",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-2",
+    "actTitleEn": "Luna Wants to Play",
+    "actTitleZh": "Luna 还想玩",
+    "scene": "bedtime-show-sleep",
+    "sceneTitle": "Luna Wants to Play",
+    "sceneTitleZh": "Luna 还想玩",
+    "id": "bedtime-match-choice",
+    "kind": "choose",
+    "target": "bedtime-match-choice",
+    "mode": "match",
+    "answer": "all-matched",
+    "correctId": "bedtime-close-yes",
+    "choices": [
+     {
+      "id": "close",
+      "art": "bedtime-closed"
+     },
+     {
+      "id": "sleep",
+      "art": "bedtime-sleep"
+     }
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "overview",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-stay",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-bear-invites",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-sleep-with-me",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-bear-invites",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-yes-bear",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-luna-bed",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-luna-bed",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-luna-bed",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-luna-seat",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-demo",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-night-to-toy",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-demo",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-night-to-luna",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-demo",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-night-choice",
+    "kind": "choose",
+    "target": "bedtime-night-choice",
+    "mode": "picture",
+    "answer": "good-night",
+    "correctId": "bedtime-night-yes",
+    "choices": [
+     {
+      "id": "wake-up",
+      "art": "bedtime-luna-wakes-up"
+     },
+     {
+      "id": "good-night",
+      "art": "bedtime-toy-good-night"
+     }
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-ask-help",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-your-turn",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-magic-words",
+    "kind": "line",
+    "words": []
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-say-to-toy",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-good-night-model",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-your-turn",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-say-to-toy",
+    "kind": "speak",
+    "target": "good-night",
+    "mode": "",
+    "art": "bedtime-toy-good-night",
+    "promptId": "bedtime-say-to-toy"
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-toy",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-toy-asleep",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-toy",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-say-to-bear",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-toy",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-good-night-model",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-toy",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-say-to-bear",
+    "kind": "speak",
+    "target": "good-night",
+    "mode": "",
+    "art": "bedtime-toy-good-night",
+    "promptId": "bedtime-say-to-bear"
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-bear",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-bear-asleep",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-bear",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-night-luna",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-bear",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-good-night-model",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight-bear",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-night-luna",
+    "kind": "speak",
+    "target": "good-night",
+    "mode": "",
+    "art": "bedtime-toy-good-night",
+    "promptId": "bedtime-night-luna"
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-luna-whisper",
+    "kind": "line",
+    "words": [
+     "good-night"
+    ]
+   },
+   {
+    "act": "bedtime-act-3",
+    "actTitleEn": "One Last Good Night",
+    "actTitleZh": "最后一句晚安",
+    "scene": "bedtime-goodnight",
+    "sceneTitle": "One Last Good Night",
+    "sceneTitleZh": "最后一句晚安",
+    "id": "bedtime-asleep",
+    "kind": "line",
+    "words": [
+     "sleep"
+    ]
+   }
+  ]
+ },
+ "miniworld": {
+  "id": "miniworld",
+  "titleEn": "Little room. Big discoveries.",
+  "titleZh": "一个小房间，藏着好多新发现。",
+  "hotspots": [
+   {
+    "word": "curtain-open",
+    "en": "curtain-open",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-curtain-open-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-curtain-open-1.mp3",
+      "audioZh": "zh_l3-curtain-open-1.mp3"
+     },
+     {
+      "id": "l3-curtain-open-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-curtain-open-2.mp3",
+      "audioZh": "zh_l3-curtain-open-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "curtain-close",
+    "en": "curtain-close",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-curtain-close-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-curtain-close-1.mp3",
+      "audioZh": "zh_l3-curtain-close-1.mp3"
+     },
+     {
+      "id": "l3-curtain-close-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-curtain-close-2.mp3",
+      "audioZh": "zh_l3-curtain-close-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "sun",
+    "en": "sun",
+    "zh": "",
+    "audioEn": "en_word-sun.mp3",
+    "lines": [
+     {
+      "id": "l3-sun-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sun-1.mp3",
+      "audioZh": "zh_l3-sun-1.mp3"
+     },
+     {
+      "id": "l3-sun-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sun-2.mp3",
+      "audioZh": "zh_l3-sun-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "listen",
+    "en": "listen",
+    "zh": "",
+    "audioEn": "en_word-listen.mp3",
+    "lines": [
+     {
+      "id": "l3-listen-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-listen-1.mp3",
+      "audioZh": "zh_l3-listen-1.mp3"
+     },
+     {
+      "id": "l3-listen-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-listen-2.mp3",
+      "audioZh": "zh_l3-listen-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "bear",
+    "en": "bear",
+    "zh": "",
+    "audioEn": "en_word-bear.mp3",
+    "lines": [
+     {
+      "id": "l3-bear-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bear-1.mp3",
+      "audioZh": "zh_l3-bear-1.mp3"
+     },
+     {
+      "id": "l3-bear-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bear-2.mp3",
+      "audioZh": "zh_l3-bear-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "sleep",
+    "en": "sleep",
+    "zh": "",
+    "audioEn": "en_word-sleep.mp3",
+    "lines": [
+     {
+      "id": "l3-sleep-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sleep-1.mp3",
+      "audioZh": "zh_l3-sleep-1.mp3"
+     },
+     {
+      "id": "l3-sleep-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sleep-2.mp3",
+      "audioZh": "zh_l3-sleep-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "walk",
+    "en": "Walk!",
+    "zh": "Walk!",
+    "audioEn": "en_word-walk.mp3",
+    "lines": [
+     {
+      "id": "l3-walk-1",
+      "en": "Walk!",
+      "zh": "Walk!",
+      "audioEn": "en_l3-walk-1.mp3",
+      "audioZh": "zh_l3-walk-1.mp3"
+     },
+     {
+      "id": "l3-walk-2",
+      "en": "Walk!",
+      "zh": "Walk!",
+      "audioEn": "en_l3-walk-2.mp3",
+      "audioZh": "zh_l3-walk-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "run",
+    "en": "Run!",
+    "zh": "Run!",
+    "audioEn": "en_word-run.mp3",
+    "lines": [
+     {
+      "id": "l3-run-1",
+      "en": "Run!",
+      "zh": "Run!",
+      "audioEn": "en_l3-run-1.mp3",
+      "audioZh": "zh_l3-run-1.mp3"
+     },
+     {
+      "id": "l3-run-2",
+      "en": "Run!",
+      "zh": "Run!",
+      "audioEn": "en_l3-run-2.mp3",
+      "audioZh": "zh_l3-run-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "play",
+    "en": "Let’s play together!",
+    "zh": "我们一起玩吧！",
+    "audioEn": "en_word-play.mp3",
+    "lines": [
+     {
+      "id": "l3-play-1",
+      "en": "Let’s play together!",
+      "zh": "我们一起玩吧！",
+      "audioEn": "en_l3-play-1.mp3",
+      "audioZh": "zh_l3-play-1.mp3"
+     },
+     {
+      "id": "l3-play-2",
+      "en": "Let’s play together!",
+      "zh": "我们一起玩吧！",
+      "audioEn": "en_l3-play-2.mp3",
+      "audioZh": "zh_l3-play-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "happy",
+    "en": "happy",
+    "zh": "",
+    "audioEn": "en_word-happy.mp3",
+    "lines": [
+     {
+      "id": "l3-happy-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-happy-1.mp3",
+      "audioZh": "zh_l3-happy-1.mp3"
+     },
+     {
+      "id": "l3-happy-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-happy-2.mp3",
+      "audioZh": "zh_l3-happy-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "big",
+    "en": "big",
+    "zh": "",
+    "audioEn": "en_word-big.mp3",
+    "lines": [
+     {
+      "id": "l3-big-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-big-1.mp3",
+      "audioZh": "zh_l3-big-1.mp3"
+     },
+     {
+      "id": "l3-big-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-big-2.mp3",
+      "audioZh": "zh_l3-big-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "small",
+    "en": "small",
+    "zh": "",
+    "audioEn": "en_word-small.mp3",
+    "lines": [
+     {
+      "id": "l3-small-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-small-1.mp3",
+      "audioZh": "zh_l3-small-1.mp3"
+     },
+     {
+      "id": "l3-small-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-small-2.mp3",
+      "audioZh": "zh_l3-small-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "soft",
+    "en": "soft",
+    "zh": "",
+    "audioEn": "en_word-soft.mp3",
+    "lines": [
+     {
+      "id": "l3-soft-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-soft-1.mp3",
+      "audioZh": "zh_l3-soft-1.mp3"
+     },
+     {
+      "id": "l3-soft-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-soft-2.mp3",
+      "audioZh": "zh_l3-soft-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "round",
+    "en": "round",
+    "zh": "",
+    "audioEn": "en_word-round.mp3",
+    "lines": [
+     {
+      "id": "l3-round-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-round-1.mp3",
+      "audioZh": "zh_l3-round-1.mp3"
+     },
+     {
+      "id": "l3-round-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-round-2.mp3",
+      "audioZh": "zh_l3-round-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "up",
+    "en": "up",
+    "zh": "",
+    "audioEn": "en_word-up.mp3",
+    "lines": [
+     {
+      "id": "l3-up-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-up-1.mp3",
+      "audioZh": "zh_l3-up-1.mp3"
+     },
+     {
+      "id": "l3-up-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-up-2.mp3",
+      "audioZh": "zh_l3-up-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "down",
+    "en": "down",
+    "zh": "",
+    "audioEn": "en_word-down.mp3",
+    "lines": [
+     {
+      "id": "l3-down-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-down-1.mp3",
+      "audioZh": "zh_l3-down-1.mp3"
+     },
+     {
+      "id": "l3-down-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-down-2.mp3",
+      "audioZh": "zh_l3-down-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "in",
+    "en": "in",
+    "zh": "",
+    "audioEn": "en_word-in.mp3",
+    "lines": [
+     {
+      "id": "l3-in-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-in-1.mp3",
+      "audioZh": "zh_l3-in-1.mp3"
+     },
+     {
+      "id": "l3-in-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-in-2.mp3",
+      "audioZh": "zh_l3-in-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "on",
+    "en": "on",
+    "zh": "",
+    "audioEn": "en_word-on.mp3",
+    "lines": [
+     {
+      "id": "l3-on-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-on-1.mp3",
+      "audioZh": "zh_l3-on-1.mp3"
+     },
+     {
+      "id": "l3-on-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-on-2.mp3",
+      "audioZh": "zh_l3-on-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "under",
+    "en": "under",
+    "zh": "",
+    "audioEn": "en_word-under.mp3",
+    "lines": [
+     {
+      "id": "l3-under-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-under-1.mp3",
+      "audioZh": "zh_l3-under-1.mp3"
+     },
+     {
+      "id": "l3-under-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-under-2.mp3",
+      "audioZh": "zh_l3-under-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "out",
+    "en": "out",
+    "zh": "",
+    "audioEn": "en_word-out.mp3",
+    "lines": [
+     {
+      "id": "l3-out-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-out-1.mp3",
+      "audioZh": "zh_l3-out-1.mp3"
+     },
+     {
+      "id": "l3-out-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-out-2.mp3",
+      "audioZh": "zh_l3-out-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "slow",
+    "en": "slow",
+    "zh": "",
+    "audioEn": "en_word-slow.mp3",
+    "lines": [
+     {
+      "id": "l3-slow-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-slow-1.mp3",
+      "audioZh": "zh_l3-slow-1.mp3"
+     },
+     {
+      "id": "l3-slow-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-slow-2.mp3",
+      "audioZh": "zh_l3-slow-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "fast",
+    "en": "fast",
+    "zh": "",
+    "audioEn": "en_word-fast.mp3",
+    "lines": [
+     {
+      "id": "l3-fast-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-fast-1.mp3",
+      "audioZh": "zh_l3-fast-1.mp3"
+     },
+     {
+      "id": "l3-fast-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-fast-2.mp3",
+      "audioZh": "zh_l3-fast-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "cat-reveal",
+    "en": "cat-reveal",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-cat-reveal-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-cat-reveal-1.mp3",
+      "audioZh": "zh_l3-cat-reveal-1.mp3"
+     },
+     {
+      "id": "l3-cat-reveal-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-cat-reveal-2.mp3",
+      "audioZh": "zh_l3-cat-reveal-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "sit",
+    "en": "sit",
+    "zh": "",
+    "audioEn": "en_word-sit.mp3",
+    "lines": [
+     {
+      "id": "l3-sit-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sit-1.mp3",
+      "audioZh": "zh_l3-sit-1.mp3"
+     },
+     {
+      "id": "l3-sit-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-sit-2.mp3",
+      "audioZh": "zh_l3-sit-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "stand",
+    "en": "stand",
+    "zh": "",
+    "audioEn": "en_word-stand.mp3",
+    "lines": [
+     {
+      "id": "l3-stand-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-stand-1.mp3",
+      "audioZh": "zh_l3-stand-1.mp3"
+     },
+     {
+      "id": "l3-stand-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-stand-2.mp3",
+      "audioZh": "zh_l3-stand-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "bird",
+    "en": "bird",
+    "zh": "",
+    "audioEn": "en_word-bird.mp3",
+    "lines": [
+     {
+      "id": "l3-bird-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bird-1.mp3",
+      "audioZh": "zh_l3-bird-1.mp3"
+     },
+     {
+      "id": "l3-bird-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bird-2.mp3",
+      "audioZh": "zh_l3-bird-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "ball",
+    "en": "Here is the ball.",
+    "zh": "小球在这儿。",
+    "audioEn": "en_word-ball.mp3",
+    "lines": [
+     {
+      "id": "l3-ball-1",
+      "en": "Here is the ball.",
+      "zh": "小球在这儿。",
+      "audioEn": "en_l3-ball-1.mp3",
+      "audioZh": "zh_l3-ball-1.mp3"
+     },
+     {
+      "id": "l3-ball-2",
+      "en": "Here is the ball.",
+      "zh": "小球在这儿。",
+      "audioEn": "en_l3-ball-2.mp3",
+      "audioZh": "zh_l3-ball-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "book",
+    "en": "book",
+    "zh": "",
+    "audioEn": "en_word-book.mp3",
+    "lines": [
+     {
+      "id": "l3-book-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-book-1.mp3",
+      "audioZh": "zh_l3-book-1.mp3"
+     },
+     {
+      "id": "l3-book-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-book-2.mp3",
+      "audioZh": "zh_l3-book-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "turn",
+    "en": "turn",
+    "zh": "",
+    "audioEn": "en_word-turn.mp3",
+    "lines": [
+     {
+      "id": "l3-turn-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-turn-1.mp3",
+      "audioZh": "zh_l3-turn-1.mp3"
+     },
+     {
+      "id": "l3-turn-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-turn-2.mp3",
+      "audioZh": "zh_l3-turn-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "stop",
+    "en": "stop",
+    "zh": "",
+    "audioEn": "en_word-stop.mp3",
+    "lines": [
+     {
+      "id": "l3-stop-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-stop-1.mp3",
+      "audioZh": "zh_l3-stop-1.mp3"
+     },
+     {
+      "id": "l3-stop-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-stop-2.mp3",
+      "audioZh": "zh_l3-stop-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "drawer-open",
+    "en": "drawer-open",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-drawer-open-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-drawer-open-1.mp3",
+      "audioZh": "zh_l3-drawer-open-1.mp3"
+     },
+     {
+      "id": "l3-drawer-open-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-drawer-open-2.mp3",
+      "audioZh": "zh_l3-drawer-open-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "drawer-close",
+    "en": "drawer-close",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-drawer-close-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-drawer-close-1.mp3",
+      "audioZh": "zh_l3-drawer-close-1.mp3"
+     },
+     {
+      "id": "l3-drawer-close-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-drawer-close-2.mp3",
+      "audioZh": "zh_l3-drawer-close-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "tent-reveal",
+    "en": "tent-reveal",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-tent-reveal-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-tent-reveal-1.mp3",
+      "audioZh": "zh_l3-tent-reveal-1.mp3"
+     },
+     {
+      "id": "l3-tent-reveal-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-tent-reveal-2.mp3",
+      "audioZh": "zh_l3-tent-reveal-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "lamp-on",
+    "en": "lamp-on",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-lamp-on-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-lamp-on-1.mp3",
+      "audioZh": "zh_l3-lamp-on-1.mp3"
+     },
+     {
+      "id": "l3-lamp-on-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-lamp-on-2.mp3",
+      "audioZh": "zh_l3-lamp-on-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "lamp-off",
+    "en": "lamp-off",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-lamp-off-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-lamp-off-1.mp3",
+      "audioZh": "zh_l3-lamp-off-1.mp3"
+     },
+     {
+      "id": "l3-lamp-off-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-lamp-off-2.mp3",
+      "audioZh": "zh_l3-lamp-off-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "cat-clue",
+    "en": "cat-clue",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-cat-clue-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-cat-clue-1.mp3",
+      "audioZh": "zh_l3-cat-clue-1.mp3"
+     },
+     {
+      "id": "l3-cat-clue-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-cat-clue-2.mp3",
+      "audioZh": "zh_l3-cat-clue-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "peek",
+    "en": "peek",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-peek-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-peek-1.mp3",
+      "audioZh": "zh_l3-peek-1.mp3"
+     },
+     {
+      "id": "l3-peek-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-peek-2.mp3",
+      "audioZh": "zh_l3-peek-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "bump",
+    "en": "bump",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-bump-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bump-1.mp3",
+      "audioZh": "zh_l3-bump-1.mp3"
+     },
+     {
+      "id": "l3-bump-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-bump-2.mp3",
+      "audioZh": "zh_l3-bump-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "book-page",
+    "en": "book-page",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-book-page-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-book-page-1.mp3",
+      "audioZh": "zh_l3-book-page-1.mp3"
+     },
+     {
+      "id": "l3-book-page-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-book-page-2.mp3",
+      "audioZh": "zh_l3-book-page-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "ball-roll",
+    "en": "ball-roll",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-ball-roll-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-ball-roll-1.mp3",
+      "audioZh": "zh_l3-ball-roll-1.mp3"
+     },
+     {
+      "id": "l3-ball-roll-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-ball-roll-2.mp3",
+      "audioZh": "zh_l3-ball-roll-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-intro",
+    "en": "reaction-intro",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-intro-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-intro-1.mp3",
+      "audioZh": "zh_l3-reaction-intro-1.mp3"
+     },
+     {
+      "id": "l3-reaction-intro-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-intro-2.mp3",
+      "audioZh": "zh_l3-reaction-intro-2.mp3"
+     },
+     {
+      "id": "l3-reaction-intro-3",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-intro-3.mp3",
+      "audioZh": "zh_l3-reaction-intro-3.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-success",
+    "en": "reaction-success",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-success-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-success-1.mp3",
+      "audioZh": "zh_l3-reaction-success-1.mp3"
+     },
+     {
+      "id": "l3-reaction-success-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-success-2.mp3",
+      "audioZh": "zh_l3-reaction-success-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-retry",
+    "en": "reaction-retry",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-retry-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-retry-1.mp3",
+      "audioZh": "zh_l3-reaction-retry-1.mp3"
+     },
+     {
+      "id": "l3-reaction-retry-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-retry-2.mp3",
+      "audioZh": "zh_l3-reaction-retry-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-already",
+    "en": "reaction-already",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-already-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-already-1.mp3",
+      "audioZh": "zh_l3-reaction-already-1.mp3"
+     },
+     {
+      "id": "l3-reaction-already-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-already-2.mp3",
+      "audioZh": "zh_l3-reaction-already-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-busy",
+    "en": "reaction-busy",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-busy-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-busy-1.mp3",
+      "audioZh": "zh_l3-reaction-busy-1.mp3"
+     },
+     {
+      "id": "l3-reaction-busy-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-busy-2.mp3",
+      "audioZh": "zh_l3-reaction-busy-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-cat-blocked",
+    "en": "reaction-cat-blocked",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-cat-blocked-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cat-blocked-1.mp3",
+      "audioZh": "zh_l3-reaction-cat-blocked-1.mp3"
+     },
+     {
+      "id": "l3-reaction-cat-blocked-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cat-blocked-2.mp3",
+      "audioZh": "zh_l3-reaction-cat-blocked-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-bear-in",
+    "en": "reaction-bear-in",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-bear-in-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-bear-in-1.mp3",
+      "audioZh": "zh_l3-reaction-bear-in-1.mp3"
+     },
+     {
+      "id": "l3-reaction-bear-in-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-bear-in-2.mp3",
+      "audioZh": "zh_l3-reaction-bear-in-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-bear-not-in",
+    "en": "reaction-bear-not-in",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-bear-not-in-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-bear-not-in-1.mp3",
+      "audioZh": "zh_l3-reaction-bear-not-in-1.mp3"
+     },
+     {
+      "id": "l3-reaction-bear-not-in-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-bear-not-in-2.mp3",
+      "audioZh": "zh_l3-reaction-bear-not-in-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-ball-hidden",
+    "en": "reaction-ball-hidden",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-ball-hidden-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-ball-hidden-1.mp3",
+      "audioZh": "zh_l3-reaction-ball-hidden-1.mp3"
+     },
+     {
+      "id": "l3-reaction-ball-hidden-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-ball-hidden-2.mp3",
+      "audioZh": "zh_l3-reaction-ball-hidden-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-book-hidden",
+    "en": "reaction-book-hidden",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-book-hidden-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-book-hidden-1.mp3",
+      "audioZh": "zh_l3-reaction-book-hidden-1.mp3"
+     },
+     {
+      "id": "l3-reaction-book-hidden-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-book-hidden-2.mp3",
+      "audioZh": "zh_l3-reaction-book-hidden-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-cat-hidden",
+    "en": "reaction-cat-hidden",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-cat-hidden-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cat-hidden-1.mp3",
+      "audioZh": "zh_l3-reaction-cat-hidden-1.mp3"
+     },
+     {
+      "id": "l3-reaction-cat-hidden-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cat-hidden-2.mp3",
+      "audioZh": "zh_l3-reaction-cat-hidden-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-drawer-empty",
+    "en": "reaction-drawer-empty",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-drawer-empty-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-drawer-empty-1.mp3",
+      "audioZh": "zh_l3-reaction-drawer-empty-1.mp3"
+     },
+     {
+      "id": "l3-reaction-drawer-empty-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-drawer-empty-2.mp3",
+      "audioZh": "zh_l3-reaction-drawer-empty-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-help",
+    "en": "reaction-help",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-help-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-help-1.mp3",
+      "audioZh": "zh_l3-reaction-help-1.mp3"
+     },
+     {
+      "id": "l3-reaction-help-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-help-2.mp3",
+      "audioZh": "zh_l3-reaction-help-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-hint",
+    "en": "reaction-hint",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-hint-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-hint-1.mp3",
+      "audioZh": "zh_l3-reaction-hint-1.mp3"
+     },
+     {
+      "id": "l3-reaction-hint-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-hint-2.mp3",
+      "audioZh": "zh_l3-reaction-hint-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-idle",
+    "en": "reaction-idle",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-idle-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-idle-1.mp3",
+      "audioZh": "zh_l3-reaction-idle-1.mp3"
+     },
+     {
+      "id": "l3-reaction-idle-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-idle-2.mp3",
+      "audioZh": "zh_l3-reaction-idle-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-failure",
+    "en": "reaction-failure",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-failure-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-failure-1.mp3",
+      "audioZh": "zh_l3-reaction-failure-1.mp3"
+     },
+     {
+      "id": "l3-reaction-failure-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-failure-2.mp3",
+      "audioZh": "zh_l3-reaction-failure-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-leave-card",
+    "en": "reaction-leave-card",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-leave-card-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-leave-card-1.mp3",
+      "audioZh": "zh_l3-reaction-leave-card-1.mp3"
+     },
+     {
+      "id": "l3-reaction-leave-card-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-leave-card-2.mp3",
+      "audioZh": "zh_l3-reaction-leave-card-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-model-error",
+    "en": "reaction-model-error",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-model-error-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-model-error-1.mp3",
+      "audioZh": "zh_l3-reaction-model-error-1.mp3"
+     },
+     {
+      "id": "l3-reaction-model-error-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-model-error-2.mp3",
+      "audioZh": "zh_l3-reaction-model-error-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-your-turn",
+    "en": "reaction-your-turn",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-your-turn-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-your-turn-1.mp3",
+      "audioZh": "zh_l3-reaction-your-turn-1.mp3"
+     },
+     {
+      "id": "l3-reaction-your-turn-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-your-turn-2.mp3",
+      "audioZh": "zh_l3-reaction-your-turn-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-back",
+    "en": "reaction-back",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-back-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-back-1.mp3",
+      "audioZh": "zh_l3-reaction-back-1.mp3"
+     },
+     {
+      "id": "l3-reaction-back-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-back-2.mp3",
+      "audioZh": "zh_l3-reaction-back-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-complete",
+    "en": "reaction-complete",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-complete-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-complete-1.mp3",
+      "audioZh": "zh_l3-reaction-complete-1.mp3"
+     },
+     {
+      "id": "l3-reaction-complete-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-complete-2.mp3",
+      "audioZh": "zh_l3-reaction-complete-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-door",
+    "en": "reaction-door",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-door-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-door-1.mp3",
+      "audioZh": "zh_l3-reaction-door-1.mp3"
+     },
+     {
+      "id": "l3-reaction-door-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-door-2.mp3",
+      "audioZh": "zh_l3-reaction-door-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-window",
+    "en": "reaction-window",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-window-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-window-1.mp3",
+      "audioZh": "zh_l3-reaction-window-1.mp3"
+     },
+     {
+      "id": "l3-reaction-window-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-window-2.mp3",
+      "audioZh": "zh_l3-reaction-window-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-wall",
+    "en": "reaction-wall",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-wall-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-wall-1.mp3",
+      "audioZh": "zh_l3-reaction-wall-1.mp3"
+     },
+     {
+      "id": "l3-reaction-wall-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-wall-2.mp3",
+      "audioZh": "zh_l3-reaction-wall-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-nightstand",
+    "en": "reaction-nightstand",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-nightstand-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-nightstand-1.mp3",
+      "audioZh": "zh_l3-reaction-nightstand-1.mp3"
+     },
+     {
+      "id": "l3-reaction-nightstand-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-nightstand-2.mp3",
+      "audioZh": "zh_l3-reaction-nightstand-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-cushion-again",
+    "en": "reaction-cushion-again",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-cushion-again-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cushion-again-1.mp3",
+      "audioZh": "zh_l3-reaction-cushion-again-1.mp3"
+     },
+     {
+      "id": "l3-reaction-cushion-again-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-cushion-again-2.mp3",
+      "audioZh": "zh_l3-reaction-cushion-again-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-floor",
+    "en": "reaction-floor",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-floor-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-floor-1.mp3",
+      "audioZh": "zh_l3-reaction-floor-1.mp3"
+     },
+     {
+      "id": "l3-reaction-floor-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-floor-2.mp3",
+      "audioZh": "zh_l3-reaction-floor-2.mp3"
+     }
+    ]
+   },
+   {
+    "word": "reaction-low-table",
+    "en": "reaction-low-table",
+    "zh": "",
+    "audioEn": "",
+    "lines": [
+     {
+      "id": "l3-reaction-low-table-1",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-low-table-1.mp3",
+      "audioZh": "zh_l3-reaction-low-table-1.mp3"
+     },
+     {
+      "id": "l3-reaction-low-table-2",
+      "en": "",
+      "zh": "",
+      "audioEn": "en_l3-reaction-low-table-2.mp3",
+      "audioZh": "zh_l3-reaction-low-table-2.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ "theater": {
+  "id": "theater",
+  "title": "Five More Minutes",
+  "duration": 15000,
+  "art": "var_aqA.png",
+  "audio": "",
+  "scenes": [
+   {
+    "start": 0,
+    "end": 3000.0,
+    "caption": "Good morning, Luna.",
+    "captionZh": "早上好，Luna。"
+   },
+   {
+    "start": 3000.0,
+    "end": 7400,
+    "caption": "Mmm… five more minutes.",
+    "captionZh": "唔……再睡五分钟。"
+   },
+   {
+    "start": 7400,
+    "end": 10500,
+    "caption": "Just one little hug.",
+    "captionZh": "就再抱一下下。"
+   },
+   {
+    "start": 10500,
+    "end": 15000.0,
+    "caption": "Oh, Luna. Good night… again!",
+    "captionZh": "噢，Luna。又要说晚安啦！"
+   }
+  ]
+ },
+ "words": [
+  {
+   "id": "sleep",
+   "en": "sleep",
+   "zh": "",
+   "audioEn": "en_word-sleep.mp3",
+   "audioZh": "zh_word-sleep.mp3"
+  },
+  {
+   "id": "sun",
+   "en": "sun",
+   "zh": "",
+   "audioEn": "en_word-sun.mp3",
+   "audioZh": "zh_word-sun.mp3"
+  },
+  {
+   "id": "listen",
+   "en": "listen",
+   "zh": "",
+   "audioEn": "en_word-listen.mp3",
+   "audioZh": "zh_word-listen.mp3"
+  },
+  {
+   "id": "bear",
+   "en": "bear",
+   "zh": "",
+   "audioEn": "en_word-bear.mp3",
+   "audioZh": "zh_word-bear.mp3"
+  },
+  {
+   "id": "walk",
+   "en": "Walk!",
+   "zh": "Walk!",
+   "audioEn": "en_word-walk.mp3",
+   "audioZh": "zh_word-walk.mp3"
+  },
+  {
+   "id": "run",
+   "en": "Run!",
+   "zh": "Run!",
+   "audioEn": "en_word-run.mp3",
+   "audioZh": "zh_word-run.mp3"
+  },
+  {
+   "id": "play",
+   "en": "Let’s play together!",
+   "zh": "我们一起玩吧！",
+   "audioEn": "en_word-play.mp3",
+   "audioZh": "zh_word-play.mp3"
+  },
+  {
+   "id": "happy",
+   "en": "happy",
+   "zh": "",
+   "audioEn": "en_word-happy.mp3",
+   "audioZh": "zh_word-happy.mp3"
+  },
+  {
+   "id": "open",
+   "en": "open",
+   "zh": "",
+   "audioEn": "en_word-open.mp3",
+   "audioZh": "zh_word-open.mp3"
+  },
+  {
+   "id": "close",
+   "en": "Close them gently.",
+   "zh": "轻轻关上。",
+   "audioEn": "en_word-close.mp3",
+   "audioZh": "zh_word-close.mp3"
+  },
+  {
+   "id": "big",
+   "en": "big",
+   "zh": "",
+   "audioEn": "en_word-big.mp3",
+   "audioZh": "zh_word-big.mp3"
+  },
+  {
+   "id": "small",
+   "en": "small",
+   "zh": "",
+   "audioEn": "en_word-small.mp3",
+   "audioZh": "zh_word-small.mp3"
+  },
+  {
+   "id": "round",
+   "en": "round",
+   "zh": "",
+   "audioEn": "en_word-round.mp3",
+   "audioZh": "zh_word-round.mp3"
+  },
+  {
+   "id": "up",
+   "en": "up",
+   "zh": "",
+   "audioEn": "en_word-up.mp3",
+   "audioZh": "zh_word-up.mp3"
+  },
+  {
+   "id": "down",
+   "en": "down",
+   "zh": "",
+   "audioEn": "en_word-down.mp3",
+   "audioZh": "zh_word-down.mp3"
+  },
+  {
+   "id": "in",
+   "en": "in",
+   "zh": "",
+   "audioEn": "en_word-in.mp3",
+   "audioZh": "zh_word-in.mp3"
+  },
+  {
+   "id": "under",
+   "en": "under",
+   "zh": "",
+   "audioEn": "en_word-under.mp3",
+   "audioZh": "zh_word-under.mp3"
+  },
+  {
+   "id": "slow",
+   "en": "slow",
+   "zh": "",
+   "audioEn": "en_word-slow.mp3",
+   "audioZh": "zh_word-slow.mp3"
+  },
+  {
+   "id": "fast",
+   "en": "fast",
+   "zh": "",
+   "audioEn": "en_word-fast.mp3",
+   "audioZh": "zh_word-fast.mp3"
+  },
+  {
+   "id": "cat",
+   "en": "cat",
+   "zh": "",
+   "audioEn": "en_word-cat.mp3",
+   "audioZh": "zh_word-cat.mp3"
+  },
+  {
+   "id": "sit",
+   "en": "sit",
+   "zh": "",
+   "audioEn": "en_word-sit.mp3",
+   "audioZh": "zh_word-sit.mp3"
+  },
+  {
+   "id": "stand",
+   "en": "stand",
+   "zh": "",
+   "audioEn": "en_word-stand.mp3",
+   "audioZh": "zh_word-stand.mp3"
+  },
+  {
+   "id": "bird",
+   "en": "bird",
+   "zh": "",
+   "audioEn": "en_word-bird.mp3",
+   "audioZh": "zh_word-bird.mp3"
+  },
+  {
+   "id": "ball",
+   "en": "Here is the ball.",
+   "zh": "小球在这儿。",
+   "audioEn": "en_word-ball.mp3",
+   "audioZh": "zh_word-ball.mp3"
+  },
+  {
+   "id": "book",
+   "en": "book",
+   "zh": "",
+   "audioEn": "en_word-book.mp3",
+   "audioZh": "zh_word-book.mp3"
+  },
+  {
+   "id": "soft",
+   "en": "soft",
+   "zh": "",
+   "audioEn": "en_word-soft.mp3",
+   "audioZh": "zh_word-soft.mp3"
+  },
+  {
+   "id": "on",
+   "en": "on",
+   "zh": "",
+   "audioEn": "en_word-on.mp3",
+   "audioZh": "zh_word-on.mp3"
+  },
+  {
+   "id": "out",
+   "en": "out",
+   "zh": "",
+   "audioEn": "en_word-out.mp3",
+   "audioZh": "zh_word-out.mp3"
+  },
+  {
+   "id": "turn",
+   "en": "turn",
+   "zh": "",
+   "audioEn": "en_word-turn.mp3",
+   "audioZh": "zh_word-turn.mp3"
+  },
+  {
+   "id": "stop",
+   "en": "stop",
+   "zh": "",
+   "audioEn": "en_word-stop.mp3",
+   "audioZh": "zh_word-stop.mp3"
+  }
+ ],
+ "audio": {
+  "en:s01-l01": "en_s01-l01.mp3",
+  "zh:s01-l01": "zh_s01-l01.mp3",
+  "en:s01-l03": "en_s01-l03.mp3",
+  "zh:s01-l03": "zh_s01-l03.mp3",
+  "en:s02-l04": "en_s02-l04.mp3",
+  "zh:s02-l04": "zh_s02-l04.mp3",
+  "en:s02-l05": "en_s02-l05.mp3",
+  "zh:s02-l05": "zh_s02-l05.mp3",
+  "en:s02-l07": "en_s02-l07.mp3",
+  "zh:s02-l07": "zh_s02-l07.mp3",
+  "en:s03-l01": "en_s03-l01.mp3",
+  "zh:s03-l01": "zh_s03-l01.mp3",
+  "en:s03-l02": "en_s03-l02.mp3",
+  "zh:s03-l02": "zh_s03-l02.mp3",
+  "en:s03-l03": "en_s03-l03.mp3",
+  "zh:s03-l03": "zh_s03-l03.mp3",
+  "en:s03-l05": "en_s03-l05.mp3",
+  "zh:s03-l05": "zh_s03-l05.mp3",
+  "en:s04-l01": "en_s04-l01.mp3",
+  "zh:s04-l01": "zh_s04-l01.mp3",
+  "en:s04-l02": "en_s04-l02.mp3",
+  "zh:s04-l02": "zh_s04-l02.mp3",
+  "en:s04-l04": "en_s04-l04.mp3",
+  "zh:s04-l04": "zh_s04-l04.mp3",
+  "en:s04-l05": "en_s04-l05.mp3",
+  "zh:s04-l05": "zh_s04-l05.mp3",
+  "en:s04-l06": "en_s04-l06.mp3",
+  "zh:s04-l06": "zh_s04-l06.mp3",
+  "en:s04-l07": "en_s04-l07.mp3",
+  "zh:s04-l07": "zh_s04-l07.mp3",
+  "en:s05-l01": "en_s05-l01.mp3",
+  "zh:s05-l01": "zh_s05-l01.mp3",
+  "en:s05-l02": "en_s05-l02.mp3",
+  "zh:s05-l02": "zh_s05-l02.mp3",
+  "en:s05-l03": "en_s05-l03.mp3",
+  "zh:s05-l03": "zh_s05-l03.mp3",
+  "en:s05-l04": "en_s05-l04.mp3",
+  "zh:s05-l04": "zh_s05-l04.mp3",
+  "en:s05-l05": "en_s05-l05.mp3",
+  "zh:s05-l05": "zh_s05-l05.mp3",
+  "en:s05-l05a": "en_s05-l05a.mp3",
+  "zh:s05-l05a": "zh_s05-l05a.mp3",
+  "en:s05-l06": "en_s05-l06.mp3",
+  "zh:s05-l06": "zh_s05-l06.mp3",
+  "en:s05-l08": "en_s05-l08.mp3",
+  "zh:s05-l08": "zh_s05-l08.mp3",
+  "en:s06-l02": "en_s06-l02.mp3",
+  "zh:s06-l02": "zh_s06-l02.mp3",
+  "en:s06-l03": "en_s06-l03.mp3",
+  "zh:s06-l03": "zh_s06-l03.mp3",
+  "en:s06-l04": "en_s06-l04.mp3",
+  "zh:s06-l04": "zh_s06-l04.mp3",
+  "en:s06-l05": "en_s06-l05.mp3",
+  "zh:s06-l05": "zh_s06-l05.mp3",
+  "en:s06-l06": "en_s06-l06.mp3",
+  "zh:s06-l06": "zh_s06-l06.mp3",
+  "en:s06-l07": "en_s06-l07.mp3",
+  "zh:s06-l07": "zh_s06-l07.mp3",
+  "en:s07-l02": "en_s07-l02.mp3",
+  "zh:s07-l02": "zh_s07-l02.mp3",
+  "en:s07-l04": "en_s07-l04.mp3",
+  "zh:s07-l04": "zh_s07-l04.mp3",
+  "en:s07-l05": "en_s07-l05.mp3",
+  "zh:s07-l05": "zh_s07-l05.mp3",
+  "en:s07-l06": "en_s07-l06.mp3",
+  "zh:s07-l06": "zh_s07-l06.mp3",
+  "en:s07-l07": "en_s07-l07.mp3",
+  "zh:s07-l07": "zh_s07-l07.mp3",
+  "en:s08-l01": "en_s08-l01.mp3",
+  "zh:s08-l01": "zh_s08-l01.mp3",
+  "en:s08-l02": "en_s08-l02.mp3",
+  "zh:s08-l02": "zh_s08-l02.mp3",
+  "en:s08-l04": "en_s08-l04.mp3",
+  "zh:s08-l04": "zh_s08-l04.mp3",
+  "en:s08-l05": "en_s08-l05.mp3",
+  "zh:s08-l05": "zh_s08-l05.mp3",
+  "en:s08-l06": "en_s08-l06.mp3",
+  "zh:s08-l06": "zh_s08-l06.mp3",
+  "en:s08-l07": "en_s08-l07.mp3",
+  "zh:s08-l07": "zh_s08-l07.mp3",
+  "en:s08-l08": "en_s08-l08.mp3",
+  "zh:s08-l08": "zh_s08-l08.mp3",
+  "en:s09-l01": "en_s09-l01.mp3",
+  "zh:s09-l01": "zh_s09-l01.mp3",
+  "en:s09-l02": "en_s09-l02.mp3",
+  "zh:s09-l02": "zh_s09-l02.mp3",
+  "en:s09-l03": "en_s09-l03.mp3",
+  "zh:s09-l03": "zh_s09-l03.mp3",
+  "en:s09-l05": "en_s09-l05.mp3",
+  "zh:s09-l05": "zh_s09-l05.mp3",
+  "en:s09-l06": "en_s09-l06.mp3",
+  "zh:s09-l06": "zh_s09-l06.mp3",
+  "en:s09-l07": "en_s09-l07.mp3",
+  "zh:s09-l07": "zh_s09-l07.mp3",
+  "en:s10-l01": "en_s10-l01.mp3",
+  "zh:s10-l01": "zh_s10-l01.mp3",
+  "en:s10-l03": "en_s10-l03.mp3",
+  "zh:s10-l03": "zh_s10-l03.mp3",
+  "en:s10-l04": "en_s10-l04.mp3",
+  "zh:s10-l04": "zh_s10-l04.mp3",
+  "en:s10-l06": "en_s10-l06.mp3",
+  "zh:s10-l06": "zh_s10-l06.mp3",
+  "en:s10-l07": "en_s10-l07.mp3",
+  "zh:s10-l07": "zh_s10-l07.mp3",
+  "en:s11-l03": "en_s11-l03.mp3",
+  "zh:s11-l03": "zh_s11-l03.mp3",
+  "en:s11-l05": "en_s11-l05.mp3",
+  "zh:s11-l05": "zh_s11-l05.mp3",
+  "en:s11-l06": "en_s11-l06.mp3",
+  "zh:s11-l06": "zh_s11-l06.mp3",
+  "en:s11-l07": "en_s11-l07.mp3",
+  "zh:s11-l07": "zh_s11-l07.mp3",
+  "en:s12-l04": "en_s12-l04.mp3",
+  "zh:s12-l04": "zh_s12-l04.mp3",
+  "en:s12-l05": "en_s12-l05.mp3",
+  "zh:s12-l05": "zh_s12-l05.mp3",
+  "en:s12-l06": "en_s12-l06.mp3",
+  "zh:s12-l06": "zh_s12-l06.mp3",
+  "en:s12-l07": "en_s12-l07.mp3",
+  "zh:s12-l07": "zh_s12-l07.mp3",
+  "en:s12-l08": "en_s12-l08.mp3",
+  "zh:s12-l08": "zh_s12-l08.mp3",
+  "en:s13-l02": "en_s13-l02.mp3",
+  "zh:s13-l02": "zh_s13-l02.mp3",
+  "en:s13-l03": "en_s13-l03.mp3",
+  "zh:s13-l03": "zh_s13-l03.mp3",
+  "en:s13-l04": "en_s13-l04.mp3",
+  "zh:s13-l04": "zh_s13-l04.mp3",
+  "en:s13-l05": "en_s13-l05.mp3",
+  "zh:s13-l05": "zh_s13-l05.mp3",
+  "en:s13-l06": "en_s13-l06.mp3",
+  "zh:s13-l06": "zh_s13-l06.mp3",
+  "en:s13-l08": "en_s13-l08.mp3",
+  "zh:s13-l08": "zh_s13-l08.mp3",
+  "en:s14-l01": "en_s14-l01.mp3",
+  "zh:s14-l01": "zh_s14-l01.mp3",
+  "en:s14-l03": "en_s14-l03.mp3",
+  "zh:s14-l03": "zh_s14-l03.mp3",
+  "en:s14-l04": "en_s14-l04.mp3",
+  "zh:s14-l04": "zh_s14-l04.mp3",
+  "en:s14-l04a": "en_s14-l04a.mp3",
+  "zh:s14-l04a": "zh_s14-l04a.mp3",
+  "en:s14-l04b": "en_s14-l04b.mp3",
+  "zh:s14-l04b": "zh_s14-l04b.mp3",
+  "en:s14-l05": "en_s14-l05.mp3",
+  "zh:s14-l05": "zh_s14-l05.mp3",
+  "en:s14-l06": "en_s14-l06.mp3",
+  "zh:s14-l06": "zh_s14-l06.mp3",
+  "en:s14-l07": "en_s14-l07.mp3",
+  "zh:s14-l07": "zh_s14-l07.mp3",
+  "en:s14-l08": "en_s14-l08.mp3",
+  "zh:s14-l08": "zh_s14-l08.mp3",
+  "en:s14-l09": "en_s14-l09.mp3",
+  "zh:s14-l09": "zh_s14-l09.mp3",
+  "en:l1-guide-curtain": "en_l1-guide-curtain.mp3",
+  "zh:l1-guide-curtain": "zh_l1-guide-curtain.mp3",
+  "en:l1-guide-phone": "en_l1-guide-phone.mp3",
+  "zh:l1-guide-phone": "zh_l1-guide-phone.mp3",
+  "en:l1-guide-bird": "en_l1-guide-bird.mp3",
+  "zh:l1-guide-bird": "zh_l1-guide-bird.mp3",
+  "en:l1-guide-bear": "en_l1-guide-bear.mp3",
+  "zh:l1-guide-bear": "zh_l1-guide-bear.mp3",
+  "en:l1-guide-toy-walk": "en_l1-guide-toy-walk.mp3",
+  "zh:l1-guide-toy-walk": "zh_l1-guide-toy-walk.mp3",
+  "en:l1-guide-winder": "en_l1-guide-winder.mp3",
+  "zh:l1-guide-winder": "zh_l1-guide-winder.mp3",
+  "en:l1-guide-luna": "en_l1-guide-luna.mp3",
+  "zh:l1-guide-luna": "zh_l1-guide-luna.mp3",
+  "en:l1-guide-toy-race": "en_l1-guide-toy-race.mp3",
+  "zh:l1-guide-toy-race": "zh_l1-guide-toy-race.mp3",
+  "en:l1-ambient-sun": "en_l1-ambient-sun.mp3",
+  "zh:l1-ambient-sun": "zh_l1-ambient-sun.mp3",
+  "en:l1-ambient-phone": "en_l1-ambient-phone.mp3",
+  "zh:l1-ambient-phone": "zh_l1-ambient-phone.mp3",
+  "en:l1-ambient-bird": "en_l1-ambient-bird.mp3",
+  "zh:l1-ambient-bird": "zh_l1-ambient-bird.mp3",
+  "en:l1-ambient-sleep": "en_l1-ambient-sleep.mp3",
+  "zh:l1-ambient-sleep": "zh_l1-ambient-sleep.mp3",
+  "en:l1-ambient-bear": "en_l1-ambient-bear.mp3",
+  "zh:l1-ambient-bear": "zh_l1-ambient-bear.mp3",
+  "en:l1-ambient-bear-invite": "en_l1-ambient-bear-invite.mp3",
+  "zh:l1-ambient-bear-invite": "zh_l1-ambient-bear-invite.mp3",
+  "en:l1-ambient-walk": "en_l1-ambient-walk.mp3",
+  "zh:l1-ambient-walk": "zh_l1-ambient-walk.mp3",
+  "en:l1-ambient-invite": "en_l1-ambient-invite.mp3",
+  "zh:l1-ambient-invite": "zh_l1-ambient-invite.mp3",
+  "en:l1-ambient-place": "en_l1-ambient-place.mp3",
+  "zh:l1-ambient-place": "zh_l1-ambient-place.mp3",
+  "en:l1-ambient-key": "en_l1-ambient-key.mp3",
+  "zh:l1-ambient-key": "zh_l1-ambient-key.mp3",
+  "en:l1-ambient-playing": "en_l1-ambient-playing.mp3",
+  "zh:l1-ambient-playing": "zh_l1-ambient-playing.mp3",
+  "en:l1-ambient-happy": "en_l1-ambient-happy.mp3",
+  "zh:l1-ambient-happy": "zh_l1-ambient-happy.mp3",
+  "en:l1-gloss-sleep": "en_l1-gloss-sleep.mp3",
+  "zh:l1-gloss-sleep": "zh_l1-gloss-sleep.mp3",
+  "en:l1-gloss-sun": "en_l1-gloss-sun.mp3",
+  "zh:l1-gloss-sun": "zh_l1-gloss-sun.mp3",
+  "en:l1-gloss-listen": "en_l1-gloss-listen.mp3",
+  "zh:l1-gloss-listen": "zh_l1-gloss-listen.mp3",
+  "en:l1-gloss-bear": "en_l1-gloss-bear.mp3",
+  "zh:l1-gloss-bear": "zh_l1-gloss-bear.mp3",
+  "en:l1-gloss-walk": "en_l1-gloss-walk.mp3",
+  "zh:l1-gloss-walk": "zh_l1-gloss-walk.mp3",
+  "en:l1-gloss-run": "en_l1-gloss-run.mp3",
+  "zh:l1-gloss-run": "zh_l1-gloss-run.mp3",
+  "en:l1-gloss-play": "en_l1-gloss-play.mp3",
+  "zh:l1-gloss-play": "zh_l1-gloss-play.mp3",
+  "en:l1-gloss-happy": "en_l1-gloss-happy.mp3",
+  "zh:l1-gloss-happy": "zh_l1-gloss-happy.mp3",
+  "en:l1-gloss-bird": "en_l1-gloss-bird.mp3",
+  "zh:l1-gloss-bird": "zh_l1-gloss-bird.mp3",
+  "en:wake-opening": "en_wake-opening.mp3",
+  "zh:wake-opening": "zh_wake-opening.mp3",
+  "en:wake-meet-luna": "en_wake-meet-luna.mp3",
+  "zh:wake-meet-luna": "zh_wake-meet-luna.mp3",
+  "en:wake-sleeping": "en_wake-sleeping.mp3",
+  "zh:wake-sleeping": "zh_wake-sleeping.mp3",
+  "en:wake-bear-sleeping": "en_wake-bear-sleeping.mp3",
+  "zh:wake-bear-sleeping": "zh_wake-bear-sleeping.mp3",
+  "en:wake-sleep-picture": "en_wake-sleep-picture.mp3",
+  "zh:wake-sleep-picture": "zh_wake-sleep-picture.mp3",
+  "en:wake-sleep-found": "en_wake-sleep-found.mp3",
+  "zh:wake-sleep-found": "zh_wake-sleep-found.mp3",
+  "en:wake-curtain": "en_wake-curtain.mp3",
+  "zh:wake-curtain": "zh_wake-curtain.mp3",
+  "en:wake-tap-curtain": "en_wake-tap-curtain.mp3",
+  "zh:wake-tap-curtain": "zh_wake-tap-curtain.mp3",
+  "en:wake-sun": "en_wake-sun.mp3",
+  "zh:wake-sun": "zh_wake-sun.mp3",
+  "en:wake-sun-bright": "en_wake-sun-bright.mp3",
+  "zh:wake-sun-bright": "zh_wake-sun-bright.mp3",
+  "en:wake-sun-picture": "en_wake-sun-picture.mp3",
+  "zh:wake-sun-picture": "zh_wake-sun-picture.mp3",
+  "en:wake-sun-found": "en_wake-sun-found.mp3",
+  "zh:wake-sun-found": "zh_wake-sun-found.mp3",
+  "en:wake-sun-up": "en_wake-sun-up.mp3",
+  "zh:wake-sun-up": "zh_wake-sun-up.mp3",
+  "en:wake-sun-still": "en_wake-sun-still.mp3",
+  "zh:wake-sun-still": "zh_wake-sun-still.mp3",
+  "en:wake-tap-toy": "en_wake-tap-toy.mp3",
+  "zh:wake-tap-toy": "zh_wake-tap-toy.mp3",
+  "en:wake-toy-call": "en_wake-toy-call.mp3",
+  "zh:wake-toy-call": "zh_wake-toy-call.mp3",
+  "en:wake-bear-up": "en_wake-bear-up.mp3",
+  "zh:wake-bear-up": "zh_wake-bear-up.mp3",
+  "en:wake-bear-picture": "en_wake-bear-picture.mp3",
+  "zh:wake-bear-picture": "zh_wake-bear-picture.mp3",
+  "en:wake-bear-found": "en_wake-bear-found.mp3",
+  "zh:wake-bear-found": "zh_wake-bear-found.mp3",
+  "en:wake-tap-bear": "en_wake-tap-bear.mp3",
+  "zh:wake-tap-bear": "zh_wake-tap-bear.mp3",
+  "en:wake-bear-call": "en_wake-bear-call.mp3",
+  "zh:wake-bear-call": "zh_wake-bear-call.mp3",
+  "en:wake-bird-up": "en_wake-bird-up.mp3",
+  "zh:wake-bird-up": "zh_wake-bird-up.mp3",
+  "en:wake-try-luna": "en_wake-try-luna.mp3",
+  "zh:wake-try-luna": "zh_wake-try-luna.mp3",
+  "en:wake-toy-calls-luna": "en_wake-toy-calls-luna.mp3",
+  "zh:wake-toy-calls-luna": "zh_wake-toy-calls-luna.mp3",
+  "en:wake-bear-calls-luna": "en_wake-bear-calls-luna.mp3",
+  "zh:wake-bear-calls-luna": "zh_wake-bear-calls-luna.mp3",
+  "en:wake-rolled-away": "en_wake-rolled-away.mp3",
+  "zh:wake-rolled-away": "zh_wake-rolled-away.mp3",
+  "en:wake-bear-again": "en_wake-bear-again.mp3",
+  "zh:wake-bear-again": "zh_wake-bear-again.mp3",
+  "en:wake-bear-asks-luna": "en_wake-bear-asks-luna.mp3",
+  "zh:wake-bear-asks-luna": "zh_wake-bear-asks-luna.mp3",
+  "en:wake-luna-hiding": "en_wake-luna-hiding.mp3",
+  "zh:wake-luna-hiding": "zh_wake-luna-hiding.mp3",
+  "en:wake-stumped": "en_wake-stumped.mp3",
+  "zh:wake-stumped": "zh_wake-stumped.mp3",
+  "en:wake-handoff": "en_wake-handoff.mp3",
+  "zh:wake-handoff": "zh_wake-handoff.mp3",
+  "en:wake-toy-needs-you": "en_wake-toy-needs-you.mp3",
+  "zh:wake-toy-needs-you": "zh_wake-toy-needs-you.mp3",
+  "en:wake-bear-magic-words": "en_wake-bear-magic-words.mp3",
+  "zh:wake-bear-magic-words": "zh_wake-bear-magic-words.mp3",
+  "en:wake-voice-magic": "en_wake-voice-magic.mp3",
+  "zh:wake-voice-magic": "zh_wake-voice-magic.mp3",
+  "en:wake-say-with-me": "en_wake-say-with-me.mp3",
+  "zh:wake-say-with-me": "zh_wake-say-with-me.mp3",
+  "en:wake-model": "en_wake-model.mp3",
+  "zh:wake-model": "zh_wake-model.mp3",
+  "en:wake-try-again": "en_wake-try-again.mp3",
+  "zh:wake-try-again": "zh_wake-try-again.mp3",
+  "en:wake-again": "en_wake-again.mp3",
+  "zh:wake-again": "zh_wake-again.mp3",
+  "en:wake-luna-sits": "en_wake-luna-sits.mp3",
+  "zh:wake-luna-sits": "zh_wake-luna-sits.mp3",
+  "en:wake-one-more": "en_wake-one-more.mp3",
+  "zh:wake-one-more": "zh_wake-one-more.mp3",
+  "en:wake-luna-up": "en_wake-luna-up.mp3",
+  "zh:wake-luna-up": "zh_wake-luna-up.mp3",
+  "en:wake-success": "en_wake-success.mp3",
+  "zh:wake-success": "zh_wake-success.mp3",
+  "en:wake-good-morning": "en_wake-good-morning.mp3",
+  "zh:wake-good-morning": "zh_wake-good-morning.mp3",
+  "en:relay-find-ball": "en_relay-find-ball.mp3",
+  "zh:relay-find-ball": "zh_relay-find-ball.mp3",
+  "en:relay-luna-up": "en_relay-luna-up.mp3",
+  "zh:relay-luna-up": "zh_relay-luna-up.mp3",
+  "en:relay-what-to-do": "en_relay-what-to-do.mp3",
+  "zh:relay-what-to-do": "zh_relay-what-to-do.mp3",
+  "en:relay-new-toy": "en_relay-new-toy.mp3",
+  "zh:relay-new-toy": "zh_relay-new-toy.mp3",
+  "en:relay-meet-puppy": "en_relay-meet-puppy.mp3",
+  "zh:relay-meet-puppy": "zh_relay-meet-puppy.mp3",
+  "en:relay-puppy-wants-play": "en_relay-puppy-wants-play.mp3",
+  "zh:relay-puppy-wants-play": "zh_relay-puppy-wants-play.mp3",
+  "en:relay-hello-puppy": "en_relay-hello-puppy.mp3",
+  "zh:relay-hello-puppy": "zh_relay-hello-puppy.mp3",
+  "en:relay-friends": "en_relay-friends.mp3",
+  "zh:relay-friends": "zh_relay-friends.mp3",
+  "en:relay-bear-there": "en_relay-bear-there.mp3",
+  "zh:relay-bear-there": "zh_relay-bear-there.mp3",
+  "en:relay-ball": "en_relay-ball.mp3",
+  "zh:relay-ball": "zh_relay-ball.mp3",
+  "en:relay-ball-bounces": "en_relay-ball-bounces.mp3",
+  "zh:relay-ball-bounces": "zh_relay-ball-bounces.mp3",
+  "en:relay-found-ball": "en_relay-found-ball.mp3",
+  "zh:relay-found-ball": "zh_relay-found-ball.mp3",
+  "en:relay-toy-walks": "en_relay-toy-walks.mp3",
+  "zh:relay-toy-walks": "zh_relay-toy-walks.mp3",
+  "en:relay-can-walk": "en_relay-can-walk.mp3",
+  "zh:relay-can-walk": "zh_relay-can-walk.mp3",
+  "en:relay-walk-to-ball": "en_relay-walk-to-ball.mp3",
+  "zh:relay-walk-to-ball": "zh_relay-walk-to-ball.mp3",
+  "en:relay-walk-question": "en_relay-walk-question.mp3",
+  "zh:relay-walk-question": "zh_relay-walk-question.mp3",
+  "en:relay-walk-correct": "en_relay-walk-correct.mp3",
+  "zh:relay-walk-correct": "zh_relay-walk-correct.mp3",
+  "en:relay-walks-back": "en_relay-walks-back.mp3",
+  "zh:relay-walks-back": "zh_relay-walks-back.mp3",
+  "en:relay-can-run": "en_relay-can-run.mp3",
+  "zh:relay-can-run": "zh_relay-can-run.mp3",
+  "en:relay-toy-runs": "en_relay-toy-runs.mp3",
+  "zh:relay-toy-runs": "zh_relay-toy-runs.mp3",
+  "en:relay-too-far": "en_relay-too-far.mp3",
+  "zh:relay-too-far": "zh_relay-too-far.mp3",
+  "en:relay-run-question": "en_relay-run-question.mp3",
+  "zh:relay-run-question": "zh_relay-run-question.mp3",
+  "en:relay-run-correct": "en_relay-run-correct.mp3",
+  "zh:relay-run-correct": "zh_relay-run-correct.mp3",
+  "en:relay-dog-can-run": "en_relay-dog-can-run.mp3",
+  "zh:relay-dog-can-run": "zh_relay-dog-can-run.mp3",
+  "en:relay-dog-runs": "en_relay-dog-runs.mp3",
+  "zh:relay-dog-runs": "zh_relay-dog-runs.mp3",
+  "en:relay-practice-question": "en_relay-practice-question.mp3",
+  "zh:relay-practice-question": "zh_relay-practice-question.mp3",
+  "en:relay-practice-run": "en_relay-practice-run.mp3",
+  "zh:relay-practice-run": "zh_relay-practice-run.mp3",
+  "en:relay-practice-result": "en_relay-practice-result.mp3",
+  "zh:relay-practice-result": "zh_relay-practice-result.mp3",
+  "en:relay-bear-shows": "en_relay-bear-shows.mp3",
+  "zh:relay-bear-shows": "zh_relay-bear-shows.mp3",
+  "en:relay-bear-can-stop": "en_relay-bear-can-stop.mp3",
+  "zh:relay-bear-can-stop": "zh_relay-bear-can-stop.mp3",
+  "en:relay-bear-stops": "en_relay-bear-stops.mp3",
+  "zh:relay-bear-stops": "zh_relay-bear-stops.mp3",
+  "en:relay-roll-back": "en_relay-roll-back.mp3",
+  "zh:relay-roll-back": "zh_relay-roll-back.mp3",
+  "en:relay-come-here": "en_relay-come-here.mp3",
+  "zh:relay-come-here": "zh_relay-come-here.mp3",
+  "en:relay-play": "en_relay-play.mp3",
+  "zh:relay-play": "zh_relay-play.mp3",
+  "en:relay-play-goal": "en_relay-play-goal.mp3",
+  "zh:relay-play-goal": "zh_relay-play-goal.mp3",
+  "en:relay-toy-ready": "en_relay-toy-ready.mp3",
+  "zh:relay-toy-ready": "zh_relay-toy-ready.mp3",
+  "en:relay-help-luna": "en_relay-help-luna.mp3",
+  "zh:relay-help-luna": "zh_relay-help-luna.mp3",
+  "en:relay-walk": "en_relay-walk.mp3",
+  "zh:relay-walk": "zh_relay-walk.mp3",
+  "en:relay-walk-command": "en_relay-walk-command.mp3",
+  "zh:relay-walk-command": "zh_relay-walk-command.mp3",
+  "en:relay-stop-by-ball": "en_relay-stop-by-ball.mp3",
+  "zh:relay-stop-by-ball": "zh_relay-stop-by-ball.mp3",
+  "en:relay-kick-ball": "en_relay-kick-ball.mp3",
+  "zh:relay-kick-ball": "zh_relay-kick-ball.mp3",
+  "en:relay-ball-stopped": "en_relay-ball-stopped.mp3",
+  "zh:relay-ball-stopped": "zh_relay-ball-stopped.mp3",
+  "en:relay-your-turn": "en_relay-your-turn.mp3",
+  "zh:relay-your-turn": "zh_relay-your-turn.mp3",
+  "en:relay-run-prompt": "en_relay-run-prompt.mp3",
+  "zh:relay-run-prompt": "zh_relay-run-prompt.mp3",
+  "en:relay-run": "en_relay-run.mp3",
+  "zh:relay-run": "zh_relay-run.mp3",
+  "en:relay-dog-ready": "en_relay-dog-ready.mp3",
+  "zh:relay-dog-ready": "zh_relay-dog-ready.mp3",
+  "en:relay-go-dog": "en_relay-go-dog.mp3",
+  "zh:relay-go-dog": "zh_relay-go-dog.mp3",
+  "en:relay-roll-to-bear": "en_relay-roll-to-bear.mp3",
+  "zh:relay-roll-to-bear": "zh_relay-roll-to-bear.mp3",
+  "en:relay-bear-gets": "en_relay-bear-gets.mp3",
+  "zh:relay-bear-gets": "zh_relay-bear-gets.mp3",
+  "en:relay-back-to-luna": "en_relay-back-to-luna.mp3",
+  "zh:relay-back-to-luna": "zh_relay-back-to-luna.mp3",
+  "en:relay-luna-catches": "en_relay-luna-catches.mp3",
+  "zh:relay-luna-catches": "zh_relay-luna-catches.mp3",
+  "en:relay-tease-puppy": "en_relay-tease-puppy.mp3",
+  "zh:relay-tease-puppy": "zh_relay-tease-puppy.mp3",
+  "en:relay-played": "en_relay-played.mp3",
+  "zh:relay-played": "zh_relay-played.mp3",
+  "en:bedtime-moon": "en_bedtime-moon.mp3",
+  "zh:bedtime-moon": "zh_bedtime-moon.mp3",
+  "en:bedtime-night": "en_bedtime-night.mp3",
+  "zh:bedtime-night": "zh_bedtime-night.mp3",
+  "en:bedtime-time": "en_bedtime-time.mp3",
+  "zh:bedtime-time": "zh_bedtime-time.mp3",
+  "en:bedtime-still-play": "en_bedtime-still-play.mp3",
+  "zh:bedtime-still-play": "zh_bedtime-still-play.mp3",
+  "en:bedtime-toy-goal": "en_bedtime-toy-goal.mp3",
+  "zh:bedtime-toy-goal": "zh_bedtime-toy-goal.mp3",
+  "en:bedtime-bear-goal": "en_bedtime-bear-goal.mp3",
+  "zh:bedtime-bear-goal": "zh_bedtime-bear-goal.mp3",
+  "en:bedtime-toy-urge": "en_bedtime-toy-urge.mp3",
+  "zh:bedtime-toy-urge": "zh_bedtime-toy-urge.mp3",
+  "en:bedtime-bear-urge": "en_bedtime-bear-urge.mp3",
+  "zh:bedtime-bear-urge": "zh_bedtime-bear-urge.mp3",
+  "en:bedtime-play-more": "en_bedtime-play-more.mp3",
+  "zh:bedtime-play-more": "zh_bedtime-play-more.mp3",
+  "en:bedtime-can-close": "en_bedtime-can-close.mp3",
+  "zh:bedtime-can-close": "zh_bedtime-can-close.mp3",
+  "en:bedtime-close-help": "en_bedtime-close-help.mp3",
+  "zh:bedtime-close-help": "zh_bedtime-close-help.mp3",
+  "en:bedtime-close": "en_bedtime-close.mp3",
+  "zh:bedtime-close": "zh_bedtime-close.mp3",
+  "en:bedtime-closed": "en_bedtime-closed.mp3",
+  "zh:bedtime-closed": "zh_bedtime-closed.mp3",
+  "en:bedtime-bear-tired": "en_bedtime-bear-tired.mp3",
+  "zh:bedtime-bear-tired": "zh_bedtime-bear-tired.mp3",
+  "en:bedtime-match-model": "en_bedtime-match-model.mp3",
+  "zh:bedtime-match-model": "zh_bedtime-match-model.mp3",
+  "en:bedtime-match-close": "en_bedtime-match-close.mp3",
+  "zh:bedtime-match-close": "zh_bedtime-match-close.mp3",
+  "en:bedtime-match-sleep": "en_bedtime-match-sleep.mp3",
+  "zh:bedtime-match-sleep": "zh_bedtime-match-sleep.mp3",
+  "en:bedtime-close-yes": "en_bedtime-close-yes.mp3",
+  "zh:bedtime-close-yes": "zh_bedtime-close-yes.mp3",
+  "en:bedtime-stay": "en_bedtime-stay.mp3",
+  "zh:bedtime-stay": "zh_bedtime-stay.mp3",
+  "en:bedtime-sleep-with-me": "en_bedtime-sleep-with-me.mp3",
+  "zh:bedtime-sleep-with-me": "zh_bedtime-sleep-with-me.mp3",
+  "en:bedtime-yes-bear": "en_bedtime-yes-bear.mp3",
+  "zh:bedtime-yes-bear": "zh_bedtime-yes-bear.mp3",
+  "en:bedtime-luna-bed": "en_bedtime-luna-bed.mp3",
+  "zh:bedtime-luna-bed": "zh_bedtime-luna-bed.mp3",
+  "en:bedtime-luna-seat": "en_bedtime-luna-seat.mp3",
+  "zh:bedtime-luna-seat": "zh_bedtime-luna-seat.mp3",
+  "en:bedtime-night-to-toy": "en_bedtime-night-to-toy.mp3",
+  "zh:bedtime-night-to-toy": "zh_bedtime-night-to-toy.mp3",
+  "en:bedtime-night-to-luna": "en_bedtime-night-to-luna.mp3",
+  "zh:bedtime-night-to-luna": "zh_bedtime-night-to-luna.mp3",
+  "en:bedtime-night-model": "en_bedtime-night-model.mp3",
+  "zh:bedtime-night-model": "zh_bedtime-night-model.mp3",
+  "en:bedtime-night-yes": "en_bedtime-night-yes.mp3",
+  "zh:bedtime-night-yes": "zh_bedtime-night-yes.mp3",
+  "en:bedtime-your-turn": "en_bedtime-your-turn.mp3",
+  "zh:bedtime-your-turn": "zh_bedtime-your-turn.mp3",
+  "en:bedtime-magic-words": "en_bedtime-magic-words.mp3",
+  "zh:bedtime-magic-words": "zh_bedtime-magic-words.mp3",
+  "en:bedtime-ask-help": "en_bedtime-ask-help.mp3",
+  "zh:bedtime-ask-help": "zh_bedtime-ask-help.mp3",
+  "en:bedtime-say-to-toy": "en_bedtime-say-to-toy.mp3",
+  "zh:bedtime-say-to-toy": "zh_bedtime-say-to-toy.mp3",
+  "en:bedtime-say-to-bear": "en_bedtime-say-to-bear.mp3",
+  "zh:bedtime-say-to-bear": "zh_bedtime-say-to-bear.mp3",
+  "en:bedtime-night-luna": "en_bedtime-night-luna.mp3",
+  "zh:bedtime-night-luna": "zh_bedtime-night-luna.mp3",
+  "en:bedtime-good-night-model": "en_bedtime-good-night-model.mp3",
+  "zh:bedtime-good-night-model": "zh_bedtime-good-night-model.mp3",
+  "en:bedtime-toy-asleep": "en_bedtime-toy-asleep.mp3",
+  "zh:bedtime-toy-asleep": "zh_bedtime-toy-asleep.mp3",
+  "en:bedtime-bear-asleep": "en_bedtime-bear-asleep.mp3",
+  "zh:bedtime-bear-asleep": "zh_bedtime-bear-asleep.mp3",
+  "en:bedtime-luna-whisper": "en_bedtime-luna-whisper.mp3",
+  "zh:bedtime-luna-whisper": "zh_bedtime-luna-whisper.mp3",
+  "en:bedtime-asleep": "en_bedtime-asleep.mp3",
+  "zh:bedtime-asleep": "zh_bedtime-asleep.mp3",
+  "zh:relay-book-puppy-hi-seed": "zh_relay-book-puppy-hi-seed.mp3",
+  "en:relay-book-walk-command": "en_relay-book-walk-command.mp3",
+  "zh:relay-book-team-kick": "zh_relay-book-team-kick.mp3",
+  "en:relay-book-puppy-label": "en_relay-book-puppy-label.mp3",
+  "en:relay-book-ball-label": "en_relay-book-ball-label.mp3",
+  "en:relay-book-walk-label": "en_relay-book-walk-label.mp3",
+  "en:relay-book-run-label": "en_relay-book-run-label.mp3",
+  "en:relay-book-ball-instruction": "en_relay-book-ball-instruction.mp3",
+  "en:relay-book-walk-instruction": "en_relay-book-walk-instruction.mp3",
+  "en:relay-book-run-practice-instruction": "en_relay-book-run-practice-instruction.mp3",
+  "en:relay-book-walk-command-instruction": "en_relay-book-walk-command-instruction.mp3",
+  "en:relay-book-run-recall-instruction": "en_relay-book-run-recall-instruction.mp3",
+  "en:relay-book-mic-help": "en_relay-book-mic-help.mp3",
+  "en:relay-book-ball-still": "en_relay-book-ball-still.mp3",
+  "en:relay-book-puppy-waits": "en_relay-book-puppy-waits.mp3",
+  "en:relay-book-retry": "en_relay-book-retry.mp3",
+  "en:relay-book-puppy-hi": "en_relay-book-puppy-hi.mp3",
+  "zh:relay-book-welcome": "zh_relay-book-welcome.mp3",
+  "zh:relay-book-see-puppy": "zh_relay-book-see-puppy.mp3",
+  "zh:relay-book-ball-intro": "zh_relay-book-ball-intro.mp3",
+  "zh:relay-book-ball-instruction": "zh_relay-book-ball-instruction.mp3",
+  "zh:relay-book-demo-intro": "zh_relay-book-demo-intro.mp3",
+  "zh:relay-book-walk-instruction": "zh_relay-book-walk-instruction.mp3",
+  "zh:relay-book-puppy-practice": "zh_relay-book-puppy-practice.mp3",
+  "zh:relay-book-run-practice-instruction": "zh_relay-book-run-practice-instruction.mp3",
+  "zh:relay-book-team-goal": "zh_relay-book-team-goal.mp3",
+  "zh:relay-book-walk-command-instruction": "zh_relay-book-walk-command-instruction.mp3",
+  "zh:relay-book-ball-still": "zh_relay-book-ball-still.mp3",
+  "zh:relay-book-puppy-waits": "zh_relay-book-puppy-waits.mp3",
+  "zh:relay-book-run-recall-instruction": "zh_relay-book-run-recall-instruction.mp3",
+  "zh:relay-book-mic-help": "zh_relay-book-mic-help.mp3",
+  "zh:relay-book-retry": "zh_relay-book-retry.mp3",
+  "zh:relay-book-thanks": "zh_relay-book-thanks.mp3",
+  "zh:relay-book-puppy-hi": "zh_relay-book-puppy-hi.mp3",
+  "en:relay-book-ball-rolls": "en_relay-book-ball-rolls.mp3",
+  "zh:relay-book-invite-the-toys": "zh_relay-book-invite-the-toys.mp3",
+  "zh:relay-book-puppy-peeks": "zh_relay-book-puppy-peeks.mp3",
+  "zh:relay-book-show-the-way": "zh_relay-book-show-the-way.mp3",
+  "zh:relay-book-puppy-comes-out": "zh_relay-book-puppy-comes-out.mp3",
+  "zh:relay-book-luna-conducts": "zh_relay-book-luna-conducts.mp3",
+  "zh:relay-book-happy-together": "zh_relay-book-happy-together.mp3",
+  "en:relay-book-toy-is-walking": "en_relay-book-toy-is-walking.mp3",
+  "en:relay-book-toy-is-running": "en_relay-book-toy-is-running.mp3",
+  "en:relay-book-puppy-walks": "en_relay-book-puppy-walks.mp3",
+  "en:relay-book-run-command": "en_relay-book-run-command.mp3",
+  "en:relay-book-ball-command": "en_relay-book-ball-command.mp3",
+  "zh:relay-book-noun-instruction": "zh_relay-book-noun-instruction.mp3",
+  "zh:relay-book-hide-under-bed": "zh_relay-book-hide-under-bed.mp3",
+  "zh:relay-book-toy-walk-story": "zh_relay-book-toy-walk-story.mp3",
+  "zh:relay-book-toy-run-story": "zh_relay-book-toy-run-story.mp3",
+  "en:relay-book-puppies-like-balls": "en_relay-book-puppies-like-balls.mp3",
+  "zh:relay-book-opening-feeling": "zh_relay-book-opening-feeling.mp3",
+  "zh:relay-book-invite-to-rug": "zh_relay-book-invite-to-rug.mp3",
+  "zh:relay-book-catch-ball": "zh_relay-book-catch-ball.mp3",
+  "zh:relay-book-bear-waits": "zh_relay-book-bear-waits.mp3",
+  "zh:relay-book-playing-together": "zh_relay-book-playing-together.mp3",
+  "zh:relay-book-new-friends": "zh_relay-book-new-friends.mp3",
+  "zh:relay-book-come-play": "zh_relay-book-come-play.mp3",
+  "en:relay-book-come-play": "en_relay-book-come-play.mp3",
+  "zh:relay-book-identify-puppy": "zh_relay-book-identify-puppy.mp3",
+  "zh:relay-book-identify-ball": "zh_relay-book-identify-ball.mp3",
+  "zh:relay-book-identify-walk": "zh_relay-book-identify-walk.mp3",
+  "zh:relay-book-identify-run": "zh_relay-book-identify-run.mp3",
+  "en:bedtime-book-toy-sleepy": "en_bedtime-book-toy-sleepy.mp3",
+  "en:bedtime-book-luna-moon": "en_bedtime-book-luna-moon.mp3",
+  "en:bedtime-book-open-label": "en_bedtime-book-open-label.mp3",
+  "en:bedtime-book-curtains-open": "en_bedtime-book-curtains-open.mp3",
+  "en:bedtime-book-moon-hides": "en_bedtime-book-moon-hides.mp3",
+  "en:bedtime-book-open-help": "en_bedtime-book-open-help.mp3",
+  "en:bedtime-book-hello-moon": "en_bedtime-book-hello-moon.mp3",
+  "en:bedtime-book-toy-rests": "en_bedtime-book-toy-rests.mp3",
+  "en:bedtime-book-close-label": "en_bedtime-book-close-label.mp3",
+  "en:bedtime-book-curtains-close": "en_bedtime-book-curtains-close.mp3",
+  "en:bedtime-book-match-instruction": "en_bedtime-book-match-instruction.mp3",
+  "en:bedtime-book-match-feedback": "en_bedtime-book-match-feedback.mp3",
+  "en:bedtime-book-one-more-look": "en_bedtime-book-one-more-look.mp3",
+  "en:bedtime-book-close-help": "en_bedtime-book-close-help.mp3",
+  "en:bedtime-book-quiet-invitation": "en_bedtime-book-quiet-invitation.mp3",
+  "en:bedtime-book-to-toy": "en_bedtime-book-to-toy.mp3",
+  "en:bedtime-book-to-bear": "en_bedtime-book-to-bear.mp3",
+  "en:bedtime-book-to-luna": "en_bedtime-book-to-luna.mp3",
+  "zh:bedtime-book-toy-sleepy-story": "zh_bedtime-book-toy-sleepy-story.mp3",
+  "zh:bedtime-book-luna-moon": "zh_bedtime-book-luna-moon.mp3",
+  "zh:bedtime-book-moon-appears": "zh_bedtime-book-moon-appears.mp3",
+  "zh:bedtime-book-moon-hides": "zh_bedtime-book-moon-hides.mp3",
+  "zh:bedtime-book-open-help": "zh_bedtime-book-open-help.mp3",
+  "zh:bedtime-book-moon-waiting": "zh_bedtime-book-moon-waiting.mp3",
+  "zh:bedtime-book-rest-story": "zh_bedtime-book-rest-story.mp3",
+  "zh:bedtime-book-last-peek": "zh_bedtime-book-last-peek.mp3",
+  "zh:bedtime-book-close-help": "zh_bedtime-book-close-help.mp3",
+  "zh:bedtime-book-bear-makes-room": "zh_bedtime-book-bear-makes-room.mp3",
+  "zh:bedtime-book-bear-invites-story": "zh_bedtime-book-bear-invites-story.mp3",
+  "zh:bedtime-book-luna-yes": "zh_bedtime-book-luna-yes.mp3",
+  "zh:bedtime-book-luna-comes-close": "zh_bedtime-book-luna-comes-close.mp3",
+  "zh:bedtime-book-goodnight-meaning": "zh_bedtime-book-goodnight-meaning.mp3",
+  "zh:bedtime-book-quiet-invitation": "zh_bedtime-book-quiet-invitation.mp3",
+  "zh:bedtime-book-to-toy": "zh_bedtime-book-to-toy.mp3",
+  "zh:bedtime-book-to-bear": "zh_bedtime-book-to-bear.mp3",
+  "zh:bedtime-book-to-luna": "zh_bedtime-book-to-luna.mp3",
+  "zh:bedtime-book-safe-together": "zh_bedtime-book-safe-together.mp3",
+  "en:bedtime-book-toy-explore": "en_bedtime-book-toy-explore.mp3",
+  "en:bedtime-book-bear-explore": "en_bedtime-book-bear-explore.mp3",
+  "en:bedtime-book-lamp-explore": "en_bedtime-book-lamp-explore.mp3",
+  "en:bedtime-book-choose-instruction": "en_bedtime-book-choose-instruction.mp3",
+  "zh:bedtime-book-choose-instruction": "zh_bedtime-book-choose-instruction.mp3",
+  "en:bedtime-book-retry": "en_bedtime-book-retry.mp3",
+  "zh:bedtime-book-retry": "zh_bedtime-book-retry.mp3",
+  "zh:bedtime-book-match-instruction": "zh_bedtime-book-match-instruction.mp3",
+  "en:bedtime-book-mic-instruction": "en_bedtime-book-mic-instruction.mp3",
+  "zh:bedtime-book-mic-instruction": "zh_bedtime-book-mic-instruction.mp3",
+  "en:bedtime-book-night-everyone": "en_bedtime-book-night-everyone.mp3",
+  "en:bedtime-book-moon-label": "en_bedtime-book-moon-label.mp3",
+  "zh:bedtime-book-moon-reveal": "zh_bedtime-book-moon-reveal.mp3",
+  "audio/lesson2/en/any-choice--2b07ffe363c4.mp3": "audio_lesson2_en_any-choice--2b07ffe363c4.mp3.mp3",
+  "audio/lesson2/en/awake.mp3": "audio_lesson2_en_awake.mp3.mp3",
+  "audio/lesson2/en/bear-happy.mp3": "audio_lesson2_en_bear-happy.mp3.mp3",
+  "audio/lesson2/en/choose--5eed76685cdf.mp3": "audio_lesson2_en_choose--5eed76685cdf.mp3.mp3",
+  "audio/lesson2/en/clear--7e1cb8a04c3b.mp3": "audio_lesson2_en_clear--7e1cb8a04c3b.mp3.mp3",
+  "audio/lesson2/en/dress-up.mp3": "audio_lesson2_en_dress-up.mp3.mp3",
+  "audio/lesson2/en/find-bear.mp3": "audio_lesson2_en_find-bear.mp3.mp3",
+  "audio/lesson2/en/find-sun.mp3": "audio_lesson2_en_find-sun.mp3.mp3",
+  "audio/lesson2/en/friends-happy--3d83f5df4b4f.mp3": "audio_lesson2_en_friends-happy--3d83f5df4b4f.mp3.mp3",
+  "audio/lesson2/en/glowing--0e0314268c9a.mp3": "audio_lesson2_en_glowing--0e0314268c9a.mp3.mp3",
+  "audio/lesson2/en/happy.mp3": "audio_lesson2_en_happy.mp3.mp3",
+  "audio/lesson2/en/listen-again.mp3": "audio_lesson2_en_listen-again.mp3.mp3",
+  "audio/lesson2/en/made-it-happen--fb68c2d5f77f.mp3": "audio_lesson2_en_made-it-happen--fb68c2d5f77f.mp3.mp3",
+  "audio/lesson2/en/next-play.mp3": "audio_lesson2_en_next-play.mp3.mp3",
+  "audio/lesson2/en/open-or-close--19677f4c7a2c.mp3": "audio_lesson2_en_open-or-close--19677f4c7a2c.mp3.mp3",
+  "audio/lesson2/en/open-sleep.mp3": "audio_lesson2_en_open-sleep.mp3.mp3",
+  "audio/lesson2/en/pick-one--f4d543bfd2d9.mp3": "audio_lesson2_en_pick-one--f4d543bfd2d9.mp3.mp3",
+  "audio/lesson2/en/pushes.mp3": "audio_lesson2_en_pushes.mp3.mp3",
+  "audio/lesson2/en/ready-play.mp3": "audio_lesson2_en_ready-play.mp3.mp3",
+  "audio/lesson2/en/ready.mp3": "audio_lesson2_en_ready.mp3.mp3",
+  "audio/lesson2/en/record-say-once.mp3": "audio_lesson2_en_record-say-once.mp3.mp3",
+  "audio/lesson2/en/recorded.mp3": "audio_lesson2_en_recorded.mp3.mp3",
+  "audio/lesson2/en/replay--cb7d3b29a0be.mp3": "audio_lesson2_en_replay--cb7d3b29a0be.mp3.mp3",
+  "audio/lesson2/en/runners-ready--8840dc5a8629.mp3": "audio_lesson2_en_runners-ready--8840dc5a8629.mp3.mp3",
+  "audio/lesson2/en/runs.mp3": "audio_lesson2_en_runs.mp3.mp3",
+  "audio/lesson2/en/source-bird.mp3": "audio_lesson2_en_source-bird.mp3.mp3",
+  "audio/lesson2/en/source-phone.mp3": "audio_lesson2_en_source-phone.mp3.mp3",
+  "audio/lesson2/en/source-question--20b0489e2429.mp3": "audio_lesson2_en_source-question--20b0489e2429.mp3.mp3",
+  "audio/lesson2/en/sun.mp3": "audio_lesson2_en_sun.mp3.mp3",
+  "audio/lesson2/en/the-toy.mp3": "audio_lesson2_en_the-toy.mp3.mp3",
+  "audio/lesson2/en/together.mp3": "audio_lesson2_en_together.mp3.mp3",
+  "audio/lesson2/en/toy-wait.mp3": "audio_lesson2_en_toy-wait.mp3.mp3",
+  "audio/lesson2/en/try-record--1d6daf4f7dda.mp3": "audio_lesson2_en_try-record--1d6daf4f7dda.mp3.mp3",
+  "audio/lesson2/en/wake.mp3": "audio_lesson2_en_wake.mp3.mp3",
+  "audio/lesson2/en/walk-or-run--2e92ecee6321.mp3": "audio_lesson2_en_walk-or-run--2e92ecee6321.mp3.mp3",
+  "audio/lesson2/en/walks--10ce3232c6dc.mp3": "audio_lesson2_en_walks--10ce3232c6dc.mp3.mp3",
+  "audio/lesson2/en/want-play.mp3": "audio_lesson2_en_want-play.mp3.mp3",
+  "audio/lesson2/en/which-friend.mp3": "audio_lesson2_en_which-friend.mp3.mp3",
+  "audio/lesson2/en/your-turn.mp3": "audio_lesson2_en_your-turn.mp3.mp3",
+  "audio/lesson2/reaction/luna-natural-giggle.mp3": "audio_lesson2_reaction_luna-natural-giggle.mp3.mp3",
+  "audio/lesson2/words/bear.mp3": "audio_lesson2_words_bear.mp3.mp3",
+  "audio/lesson2/words/happy.mp3": "audio_lesson2_words_happy.mp3.mp3",
+  "audio/lesson2/words/listen.mp3": "audio_lesson2_words_listen.mp3.mp3",
+  "audio/lesson2/words/play.mp3": "audio_lesson2_words_play.mp3.mp3",
+  "audio/lesson2/words/run.mp3": "audio_lesson2_words_run.mp3.mp3",
+  "audio/lesson2/words/sleep.mp3": "audio_lesson2_words_sleep.mp3.mp3",
+  "audio/lesson2/words/sun.mp3": "audio_lesson2_words_sun.mp3.mp3",
+  "audio/lesson2/words/walk.mp3": "audio_lesson2_words_walk.mp3.mp3",
+  "audio/lesson2/zh/any-choice--13c49114ff03.mp3": "audio_lesson2_zh_any-choice--13c49114ff03.mp3.mp3",
+  "audio/lesson2/zh/awake.mp3": "audio_lesson2_zh_awake.mp3.mp3",
+  "audio/lesson2/zh/bear-happy.mp3": "audio_lesson2_zh_bear-happy.mp3.mp3",
+  "audio/lesson2/zh/choose.mp3": "audio_lesson2_zh_choose.mp3.mp3",
+  "audio/lesson2/zh/clear--9cf77b4c5b06.mp3": "audio_lesson2_zh_clear--9cf77b4c5b06.mp3.mp3",
+  "audio/lesson2/zh/dress-up.mp3": "audio_lesson2_zh_dress-up.mp3.mp3",
+  "audio/lesson2/zh/find-bear.mp3": "audio_lesson2_zh_find-bear.mp3.mp3",
+  "audio/lesson2/zh/find-sun.mp3": "audio_lesson2_zh_find-sun.mp3.mp3",
+  "audio/lesson2/zh/friends-happy--1c2cf65f6e0a.mp3": "audio_lesson2_zh_friends-happy--1c2cf65f6e0a.mp3.mp3",
+  "audio/lesson2/zh/glowing--750581cb33f2.mp3": "audio_lesson2_zh_glowing--750581cb33f2.mp3.mp3",
+  "audio/lesson2/zh/happy.mp3": "audio_lesson2_zh_happy.mp3.mp3",
+  "audio/lesson2/zh/listen-again.mp3": "audio_lesson2_zh_listen-again.mp3.mp3",
+  "audio/lesson2/zh/made-it-happen--7e1f98b4c50e.mp3": "audio_lesson2_zh_made-it-happen--7e1f98b4c50e.mp3.mp3",
+  "audio/lesson2/zh/next-play.mp3": "audio_lesson2_zh_next-play.mp3.mp3",
+  "audio/lesson2/zh/open-or-close--de6edb13a05b.mp3": "audio_lesson2_zh_open-or-close--de6edb13a05b.mp3.mp3",
+  "audio/lesson2/zh/open-sleep.mp3": "audio_lesson2_zh_open-sleep.mp3.mp3",
+  "audio/lesson2/zh/pick-one--398116849599.mp3": "audio_lesson2_zh_pick-one--398116849599.mp3.mp3",
+  "audio/lesson2/zh/pushes.mp3": "audio_lesson2_zh_pushes.mp3.mp3",
+  "audio/lesson2/zh/ready-play.mp3": "audio_lesson2_zh_ready-play.mp3.mp3",
+  "audio/lesson2/zh/ready.mp3": "audio_lesson2_zh_ready.mp3.mp3",
+  "audio/lesson2/zh/record-say-once--5cdce11b62e8.mp3": "audio_lesson2_zh_record-say-once--5cdce11b62e8.mp3.mp3",
+  "audio/lesson2/zh/recorded.mp3": "audio_lesson2_zh_recorded.mp3.mp3",
+  "audio/lesson2/zh/replay--7cdb1ce65ed4.mp3": "audio_lesson2_zh_replay--7cdb1ce65ed4.mp3.mp3",
+  "audio/lesson2/zh/runners-ready--b1dac1ceff74.mp3": "audio_lesson2_zh_runners-ready--b1dac1ceff74.mp3.mp3",
+  "audio/lesson2/zh/runs.mp3": "audio_lesson2_zh_runs.mp3.mp3",
+  "audio/lesson2/zh/source-bird.mp3": "audio_lesson2_zh_source-bird.mp3.mp3",
+  "audio/lesson2/zh/source-phone.mp3": "audio_lesson2_zh_source-phone.mp3.mp3",
+  "audio/lesson2/zh/source-question--7feac04beef6.mp3": "audio_lesson2_zh_source-question--7feac04beef6.mp3.mp3",
+  "audio/lesson2/zh/sun.mp3": "audio_lesson2_zh_sun.mp3.mp3",
+  "audio/lesson2/zh/the-toy.mp3": "audio_lesson2_zh_the-toy.mp3.mp3",
+  "audio/lesson2/zh/together.mp3": "audio_lesson2_zh_together.mp3.mp3",
+  "audio/lesson2/zh/toy-wait.mp3": "audio_lesson2_zh_toy-wait.mp3.mp3",
+  "audio/lesson2/zh/try-record.mp3": "audio_lesson2_zh_try-record.mp3.mp3",
+  "audio/lesson2/zh/wake.mp3": "audio_lesson2_zh_wake.mp3.mp3",
+  "audio/lesson2/zh/walk-or-run--ec664fa79153.mp3": "audio_lesson2_zh_walk-or-run--ec664fa79153.mp3.mp3",
+  "audio/lesson2/zh/walks--968e46d050ec.mp3": "audio_lesson2_zh_walks--968e46d050ec.mp3.mp3",
+  "audio/lesson2/zh/want-play.mp3": "audio_lesson2_zh_want-play.mp3.mp3",
+  "audio/lesson2/zh/which-friend.mp3": "audio_lesson2_zh_which-friend.mp3.mp3",
+  "audio/lesson2/zh/your-turn.mp3": "audio_lesson2_zh_your-turn.mp3.mp3",
+  "en:l3-curtain-open-1": "en_l3-curtain-open-1.mp3",
+  "en:l3-curtain-open-2": "en_l3-curtain-open-2.mp3",
+  "en:l3-curtain-close-1": "en_l3-curtain-close-1.mp3",
+  "en:l3-curtain-close-2": "en_l3-curtain-close-2.mp3",
+  "en:l3-sun-1": "en_l3-sun-1.mp3",
+  "en:l3-sun-2": "en_l3-sun-2.mp3",
+  "en:l3-listen-1": "en_l3-listen-1.mp3",
+  "en:l3-listen-2": "en_l3-listen-2.mp3",
+  "en:l3-bear-1": "en_l3-bear-1.mp3",
+  "en:l3-bear-2": "en_l3-bear-2.mp3",
+  "en:l3-sleep-1": "en_l3-sleep-1.mp3",
+  "en:l3-sleep-2": "en_l3-sleep-2.mp3",
+  "en:l3-walk-1": "en_l3-walk-1.mp3",
+  "en:l3-walk-2": "en_l3-walk-2.mp3",
+  "en:l3-run-1": "en_l3-run-1.mp3",
+  "en:l3-run-2": "en_l3-run-2.mp3",
+  "en:l3-play-1": "en_l3-play-1.mp3",
+  "en:l3-play-2": "en_l3-play-2.mp3",
+  "en:l3-happy-1": "en_l3-happy-1.mp3",
+  "en:l3-happy-2": "en_l3-happy-2.mp3",
+  "en:l3-big-1": "en_l3-big-1.mp3",
+  "en:l3-big-2": "en_l3-big-2.mp3",
+  "en:l3-small-1": "en_l3-small-1.mp3",
+  "en:l3-small-2": "en_l3-small-2.mp3",
+  "en:l3-soft-1": "en_l3-soft-1.mp3",
+  "en:l3-soft-2": "en_l3-soft-2.mp3",
+  "en:l3-round-1": "en_l3-round-1.mp3",
+  "en:l3-round-2": "en_l3-round-2.mp3",
+  "en:l3-up-1": "en_l3-up-1.mp3",
+  "en:l3-up-2": "en_l3-up-2.mp3",
+  "en:l3-down-1": "en_l3-down-1.mp3",
+  "en:l3-down-2": "en_l3-down-2.mp3",
+  "en:l3-in-1": "en_l3-in-1.mp3",
+  "en:l3-in-2": "en_l3-in-2.mp3",
+  "en:l3-on-1": "en_l3-on-1.mp3",
+  "en:l3-on-2": "en_l3-on-2.mp3",
+  "en:l3-under-1": "en_l3-under-1.mp3",
+  "en:l3-under-2": "en_l3-under-2.mp3",
+  "en:l3-out-1": "en_l3-out-1.mp3",
+  "en:l3-out-2": "en_l3-out-2.mp3",
+  "en:l3-slow-1": "en_l3-slow-1.mp3",
+  "en:l3-slow-2": "en_l3-slow-2.mp3",
+  "en:l3-fast-1": "en_l3-fast-1.mp3",
+  "en:l3-fast-2": "en_l3-fast-2.mp3",
+  "en:l3-cat-reveal-1": "en_l3-cat-reveal-1.mp3",
+  "en:l3-cat-reveal-2": "en_l3-cat-reveal-2.mp3",
+  "en:l3-sit-1": "en_l3-sit-1.mp3",
+  "en:l3-sit-2": "en_l3-sit-2.mp3",
+  "en:l3-stand-1": "en_l3-stand-1.mp3",
+  "en:l3-stand-2": "en_l3-stand-2.mp3",
+  "en:l3-bird-1": "en_l3-bird-1.mp3",
+  "en:l3-bird-2": "en_l3-bird-2.mp3",
+  "en:l3-ball-1": "en_l3-ball-1.mp3",
+  "en:l3-ball-2": "en_l3-ball-2.mp3",
+  "en:l3-book-1": "en_l3-book-1.mp3",
+  "en:l3-book-2": "en_l3-book-2.mp3",
+  "en:l3-turn-1": "en_l3-turn-1.mp3",
+  "en:l3-turn-2": "en_l3-turn-2.mp3",
+  "en:l3-stop-1": "en_l3-stop-1.mp3",
+  "en:l3-stop-2": "en_l3-stop-2.mp3",
+  "en:l3-drawer-open-1": "en_l3-drawer-open-1.mp3",
+  "en:l3-drawer-open-2": "en_l3-drawer-open-2.mp3",
+  "en:l3-drawer-close-1": "en_l3-drawer-close-1.mp3",
+  "en:l3-drawer-close-2": "en_l3-drawer-close-2.mp3",
+  "en:l3-tent-reveal-1": "en_l3-tent-reveal-1.mp3",
+  "en:l3-tent-reveal-2": "en_l3-tent-reveal-2.mp3",
+  "en:l3-lamp-on-1": "en_l3-lamp-on-1.mp3",
+  "en:l3-lamp-on-2": "en_l3-lamp-on-2.mp3",
+  "en:l3-lamp-off-1": "en_l3-lamp-off-1.mp3",
+  "en:l3-lamp-off-2": "en_l3-lamp-off-2.mp3",
+  "en:l3-cat-clue-1": "en_l3-cat-clue-1.mp3",
+  "en:l3-cat-clue-2": "en_l3-cat-clue-2.mp3",
+  "en:l3-peek-1": "en_l3-peek-1.mp3",
+  "en:l3-peek-2": "en_l3-peek-2.mp3",
+  "en:l3-bump-1": "en_l3-bump-1.mp3",
+  "en:l3-bump-2": "en_l3-bump-2.mp3",
+  "en:l3-book-page-1": "en_l3-book-page-1.mp3",
+  "en:l3-book-page-2": "en_l3-book-page-2.mp3",
+  "en:l3-ball-roll-1": "en_l3-ball-roll-1.mp3",
+  "en:l3-ball-roll-2": "en_l3-ball-roll-2.mp3",
+  "en:l3-reaction-intro-1": "en_l3-reaction-intro-1.mp3",
+  "en:l3-reaction-intro-2": "en_l3-reaction-intro-2.mp3",
+  "en:l3-reaction-intro-3": "en_l3-reaction-intro-3.mp3",
+  "en:l3-reaction-success-1": "en_l3-reaction-success-1.mp3",
+  "en:l3-reaction-success-2": "en_l3-reaction-success-2.mp3",
+  "en:l3-reaction-retry-1": "en_l3-reaction-retry-1.mp3",
+  "en:l3-reaction-retry-2": "en_l3-reaction-retry-2.mp3",
+  "en:l3-reaction-already-1": "en_l3-reaction-already-1.mp3",
+  "en:l3-reaction-already-2": "en_l3-reaction-already-2.mp3",
+  "en:l3-reaction-busy-1": "en_l3-reaction-busy-1.mp3",
+  "en:l3-reaction-busy-2": "en_l3-reaction-busy-2.mp3",
+  "en:l3-reaction-cat-blocked-1": "en_l3-reaction-cat-blocked-1.mp3",
+  "en:l3-reaction-cat-blocked-2": "en_l3-reaction-cat-blocked-2.mp3",
+  "en:l3-reaction-bear-in-1": "en_l3-reaction-bear-in-1.mp3",
+  "en:l3-reaction-bear-in-2": "en_l3-reaction-bear-in-2.mp3",
+  "en:l3-reaction-bear-not-in-1": "en_l3-reaction-bear-not-in-1.mp3",
+  "en:l3-reaction-bear-not-in-2": "en_l3-reaction-bear-not-in-2.mp3",
+  "en:l3-reaction-ball-hidden-1": "en_l3-reaction-ball-hidden-1.mp3",
+  "en:l3-reaction-ball-hidden-2": "en_l3-reaction-ball-hidden-2.mp3",
+  "en:l3-reaction-book-hidden-1": "en_l3-reaction-book-hidden-1.mp3",
+  "en:l3-reaction-book-hidden-2": "en_l3-reaction-book-hidden-2.mp3",
+  "en:l3-reaction-cat-hidden-1": "en_l3-reaction-cat-hidden-1.mp3",
+  "en:l3-reaction-cat-hidden-2": "en_l3-reaction-cat-hidden-2.mp3",
+  "en:l3-reaction-drawer-empty-1": "en_l3-reaction-drawer-empty-1.mp3",
+  "en:l3-reaction-drawer-empty-2": "en_l3-reaction-drawer-empty-2.mp3",
+  "en:l3-reaction-help-1": "en_l3-reaction-help-1.mp3",
+  "en:l3-reaction-help-2": "en_l3-reaction-help-2.mp3",
+  "en:l3-reaction-hint-1": "en_l3-reaction-hint-1.mp3",
+  "en:l3-reaction-hint-2": "en_l3-reaction-hint-2.mp3",
+  "en:l3-reaction-idle-1": "en_l3-reaction-idle-1.mp3",
+  "en:l3-reaction-idle-2": "en_l3-reaction-idle-2.mp3",
+  "en:l3-reaction-failure-1": "en_l3-reaction-failure-1.mp3",
+  "en:l3-reaction-failure-2": "en_l3-reaction-failure-2.mp3",
+  "en:l3-reaction-leave-card-1": "en_l3-reaction-leave-card-1.mp3",
+  "en:l3-reaction-leave-card-2": "en_l3-reaction-leave-card-2.mp3",
+  "en:l3-reaction-model-error-1": "en_l3-reaction-model-error-1.mp3",
+  "en:l3-reaction-model-error-2": "en_l3-reaction-model-error-2.mp3",
+  "en:l3-reaction-your-turn-1": "en_l3-reaction-your-turn-1.mp3",
+  "en:l3-reaction-your-turn-2": "en_l3-reaction-your-turn-2.mp3",
+  "en:l3-reaction-back-1": "en_l3-reaction-back-1.mp3",
+  "en:l3-reaction-back-2": "en_l3-reaction-back-2.mp3",
+  "en:l3-reaction-complete-1": "en_l3-reaction-complete-1.mp3",
+  "en:l3-reaction-complete-2": "en_l3-reaction-complete-2.mp3",
+  "en:l3-reaction-door-1": "en_l3-reaction-door-1.mp3",
+  "en:l3-reaction-door-2": "en_l3-reaction-door-2.mp3",
+  "en:l3-reaction-window-1": "en_l3-reaction-window-1.mp3",
+  "en:l3-reaction-window-2": "en_l3-reaction-window-2.mp3",
+  "en:l3-reaction-wall-1": "en_l3-reaction-wall-1.mp3",
+  "en:l3-reaction-wall-2": "en_l3-reaction-wall-2.mp3",
+  "en:l3-reaction-nightstand-1": "en_l3-reaction-nightstand-1.mp3",
+  "en:l3-reaction-nightstand-2": "en_l3-reaction-nightstand-2.mp3",
+  "en:l3-reaction-cushion-again-1": "en_l3-reaction-cushion-again-1.mp3",
+  "en:l3-reaction-cushion-again-2": "en_l3-reaction-cushion-again-2.mp3",
+  "en:l3-reaction-floor-1": "en_l3-reaction-floor-1.mp3",
+  "en:l3-reaction-floor-2": "en_l3-reaction-floor-2.mp3",
+  "en:l3-reaction-low-table-1": "en_l3-reaction-low-table-1.mp3",
+  "en:l3-reaction-low-table-2": "en_l3-reaction-low-table-2.mp3",
+  "en:word-sleep": "en_word-sleep.mp3",
+  "en:word-sun": "en_word-sun.mp3",
+  "en:word-listen": "en_word-listen.mp3",
+  "en:word-bear": "en_word-bear.mp3",
+  "en:word-walk": "en_word-walk.mp3",
+  "en:word-run": "en_word-run.mp3",
+  "en:word-play": "en_word-play.mp3",
+  "en:word-happy": "en_word-happy.mp3",
+  "en:word-open": "en_word-open.mp3",
+  "en:word-close": "en_word-close.mp3",
+  "en:word-big": "en_word-big.mp3",
+  "en:word-small": "en_word-small.mp3",
+  "en:word-round": "en_word-round.mp3",
+  "en:word-up": "en_word-up.mp3",
+  "en:word-down": "en_word-down.mp3",
+  "en:word-in": "en_word-in.mp3",
+  "en:word-under": "en_word-under.mp3",
+  "en:word-slow": "en_word-slow.mp3",
+  "en:word-fast": "en_word-fast.mp3",
+  "en:word-cat": "en_word-cat.mp3",
+  "en:word-sit": "en_word-sit.mp3",
+  "en:word-stand": "en_word-stand.mp3",
+  "en:word-bird": "en_word-bird.mp3",
+  "en:word-ball": "en_word-ball.mp3",
+  "en:word-book": "en_word-book.mp3",
+  "en:word-soft": "en_word-soft.mp3",
+  "en:word-on": "en_word-on.mp3",
+  "en:word-out": "en_word-out.mp3",
+  "en:word-turn": "en_word-turn.mp3",
+  "en:word-stop": "en_word-stop.mp3",
+  "zh:l3-curtain-open-1": "zh_l3-curtain-open-1.mp3",
+  "zh:l3-curtain-open-2": "zh_l3-curtain-open-2.mp3",
+  "zh:l3-curtain-close-1": "zh_l3-curtain-close-1.mp3",
+  "zh:l3-curtain-close-2": "zh_l3-curtain-close-2.mp3",
+  "zh:l3-sun-1": "zh_l3-sun-1.mp3",
+  "zh:l3-sun-2": "zh_l3-sun-2.mp3",
+  "zh:l3-listen-1": "zh_l3-listen-1.mp3",
+  "zh:l3-listen-2": "zh_l3-listen-2.mp3",
+  "zh:l3-bear-1": "zh_l3-bear-1.mp3",
+  "zh:l3-bear-2": "zh_l3-bear-2.mp3",
+  "zh:l3-sleep-1": "zh_l3-sleep-1.mp3",
+  "zh:l3-sleep-2": "zh_l3-sleep-2.mp3",
+  "zh:l3-walk-1": "zh_l3-walk-1.mp3",
+  "zh:l3-walk-2": "zh_l3-walk-2.mp3",
+  "zh:l3-run-1": "zh_l3-run-1.mp3",
+  "zh:l3-run-2": "zh_l3-run-2.mp3",
+  "zh:l3-play-1": "zh_l3-play-1.mp3",
+  "zh:l3-play-2": "zh_l3-play-2.mp3",
+  "zh:l3-happy-1": "zh_l3-happy-1.mp3",
+  "zh:l3-happy-2": "zh_l3-happy-2.mp3",
+  "zh:l3-big-1": "zh_l3-big-1.mp3",
+  "zh:l3-big-2": "zh_l3-big-2.mp3",
+  "zh:l3-small-1": "zh_l3-small-1.mp3",
+  "zh:l3-small-2": "zh_l3-small-2.mp3",
+  "zh:l3-soft-1": "zh_l3-soft-1.mp3",
+  "zh:l3-soft-2": "zh_l3-soft-2.mp3",
+  "zh:l3-round-1": "zh_l3-round-1.mp3",
+  "zh:l3-round-2": "zh_l3-round-2.mp3",
+  "zh:l3-up-1": "zh_l3-up-1.mp3",
+  "zh:l3-up-2": "zh_l3-up-2.mp3",
+  "zh:l3-down-1": "zh_l3-down-1.mp3",
+  "zh:l3-down-2": "zh_l3-down-2.mp3",
+  "zh:l3-in-1": "zh_l3-in-1.mp3",
+  "zh:l3-in-2": "zh_l3-in-2.mp3",
+  "zh:l3-on-1": "zh_l3-on-1.mp3",
+  "zh:l3-on-2": "zh_l3-on-2.mp3",
+  "zh:l3-under-1": "zh_l3-under-1.mp3",
+  "zh:l3-under-2": "zh_l3-under-2.mp3",
+  "zh:l3-out-1": "zh_l3-out-1.mp3",
+  "zh:l3-out-2": "zh_l3-out-2.mp3",
+  "zh:l3-slow-1": "zh_l3-slow-1.mp3",
+  "zh:l3-slow-2": "zh_l3-slow-2.mp3",
+  "zh:l3-fast-1": "zh_l3-fast-1.mp3",
+  "zh:l3-fast-2": "zh_l3-fast-2.mp3",
+  "zh:l3-cat-reveal-1": "zh_l3-cat-reveal-1.mp3",
+  "zh:l3-cat-reveal-2": "zh_l3-cat-reveal-2.mp3",
+  "zh:l3-sit-1": "zh_l3-sit-1.mp3",
+  "zh:l3-sit-2": "zh_l3-sit-2.mp3",
+  "zh:l3-stand-1": "zh_l3-stand-1.mp3",
+  "zh:l3-stand-2": "zh_l3-stand-2.mp3",
+  "zh:l3-bird-1": "zh_l3-bird-1.mp3",
+  "zh:l3-bird-2": "zh_l3-bird-2.mp3",
+  "zh:l3-ball-1": "zh_l3-ball-1.mp3",
+  "zh:l3-ball-2": "zh_l3-ball-2.mp3",
+  "zh:l3-book-1": "zh_l3-book-1.mp3",
+  "zh:l3-book-2": "zh_l3-book-2.mp3",
+  "zh:l3-turn-1": "zh_l3-turn-1.mp3",
+  "zh:l3-turn-2": "zh_l3-turn-2.mp3",
+  "zh:l3-stop-1": "zh_l3-stop-1.mp3",
+  "zh:l3-stop-2": "zh_l3-stop-2.mp3",
+  "zh:l3-drawer-open-1": "zh_l3-drawer-open-1.mp3",
+  "zh:l3-drawer-open-2": "zh_l3-drawer-open-2.mp3",
+  "zh:l3-drawer-close-1": "zh_l3-drawer-close-1.mp3",
+  "zh:l3-drawer-close-2": "zh_l3-drawer-close-2.mp3",
+  "zh:l3-tent-reveal-1": "zh_l3-tent-reveal-1.mp3",
+  "zh:l3-tent-reveal-2": "zh_l3-tent-reveal-2.mp3",
+  "zh:l3-lamp-on-1": "zh_l3-lamp-on-1.mp3",
+  "zh:l3-lamp-on-2": "zh_l3-lamp-on-2.mp3",
+  "zh:l3-lamp-off-1": "zh_l3-lamp-off-1.mp3",
+  "zh:l3-lamp-off-2": "zh_l3-lamp-off-2.mp3",
+  "zh:l3-cat-clue-1": "zh_l3-cat-clue-1.mp3",
+  "zh:l3-cat-clue-2": "zh_l3-cat-clue-2.mp3",
+  "zh:l3-peek-1": "zh_l3-peek-1.mp3",
+  "zh:l3-peek-2": "zh_l3-peek-2.mp3",
+  "zh:l3-bump-1": "zh_l3-bump-1.mp3",
+  "zh:l3-bump-2": "zh_l3-bump-2.mp3",
+  "zh:l3-book-page-1": "zh_l3-book-page-1.mp3",
+  "zh:l3-book-page-2": "zh_l3-book-page-2.mp3",
+  "zh:l3-ball-roll-1": "zh_l3-ball-roll-1.mp3",
+  "zh:l3-ball-roll-2": "zh_l3-ball-roll-2.mp3",
+  "zh:l3-reaction-intro-1": "zh_l3-reaction-intro-1.mp3",
+  "zh:l3-reaction-intro-2": "zh_l3-reaction-intro-2.mp3",
+  "zh:l3-reaction-intro-3": "zh_l3-reaction-intro-3.mp3",
+  "zh:l3-reaction-success-1": "zh_l3-reaction-success-1.mp3",
+  "zh:l3-reaction-success-2": "zh_l3-reaction-success-2.mp3",
+  "zh:l3-reaction-retry-1": "zh_l3-reaction-retry-1.mp3",
+  "zh:l3-reaction-retry-2": "zh_l3-reaction-retry-2.mp3",
+  "zh:l3-reaction-already-1": "zh_l3-reaction-already-1.mp3",
+  "zh:l3-reaction-already-2": "zh_l3-reaction-already-2.mp3",
+  "zh:l3-reaction-busy-1": "zh_l3-reaction-busy-1.mp3",
+  "zh:l3-reaction-busy-2": "zh_l3-reaction-busy-2.mp3",
+  "zh:l3-reaction-cat-blocked-1": "zh_l3-reaction-cat-blocked-1.mp3",
+  "zh:l3-reaction-cat-blocked-2": "zh_l3-reaction-cat-blocked-2.mp3",
+  "zh:l3-reaction-bear-in-1": "zh_l3-reaction-bear-in-1.mp3",
+  "zh:l3-reaction-bear-in-2": "zh_l3-reaction-bear-in-2.mp3",
+  "zh:l3-reaction-bear-not-in-1": "zh_l3-reaction-bear-not-in-1.mp3",
+  "zh:l3-reaction-bear-not-in-2": "zh_l3-reaction-bear-not-in-2.mp3",
+  "zh:l3-reaction-ball-hidden-1": "zh_l3-reaction-ball-hidden-1.mp3",
+  "zh:l3-reaction-ball-hidden-2": "zh_l3-reaction-ball-hidden-2.mp3",
+  "zh:l3-reaction-book-hidden-1": "zh_l3-reaction-book-hidden-1.mp3",
+  "zh:l3-reaction-book-hidden-2": "zh_l3-reaction-book-hidden-2.mp3",
+  "zh:l3-reaction-cat-hidden-1": "zh_l3-reaction-cat-hidden-1.mp3",
+  "zh:l3-reaction-cat-hidden-2": "zh_l3-reaction-cat-hidden-2.mp3",
+  "zh:l3-reaction-drawer-empty-1": "zh_l3-reaction-drawer-empty-1.mp3",
+  "zh:l3-reaction-drawer-empty-2": "zh_l3-reaction-drawer-empty-2.mp3",
+  "zh:l3-reaction-help-1": "zh_l3-reaction-help-1.mp3",
+  "zh:l3-reaction-help-2": "zh_l3-reaction-help-2.mp3",
+  "zh:l3-reaction-hint-1": "zh_l3-reaction-hint-1.mp3",
+  "zh:l3-reaction-hint-2": "zh_l3-reaction-hint-2.mp3",
+  "zh:l3-reaction-idle-1": "zh_l3-reaction-idle-1.mp3",
+  "zh:l3-reaction-idle-2": "zh_l3-reaction-idle-2.mp3",
+  "zh:l3-reaction-failure-1": "zh_l3-reaction-failure-1.mp3",
+  "zh:l3-reaction-failure-2": "zh_l3-reaction-failure-2.mp3",
+  "zh:l3-reaction-leave-card-1": "zh_l3-reaction-leave-card-1.mp3",
+  "zh:l3-reaction-leave-card-2": "zh_l3-reaction-leave-card-2.mp3",
+  "zh:l3-reaction-model-error-1": "zh_l3-reaction-model-error-1.mp3",
+  "zh:l3-reaction-model-error-2": "zh_l3-reaction-model-error-2.mp3",
+  "zh:l3-reaction-your-turn-1": "zh_l3-reaction-your-turn-1.mp3",
+  "zh:l3-reaction-your-turn-2": "zh_l3-reaction-your-turn-2.mp3",
+  "zh:l3-reaction-back-1": "zh_l3-reaction-back-1.mp3",
+  "zh:l3-reaction-back-2": "zh_l3-reaction-back-2.mp3",
+  "zh:l3-reaction-complete-1": "zh_l3-reaction-complete-1.mp3",
+  "zh:l3-reaction-complete-2": "zh_l3-reaction-complete-2.mp3",
+  "zh:l3-reaction-door-1": "zh_l3-reaction-door-1.mp3",
+  "zh:l3-reaction-door-2": "zh_l3-reaction-door-2.mp3",
+  "zh:l3-reaction-window-1": "zh_l3-reaction-window-1.mp3",
+  "zh:l3-reaction-window-2": "zh_l3-reaction-window-2.mp3",
+  "zh:l3-reaction-wall-1": "zh_l3-reaction-wall-1.mp3",
+  "zh:l3-reaction-wall-2": "zh_l3-reaction-wall-2.mp3",
+  "zh:l3-reaction-nightstand-1": "zh_l3-reaction-nightstand-1.mp3",
+  "zh:l3-reaction-nightstand-2": "zh_l3-reaction-nightstand-2.mp3",
+  "zh:l3-reaction-cushion-again-1": "zh_l3-reaction-cushion-again-1.mp3",
+  "zh:l3-reaction-cushion-again-2": "zh_l3-reaction-cushion-again-2.mp3",
+  "zh:l3-reaction-floor-1": "zh_l3-reaction-floor-1.mp3",
+  "zh:l3-reaction-floor-2": "zh_l3-reaction-floor-2.mp3",
+  "zh:l3-reaction-low-table-1": "zh_l3-reaction-low-table-1.mp3",
+  "zh:l3-reaction-low-table-2": "zh_l3-reaction-low-table-2.mp3",
+  "zh:word-sleep": "zh_word-sleep.mp3",
+  "zh:word-sun": "zh_word-sun.mp3",
+  "zh:word-listen": "zh_word-listen.mp3",
+  "zh:word-bear": "zh_word-bear.mp3",
+  "zh:word-walk": "zh_word-walk.mp3",
+  "zh:word-run": "zh_word-run.mp3",
+  "zh:word-play": "zh_word-play.mp3",
+  "zh:word-happy": "zh_word-happy.mp3",
+  "zh:word-open": "zh_word-open.mp3",
+  "zh:word-close": "zh_word-close.mp3",
+  "zh:word-big": "zh_word-big.mp3",
+  "zh:word-small": "zh_word-small.mp3",
+  "zh:word-round": "zh_word-round.mp3",
+  "zh:word-up": "zh_word-up.mp3",
+  "zh:word-down": "zh_word-down.mp3",
+  "zh:word-in": "zh_word-in.mp3",
+  "zh:word-under": "zh_word-under.mp3",
+  "zh:word-slow": "zh_word-slow.mp3",
+  "zh:word-fast": "zh_word-fast.mp3",
+  "zh:word-cat": "zh_word-cat.mp3",
+  "zh:word-sit": "zh_word-sit.mp3",
+  "zh:word-stand": "zh_word-stand.mp3",
+  "zh:word-bird": "zh_word-bird.mp3",
+  "zh:word-ball": "zh_word-ball.mp3",
+  "zh:word-book": "zh_word-book.mp3",
+  "zh:word-soft": "zh_word-soft.mp3",
+  "zh:word-on": "zh_word-on.mp3",
+  "zh:word-out": "zh_word-out.mp3",
+  "zh:word-turn": "zh_word-turn.mp3",
+  "zh:word-stop": "zh_word-stop.mp3",
+  "intro-game1": "intro-game1.mp3",
+  "intro-game2": "intro-game2.mp3",
+  "intro-game3": "intro-game3.mp3",
+  "intro-game4": "intro-game4.mp3",
+  "success": "success.mp3",
+  "retry": "retry.mp3",
+  "paused": "paused.mp3",
+  "practice-ready": "practice-ready.mp3",
+  "success-zh": "success-zh.mp3",
+  "retry-en": "retry-en.mp3",
+  "listen-practice-perfect-en": "listen-practice-perfect-en.mp3",
+  "listen-practice-ready-en": "listen-practice-ready-en.mp3",
+  "listen-practice-repeat-en": "listen-practice-repeat-en.mp3",
+  "wood1": "sfx_wood1.wav",
+  "wood2": "sfx_wood2.wav",
+  "wood3": "sfx_wood3.wav",
+  "soft1": "sfx_soft1.wav",
+  "soft2": "sfx_soft2.wav",
+  "cloth1": "sfx_cloth1.wav",
+  "cloth2": "sfx_cloth2.wav",
+  "creak1": "sfx_creak1.wav",
+  "paper1": "sfx_paper1.wav",
+  "latch1": "sfx_latch1.wav",
+  "metal1": "sfx_metal1.wav",
+  "bell1": "sfx_bell1.wav",
+  "stepWood1": "sfx_stepWood1.wav",
+  "stepWood2": "sfx_stepWood2.wav",
+  "stepCarpet1": "sfx_stepCarpet1.wav",
+  "stepCarpet2": "sfx_stepCarpet2.wav"
+ },
+ "art": {
+  "Jf": "var_Jf.webp",
+  "Kf": "var_Kf.webp",
+  "Df": "var_Df.webp",
+  "af": "var_af.webp",
+  "hf": "var_hf.webp",
+  "Ff": "var_Ff.webp",
+  "mf": "var_mf.webp",
+  "pf": "var_pf.webp",
+  "Nf": "var_Nf.webp",
+  "Zf": "var_Zf.webp",
+  "sf": "var_sf.webp",
+  "tf": "var_tf.webp",
+  "lf": "var_lf.webp",
+  "Of": "var_Of.webp",
+  "Tf": "var_Tf.webp",
+  "cf": "var_cf.webp",
+  "Wf": "var_Wf.webp",
+  "xf": "var_xf.webp",
+  "jf": "var_jf.webp",
+  "zf": "var_zf.webp",
+  "rf": "var_rf.webp",
+  "bf": "var_bf.webp",
+  "nf": "var_nf.webp",
+  "uf": "var_uf.webp",
+  "Pf": "var_Pf.webp",
+  "Lf": "var_Lf.webp",
+  "Hf": "var_Hf.webp",
+  "yf": "var_yf.webp",
+  "Mv": "var_Mv.webp",
+  "Uv": "var_Uv.webp",
+  "Rv": "var_Rv.png",
+  "Gv": "var_Gv.png",
+  "ov": "var_ov.png",
+  "Yv": "var_Yv.webp",
+  "Sv": "var_Sv.webp",
+  "kv": "var_kv.webp",
+  "iv": "var_iv.webp",
+  "wv": "var_wv.webp",
+  "nm": "var_nm.webp",
+  "XG": "var_XG.png",
+  "EK": "var_EK.png",
+  "U_": "var_U_.webp",
+  "fl": "var_fl.jpeg",
+  "h_": "var_h_.jpeg",
+  "F_": "var_F_.png",
+  "m_": "var_m_.png",
+  "fx": "var_fx.webp",
+  "vx": "var_vx.webp",
+  "p_": "var_p_.webp",
+  "N_": "var_N_.webp",
+  "Z_": "var_Z_.jpeg",
+  "Xx": "var_Xx.png",
+  "s_": "var_s_.png",
+  "t_": "var_t_.png",
+  "oJ": "var_oJ.webp",
+  "_x": "var__x.webp",
+  "l_": "var_l_.webp",
+  "O_": "var_O_.webp",
+  "yEA": "var_yEA.webp",
+  "dEA": "var_dEA.webp",
+  "aqA": "var_aqA.png",
+  "TqA": "var_TqA.mp4",
+  "cqA": "var_cqA.webp",
+  "zqA": "var_zqA.webp",
+  "rqA": "var_rqA.png",
+  "bqA": "var_bqA.webp",
+  "nqA": "var_nqA.png",
+  "uqA": "var_uqA.webp",
+  "PqA": "var_PqA.png",
+  "UQA": "var_UQA.png",
+  "GQA": "var_GQA.png",
+  "bQA": "var_bQA.webp",
+  "nQA": "var_nQA.webp",
+  "uQA": "var_uQA.webp",
+  "PQA": "var_PQA.webp",
+  "LQA": "var_LQA.webp",
+  "HQA": "var_HQA.webp",
+  "yQA": "var_yQA.webp",
+  "dQA": "var_dQA.webp",
+  "eQA": "var_eQA.webp",
+  "fQA": "var_fQA.webp",
+  "vQA": "var_vQA.webp",
+  "XQA": "var_XQA.webp",
+  "_QA": "var__QA.webp",
+  "$QA": "var__QA.webp",
+  "ABA": "var_ABA.webp",
+  "EBA": "var_EBA.webp",
+  "qBA": "var_qBA.webp",
+  "QBA": "var_QBA.webp"
+ }
+}

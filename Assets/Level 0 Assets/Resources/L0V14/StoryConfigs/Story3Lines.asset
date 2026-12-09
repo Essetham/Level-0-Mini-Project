@@ -1,0 +1,262 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d265f0e8a9134e438ff4d0e5b7909462, type: 3}
+  m_Name: Story3Lines
+  m_EditorClassIdentifier: 
+  storyId: story3
+  headerTitleEn: GOOD NIGHT, LUNA!
+  headerTitleZh: "\u665A\u5B89\uFF0CLUNA\uFF01"
+  titleEn: Good night, Luna!
+  titleZh: "\u665A\u5B89\uFF0CLuna\uFF01"
+  endingEn: "Shh\u2026 quiet voices."
+  endingZh: "\u5618\uFF0C\u5C0F\u58F0\u70B9\u3002"
+  lines:
+  - beatId: bedtime-moon
+    en: Look at the moon.
+    zh: "\u770B\uFF0C\u6708\u4EAE\u51FA\u6765\u5566\u3002"
+    audioEn: en_bedtime-moon.mp3
+    audioZh: zh_bedtime-moon.mp3
+    speaker: narrator
+  - beatId: bedtime-night
+    en: It is late.
+    zh: "\u591C\u6DF1\u5566\u3002"
+    audioEn: en_bedtime-night.mp3
+    audioZh: zh_bedtime-night.mp3
+    speaker: narrator
+  - beatId: bedtime-can-close
+    en: We can close them now.
+    zh: "\u73B0\u5728\u53EF\u4EE5\u5173\u4E0A\u4E86\u3002"
+    audioEn: en_bedtime-can-close.mp3
+    audioZh: zh_bedtime-can-close.mp3
+    speaker: narrator
+  - beatId: bedtime-close-help
+    en: Can you close them?
+    zh: "\u4F60\u80FD\u5173\u4E0A\u5B83\u4EEC\u5417\uFF1F"
+    audioEn: en_bedtime-close-help.mp3
+    audioZh: zh_bedtime-close-help.mp3
+    speaker: narrator
+  - beatId: bedtime-close-help
+    en: Can you close them?
+    zh: "\u4F60\u80FD\u5173\u4E0A\u5B83\u4EEC\u5417\uFF1F"
+    audioEn: en_bedtime-close-help.mp3
+    audioZh: zh_bedtime-close-help.mp3
+    speaker: 
+  - beatId: bedtime-close
+    en: Close them gently.
+    zh: "\u8F7B\u8F7B\u5173\u4E0A\u3002"
+    audioEn: en_bedtime-close.mp3
+    audioZh: zh_bedtime-close.mp3
+    speaker: narrator
+  - beatId: bedtime-closed
+    en: They are closed.
+    zh: "\u5173\u4E0A\u5566\u3002"
+    audioEn: en_bedtime-closed.mp3
+    audioZh: zh_bedtime-closed.mp3
+    speaker: narrator
+  - beatId: bedtime-time
+    en: It is time to sleep.
+    zh: "\u8BE5\u7761\u89C9\u5566\u3002"
+    audioEn: en_bedtime-time.mp3
+    audioZh: zh_bedtime-time.mp3
+    speaker: narrator
+  - beatId: bedtime-still-play
+    en: "I don\u2019t want to sleep!"
+    zh: "\u6211\u4E0D\u60F3\u7761\uFF01"
+    audioEn: en_bedtime-still-play.mp3
+    audioZh: zh_bedtime-still-play.mp3
+    speaker: luna
+  - beatId: bedtime-toy-goal
+    en: "Let\u2019s help Luna sleep."
+    zh: "\u6211\u4EEC\u5E2E Luna \u7761\u89C9\u5427\u3002"
+    audioEn: en_bedtime-toy-goal.mp3
+    audioZh: zh_bedtime-toy-goal.mp3
+    speaker: toy
+  - beatId: bedtime-bear-goal
+    en: "I\u2019m here, Luna."
+    zh: "\u6211\u5728\u8FD9\u513F\uFF0CLuna\u3002"
+    audioEn: en_bedtime-bear-goal.mp3
+    audioZh: zh_bedtime-bear-goal.mp3
+    speaker: bear
+  - beatId: bedtime-toy-urge
+    en: Time to sleep, Luna.
+    zh: "Luna\uFF0C\u8BE5\u7761\u89C9\u4E86\u3002"
+    audioEn: en_bedtime-toy-urge.mp3
+    audioZh: zh_bedtime-toy-urge.mp3
+    speaker: toy
+  - beatId: bedtime-bear-urge
+    en: Come and sleep, Luna.
+    zh: "Luna\uFF0C\u6765\u7761\u89C9\u5427\u3002"
+    audioEn: en_bedtime-bear-urge.mp3
+    audioZh: zh_bedtime-bear-urge.mp3
+    speaker: bear
+  - beatId: bedtime-play-more
+    en: I want to play more!
+    zh: "\u6211\u8FD8\u60F3\u518D\u73A9\u4E00\u4F1A\u513F\uFF01"
+    audioEn: en_bedtime-play-more.mp3
+    audioZh: zh_bedtime-play-more.mp3
+    speaker: luna
+  - beatId: bedtime-bear-tired
+    en: Bear wants to sleep.
+    zh: "\u5C0F\u718A\u60F3\u7761\u89C9\u4E86\u3002"
+    audioEn: en_bedtime-bear-tired.mp3
+    audioZh: zh_bedtime-bear-tired.mp3
+    speaker: narrator
+  - beatId: bedtime-match-choice
+    en: Can you match each word to its picture?
+    zh: "\u4F60\u80FD\u628A\u6BCF\u4E2A\u5355\u8BCD\u548C\u5B83\u5BF9\u5E94\u7684\u56FE\u914D\u5BF9\u5417\uFF1F"
+    audioEn: en_bedtime-match-model.mp3
+    audioZh: zh_bedtime-match-model.mp3
+    speaker: 
+  - beatId: bedtime-stay
+    en: I can stay here.
+    zh: "\u6211\u53EF\u4EE5\u5728\u8FD9\u513F\u966A\u4F60\u3002"
+    audioEn: en_bedtime-stay.mp3
+    audioZh: zh_bedtime-stay.mp3
+    speaker: bear
+  - beatId: bedtime-sleep-with-me
+    en: Luna, sleep with me.
+    zh: "Luna\uFF0C\u6765\u966A\u6211\u7761\u89C9\u5427\u3002"
+    audioEn: en_bedtime-sleep-with-me.mp3
+    audioZh: zh_bedtime-sleep-with-me.mp3
+    speaker: bear
+  - beatId: bedtime-yes-bear
+    en: Yes, Bear!
+    zh: "\u597D\u5440\uFF0C\u5C0F\u718A\uFF01"
+    audioEn: en_bedtime-yes-bear.mp3
+    audioZh: zh_bedtime-yes-bear.mp3
+    speaker: luna
+  - beatId: bedtime-luna-bed
+    en: Luna goes to bed.
+    zh: "Luna \u8981\u4E0A\u5E8A\u5566\u3002"
+    audioEn: en_bedtime-luna-bed.mp3
+    audioZh: zh_bedtime-luna-bed.mp3
+    speaker: narrator
+  - beatId: bedtime-luna-seat
+    en: Luna sits on the bed.
+    zh: "Luna \u5750\u5230\u4E86\u5E8A\u4E0A\u3002"
+    audioEn: en_bedtime-luna-seat.mp3
+    audioZh: zh_bedtime-luna-seat.mp3
+    speaker: narrator
+  - beatId: bedtime-night-to-toy
+    en: Good night, Toy!
+    zh: Good night, Toy!
+    audioEn: en_bedtime-night-to-toy.mp3
+    audioZh: zh_bedtime-night-to-toy.mp3
+    speaker: luna
+  - beatId: bedtime-night-to-luna
+    en: Good night, Luna!
+    zh: Good night, Luna!
+    audioEn: en_bedtime-night-to-luna.mp3
+    audioZh: zh_bedtime-night-to-luna.mp3
+    speaker: toy
+  - beatId: bedtime-night-choice
+    en: Which picture shows them saying good night?
+    zh: "\u54EA\u5F20\u56FE\u91CC\uFF0C\u4ED6\u4EEC\u5728\u4E92\u9053\u665A\u5B89\uFF1F"
+    audioEn: en_bedtime-night-model.mp3
+    audioZh: zh_bedtime-night-model.mp3
+    speaker: 
+  - beatId: bedtime-ask-help
+    en: "I\u2019m ready."
+    zh: "\u6211\u51C6\u5907\u597D\u4E86\u3002"
+    audioEn: en_bedtime-ask-help.mp3
+    audioZh: zh_bedtime-ask-help.mp3
+    speaker: toy
+  - beatId: bedtime-your-turn
+    en: It is your turn.
+    zh: "\u8F6E\u5230\u4F60\u5566\u3002"
+    audioEn: en_bedtime-your-turn.mp3
+    audioZh: zh_bedtime-your-turn.mp3
+    speaker: narrator
+  - beatId: bedtime-magic-words
+    en: Good night is magic. Say it softly.
+    zh: "\u665A\u5B89\u662F\u9B54\u6CD5\u3002\u8F7B\u8F7B\u5730\u8BF4\u5427\u3002"
+    audioEn: en_bedtime-magic-words.mp3
+    audioZh: zh_bedtime-magic-words.mp3
+    speaker: narrator
+  - beatId: bedtime-say-to-toy
+    en: Can you say good night to Toy?
+    zh: "\u4F60\u80FD\u5BF9\u53D1\u6761\u5C0F\u4EBA\u8BF4\u665A\u5B89\u5417\uFF1F"
+    audioEn: en_bedtime-say-to-toy.mp3
+    audioZh: zh_bedtime-say-to-toy.mp3
+    speaker: narrator
+  - beatId: bedtime-good-night-model
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: narrator
+  - beatId: bedtime-say-to-toy
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: 
+  - beatId: bedtime-toy-asleep
+    en: Toy is sleeping.
+    zh: "\u53D1\u6761\u5C0F\u4EBA\u7761\u7740\u5566\u3002"
+    audioEn: en_bedtime-toy-asleep.mp3
+    audioZh: zh_bedtime-toy-asleep.mp3
+    speaker: narrator
+  - beatId: bedtime-say-to-bear
+    en: Can you say good night to Bear?
+    zh: "\u4F60\u80FD\u5BF9\u5C0F\u718A\u8BF4\u665A\u5B89\u5417\uFF1F"
+    audioEn: en_bedtime-say-to-bear.mp3
+    audioZh: zh_bedtime-say-to-bear.mp3
+    speaker: narrator
+  - beatId: bedtime-good-night-model
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: narrator
+  - beatId: bedtime-say-to-bear
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: 
+  - beatId: bedtime-bear-asleep
+    en: Bear is sleeping, too.
+    zh: "\u5C0F\u718A\u4E5F\u7761\u7740\u5566\u3002"
+    audioEn: en_bedtime-bear-asleep.mp3
+    audioZh: zh_bedtime-bear-asleep.mp3
+    speaker: narrator
+  - beatId: bedtime-night-luna
+    en: Can you say good night to Luna?
+    zh: "\u4F60\u80FD\u5BF9 Luna \u8BF4\u665A\u5B89\u5417\uFF1F"
+    audioEn: en_bedtime-night-luna.mp3
+    audioZh: zh_bedtime-night-luna.mp3
+    speaker: narrator
+  - beatId: bedtime-good-night-model
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: narrator
+  - beatId: bedtime-night-luna
+    en: Good night!
+    zh: Good night!
+    audioEn: en_bedtime-good-night-model.mp3
+    audioZh: zh_bedtime-good-night-model.mp3
+    speaker: 
+  - beatId: bedtime-luna-whisper
+    en: Good night, Bear!
+    zh: Good night, Bear!
+    audioEn: en_bedtime-luna-whisper.mp3
+    audioZh: zh_bedtime-luna-whisper.mp3
+    speaker: luna
+  - beatId: bedtime-asleep
+    en: Luna is sleeping now.
+    zh: "Luna \u73B0\u5728\u7761\u7740\u4E86\u3002"
+    audioEn: en_bedtime-asleep.mp3
+    audioZh: zh_bedtime-asleep.mp3
+    speaker: narrator

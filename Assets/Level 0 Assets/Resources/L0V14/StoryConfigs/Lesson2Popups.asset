@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9a927eee70247de933444e6a142c86e, type: 3}
+  m_Name: Lesson2Popups
+  m_EditorClassIdentifier: 
+  storyId: lesson2
+  instructionEn: Choose the right one
+  instructionZh: "\u9009\u4E00\u5F20\u56FE"
+  audioToTextInstructionEn: Choose the right word
+  audioToTextInstructionZh: "\u9009\u51FA\u5BF9\u5E94\u7684\u8BCD"
+  matchInstructionEn: Tap the matching picture
+  matchInstructionZh: "\u70B9\u51FA\u5BF9\u5E94\u7684\u56FE"
+  speechGoalEn: Say it
+  speechGoalZh: "\u8BF4\u51FA\u6765"
+  endingHomeEn: Back to lessons
+  endingHomeZh: "\u8FD4\u56DE\u4E66\u67B6"
+  endingReplayEn: Play again
+  endingReplayZh: "\u518D\u73A9\u4E00\u6B21"
+  popups:
+  - beatId: relay-ball-check
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: That is the ball!
+    correctZh: "\u5C31\u662F\u8FD9\u4E2A\u5C0F\u7403\uFF01"
+    correctAudioEn: en_relay-found-ball.mp3
+    correctAudioZh: zh_relay-found-ball.mp3
+    choices:
+    - id: book
+      labelEn: book
+      labelZh: book
+      audioEn: 
+      audioZh: 
+    - id: ball
+      labelEn: ball
+      labelZh: ball
+      audioEn: 
+      audioZh: 
+  - beatId: relay-walk-check
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: He can walk.
+    correctZh: "\u4ED6\u4F1A\u8D70\u8DEF\u3002"
+    correctAudioEn: en_relay-walk-correct.mp3
+    correctAudioZh: zh_relay-walk-correct.mp3
+    choices:
+    - id: walk
+      labelEn: The toy walking
+      labelZh: "\u8D70\u8DEF\u7684\u5C0F\u4EBA"
+      audioEn: 
+      audioZh: 
+    - id: run
+      labelEn: The toy running
+      labelZh: "\u8DD1\u6B65\u7684\u5C0F\u4EBA"
+      audioEn: 
+      audioZh: 
+  - beatId: relay-run-check
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: He can run.
+    correctZh: "\u4ED6\u4F1A\u8DD1\u3002"
+    correctAudioEn: en_relay-run-correct.mp3
+    correctAudioZh: zh_relay-run-correct.mp3
+    choices:
+    - id: walk
+      labelEn: The toy walking
+      labelZh: "\u8D70\u8DEF\u7684\u5C0F\u4EBA"
+      audioEn: 
+      audioZh: 
+    - id: run
+      labelEn: The toy running
+      labelZh: "\u8DD1\u6B65\u7684\u5C0F\u4EBA"
+      audioEn: 
+      audioZh: 
+  - beatId: relay-practice-question
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you tell Puppy to run?
+    promptZh: "\u4F60\u80FD\u53EB\u5C0F\u72D7\u8DD1\u8D77\u6765\u5417\uFF1F"
+    promptAudioEn: en_relay-practice-question.mp3
+    promptAudioZh: zh_relay-practice-question.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: relay-help-luna
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you tell Toy to walk?
+    promptZh: "\u4F60\u80FD\u53EB\u53D1\u6761\u5C0F\u4EBA\u8D70\u8D77\u6765\u5417\uFF1F"
+    promptAudioEn: en_relay-help-luna.mp3
+    promptAudioZh: zh_relay-help-luna.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: relay-run-prompt
+    instructionEn: 
+    instructionZh: 
+    promptEn: Look at the picture. What should you say to Puppy?
+    promptZh: "\u770B\u56FE\u3002\u4F60\u8BE5\u5BF9\u5C0F\u72D7\u8BF4\u4EC0\u4E48\uFF1F"
+    promptAudioEn: en_relay-run-prompt.mp3
+    promptAudioZh: zh_relay-run-prompt.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []

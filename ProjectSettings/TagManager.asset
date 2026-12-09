@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Tiles
+  - Layer 1
+  - Layer 2
+  - Layer 3
+  - Layer 4
+  - Layer 5
+  - Layer 6
+  - Facing Collider
+  - direction
+  - icon
+  - uicamera
+  - UICamera
+  - JoyStick
+  - Hero
+  - WayPoint
+  - Stone
+  - Moster
+  - Monster
+  - MainEventSystem
+  - followcamera
+  - TextViewItem
+  - FxTemporaire
+  - MapCamera
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - solid
+  - Water
+  - UI
+  - icon
+  - 
+  - MoveObjects
+  - Avatar
+  - Map
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2087213285
+    locked: 0
+  - name: Foreground
+    uniqueID: 4218774275
+    locked: 0
+  - name: 
+    uniqueID: 2610595181
+    locked: 0
+  - name: Battle Background
+    uniqueID: 3525323429
+    locked: 0
+  - name: Battle Characters
+    uniqueID: 971942665
+    locked: 0
+  - name: UI
+    uniqueID: 850279411
+    locked: 0
+  - name: icon
+    uniqueID: 2566159675
+    locked: 0
+  - name: low
+    uniqueID: 3019682329
+    locked: 0
+  - name: mid
+    uniqueID: 2197430901
+    locked: 0
+  - name: high
+    uniqueID: 3766276929
+    locked: 0

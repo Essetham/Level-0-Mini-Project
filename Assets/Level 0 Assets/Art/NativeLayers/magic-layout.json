@@ -1,0 +1,2400 @@
+{
+  "layers": [
+    {
+      "name": "magic/actor/cape",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/back_leg",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/front_leg",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/seated_legs",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/back_arm",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/back_hand",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/torso",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/head",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/hat",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/head_face",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/blindfold",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/head_mouth",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/front_arm",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/front_hand",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/wand",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/card",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/drum",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/actor/flourish_star",
+      "x": 0,
+      "y": 0,
+      "width": 180,
+      "height": 230
+    },
+    {
+      "name": "magic/stage/background_0",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/floor_0",
+      "x": 0,
+      "y": 10,
+      "width": 1100,
+      "height": 458
+    },
+    {
+      "name": "magic/stage/curtains_0",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 431
+    },
+    {
+      "name": "magic/stage/background_1",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/floor_1",
+      "x": 0,
+      "y": 10,
+      "width": 1100,
+      "height": 458
+    },
+    {
+      "name": "magic/stage/curtains_1",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 431
+    },
+    {
+      "name": "magic/stage/background_2",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/floor_2",
+      "x": 0,
+      "y": 10,
+      "width": 1100,
+      "height": 458
+    },
+    {
+      "name": "magic/stage/curtains_2",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 431
+    },
+    {
+      "name": "magic/stage/background_3",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/floor_3",
+      "x": 0,
+      "y": 10,
+      "width": 1100,
+      "height": 458
+    },
+    {
+      "name": "magic/stage/curtains_3",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 431
+    },
+    {
+      "name": "magic/stage/center_light",
+      "x": 124,
+      "y": 0,
+      "width": 852,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/floor_rail",
+      "x": 0,
+      "y": 398,
+      "width": 1100,
+      "height": 112
+    },
+    {
+      "name": "magic/stage/seats_back",
+      "x": 0,
+      "y": 478,
+      "width": 1100,
+      "height": 32
+    },
+    {
+      "name": "magic/stage/floor_edge",
+      "x": 0,
+      "y": 501,
+      "width": 1100,
+      "height": 9
+    },
+    {
+      "name": "magic/stage/paper",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 510
+    },
+    {
+      "name": "magic/stage/chair_seat",
+      "x": 264,
+      "y": 311,
+      "width": 91,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/chair_touch",
+      "x": 234,
+      "y": 313,
+      "width": 143,
+      "height": 27
+    },
+    {
+      "name": "magic/stage/shadow",
+      "x": 464,
+      "y": 375,
+      "width": 111,
+      "height": 29
+    },
+    {
+      "name": "magic/stage/phrase_ray_left",
+      "x": 104,
+      "y": 93,
+      "width": 724,
+      "height": 310
+    },
+    {
+      "name": "magic/stage/phrase_ray_right",
+      "x": 272,
+      "y": 93,
+      "width": 724,
+      "height": 310
+    },
+    {
+      "name": "magic/stage/phrase_pool",
+      "x": 365,
+      "y": 341,
+      "width": 309,
+      "height": 74
+    },
+    {
+      "name": "magic/stage/phrase_stars",
+      "x": 352,
+      "y": 197,
+      "width": 324,
+      "height": 110
+    },
+    {
+      "name": "magic/stage/vanish_curtain",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 445
+    },
+    {
+      "name": "magic/stage/vanish_pool",
+      "x": 399,
+      "y": 0,
+      "width": 286,
+      "height": 406
+    },
+    {
+      "name": "magic/stage/vanish_aura",
+      "x": 307,
+      "y": 0,
+      "width": 480,
+      "height": 441
+    },
+    {
+      "name": "magic/stage/vanish_charge",
+      "x": 495,
+      "y": 156,
+      "width": 104,
+      "height": 104
+    },
+    {
+      "name": "magic/stage/vanish_bolt",
+      "x": 497,
+      "y": 0,
+      "width": 103,
+      "height": 236
+    },
+    {
+      "name": "magic/stage/chair",
+      "x": 254,
+      "y": 257,
+      "width": 118,
+      "height": 141
+    },
+    {
+      "name": "magic/stage/vanish_spark_0",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_1",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_2",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_3",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_4",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_5",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_6",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_7",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_8",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_9",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_10",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_11",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/vanish_spark_12",
+      "x": 537,
+      "y": 198,
+      "width": 20,
+      "height": 20
+    },
+    {
+      "name": "magic/stage/box_shadow",
+      "x": 688,
+      "y": 377,
+      "width": 163,
+      "height": 33
+    },
+    {
+      "name": "magic/stage/box_glow",
+      "x": 644,
+      "y": 190,
+      "width": 252,
+      "height": 190
+    },
+    {
+      "name": "magic/stage/box_back",
+      "x": 700,
+      "y": 314,
+      "width": 139,
+      "height": 83
+    },
+    {
+      "name": "magic/stage/box_magic",
+      "x": 696,
+      "y": 214,
+      "width": 149,
+      "height": 83
+    },
+    {
+      "name": "magic/stage/box_rabbit",
+      "x": 729,
+      "y": 218,
+      "width": 82,
+      "height": 121
+    },
+    {
+      "name": "magic/stage/box_front",
+      "x": 700,
+      "y": 338,
+      "width": 139,
+      "height": 62
+    },
+    {
+      "name": "magic/stage/box_lid",
+      "x": 699,
+      "y": 303,
+      "width": 142,
+      "height": 57
+    },
+    {
+      "name": "magic/stage/box_rabbit_mask",
+      "x": 707,
+      "y": 187,
+      "width": 126,
+      "height": 170
+    },
+    {
+      "name": "magic/stage/speed_lines",
+      "x": 422,
+      "y": 343,
+      "width": 56,
+      "height": 32
+    },
+    {
+      "name": "magic/stage/run_trails",
+      "x": 374,
+      "y": 333,
+      "width": 59,
+      "height": 48
+    },
+    {
+      "name": "magic/stage/brake_streaks",
+      "x": 535,
+      "y": 369,
+      "width": 71,
+      "height": 28
+    },
+    {
+      "name": "magic/stage/brake_puffs",
+      "x": 444,
+      "y": 165,
+      "width": 175,
+      "height": 224
+    },
+    {
+      "name": "magic/stage/spot_0",
+      "x": 135,
+      "y": 15,
+      "width": 637,
+      "height": 394
+    },
+    {
+      "name": "magic/stage/side_beam_0",
+      "x": 93,
+      "y": 142,
+      "width": 192,
+      "height": 248
+    },
+    {
+      "name": "magic/stage/accompanist_0",
+      "x": 157,
+      "y": 264,
+      "width": 102,
+      "height": 134
+    },
+    {
+      "name": "magic/stage/spot_1",
+      "x": 322,
+      "y": 17,
+      "width": 653,
+      "height": 395
+    },
+    {
+      "name": "magic/stage/side_beam_1",
+      "x": 815,
+      "y": 142,
+      "width": 192,
+      "height": 248
+    },
+    {
+      "name": "magic/stage/accompanist_1",
+      "x": 860,
+      "y": 248,
+      "width": 101,
+      "height": 149
+    },
+    {
+      "name": "magic/stage/lamps",
+      "x": 124,
+      "y": 414,
+      "width": 845,
+      "height": 19
+    },
+    {
+      "name": "magic/stage/lamp_halo_0",
+      "x": 94,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_1",
+      "x": 176,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_2",
+      "x": 258,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_3",
+      "x": 340,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_4",
+      "x": 422,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_5",
+      "x": 504,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_6",
+      "x": 586,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_7",
+      "x": 668,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_8",
+      "x": 750,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_9",
+      "x": 832,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/stage/lamp_halo_10",
+      "x": 914,
+      "y": 396,
+      "width": 86,
+      "height": 56
+    },
+    {
+      "name": "magic/audience/seats_left",
+      "x": 34,
+      "y": 441,
+      "width": 323,
+      "height": 81
+    },
+    {
+      "name": "magic/audience/0_body",
+      "x": 34,
+      "y": 412,
+      "width": 63,
+      "height": 98
+    },
+    {
+      "name": "magic/audience/0_feet",
+      "x": 42,
+      "y": 487,
+      "width": 47,
+      "height": 29
+    },
+    {
+      "name": "magic/audience/0_scuff",
+      "x": 30,
+      "y": 504,
+      "width": 70,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/0_eyes_idle",
+      "x": 52,
+      "y": 457,
+      "width": 26,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/0_eyes_pleased",
+      "x": 48,
+      "y": 456,
+      "width": 34,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/0_eyes_boo",
+      "x": 47,
+      "y": 450,
+      "width": 36,
+      "height": 20
+    },
+    {
+      "name": "magic/audience/0_mouth_smile",
+      "x": 58,
+      "y": 468,
+      "width": 15,
+      "height": 9
+    },
+    {
+      "name": "magic/audience/0_mouth_pleased",
+      "x": 54,
+      "y": 467,
+      "width": 22,
+      "height": 16
+    },
+    {
+      "name": "magic/audience/0_mouth_boo",
+      "x": 53,
+      "y": 466,
+      "width": 24,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/0_paw_left",
+      "x": 32,
+      "y": 469,
+      "width": 23,
+      "height": 26
+    },
+    {
+      "name": "magic/audience/0_paw_right",
+      "x": 75,
+      "y": 469,
+      "width": 23,
+      "height": 26
+    },
+    {
+      "name": "magic/audience/0_applause",
+      "x": 23,
+      "y": 404,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/0_dismay",
+      "x": 88,
+      "y": 416,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/1_body",
+      "x": 98,
+      "y": 438,
+      "width": 85,
+      "height": 103
+    },
+    {
+      "name": "magic/audience/1_feet",
+      "x": 109,
+      "y": 511,
+      "width": 63,
+      "height": 38
+    },
+    {
+      "name": "magic/audience/1_scuff",
+      "x": 93,
+      "y": 534,
+      "width": 94,
+      "height": 15
+    },
+    {
+      "name": "magic/audience/1_eyes_idle",
+      "x": 122,
+      "y": 470,
+      "width": 36,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/1_eyes_pleased",
+      "x": 118,
+      "y": 468,
+      "width": 44,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/1_eyes_boo",
+      "x": 117,
+      "y": 459,
+      "width": 46,
+      "height": 26
+    },
+    {
+      "name": "magic/audience/1_mouth_smile",
+      "x": 131,
+      "y": 485,
+      "width": 19,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/1_mouth_pleased",
+      "x": 126,
+      "y": 483,
+      "width": 28,
+      "height": 20
+    },
+    {
+      "name": "magic/audience/1_mouth_boo",
+      "x": 124,
+      "y": 481,
+      "width": 32,
+      "height": 18
+    },
+    {
+      "name": "magic/audience/1_paw_left",
+      "x": 96,
+      "y": 485,
+      "width": 30,
+      "height": 35
+    },
+    {
+      "name": "magic/audience/1_paw_right",
+      "x": 154,
+      "y": 485,
+      "width": 30,
+      "height": 35
+    },
+    {
+      "name": "magic/audience/1_applause",
+      "x": 98,
+      "y": 417,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/1_dismay",
+      "x": 163,
+      "y": 429,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/2_body",
+      "x": 192,
+      "y": 426,
+      "width": 67,
+      "height": 84
+    },
+    {
+      "name": "magic/audience/2_feet",
+      "x": 200,
+      "y": 486,
+      "width": 50,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/2_scuff",
+      "x": 188,
+      "y": 503,
+      "width": 74,
+      "height": 13
+    },
+    {
+      "name": "magic/audience/2_eyes_idle",
+      "x": 211,
+      "y": 453,
+      "width": 28,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/2_eyes_pleased",
+      "x": 207,
+      "y": 452,
+      "width": 36,
+      "height": 11
+    },
+    {
+      "name": "magic/audience/2_eyes_boo",
+      "x": 206,
+      "y": 445,
+      "width": 38,
+      "height": 21
+    },
+    {
+      "name": "magic/audience/2_mouth_smile",
+      "x": 217,
+      "y": 465,
+      "width": 16,
+      "height": 9
+    },
+    {
+      "name": "magic/audience/2_mouth_pleased",
+      "x": 213,
+      "y": 463,
+      "width": 24,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/2_mouth_boo",
+      "x": 212,
+      "y": 462,
+      "width": 26,
+      "height": 15
+    },
+    {
+      "name": "magic/audience/2_paw_left",
+      "x": 190,
+      "y": 465,
+      "width": 24,
+      "height": 29
+    },
+    {
+      "name": "magic/audience/2_paw_right",
+      "x": 236,
+      "y": 465,
+      "width": 24,
+      "height": 29
+    },
+    {
+      "name": "magic/audience/2_applause",
+      "x": 183,
+      "y": 400,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/2_dismay",
+      "x": 248,
+      "y": 412,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/3_body",
+      "x": 266,
+      "y": 405,
+      "width": 93,
+      "height": 145
+    },
+    {
+      "name": "magic/audience/3_feet",
+      "x": 279,
+      "y": 518,
+      "width": 67,
+      "height": 40
+    },
+    {
+      "name": "magic/audience/3_scuff",
+      "x": 261,
+      "y": 543,
+      "width": 102,
+      "height": 16
+    },
+    {
+      "name": "magic/audience/3_eyes_idle",
+      "x": 293,
+      "y": 473,
+      "width": 38,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/3_eyes_pleased",
+      "x": 288,
+      "y": 472,
+      "width": 48,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/3_eyes_boo",
+      "x": 287,
+      "y": 462,
+      "width": 50,
+      "height": 27
+    },
+    {
+      "name": "magic/audience/3_mouth_smile",
+      "x": 302,
+      "y": 490,
+      "width": 20,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/3_mouth_pleased",
+      "x": 297,
+      "y": 487,
+      "width": 30,
+      "height": 22
+    },
+    {
+      "name": "magic/audience/3_mouth_boo",
+      "x": 295,
+      "y": 486,
+      "width": 34,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/3_paw_left",
+      "x": 264,
+      "y": 490,
+      "width": 32,
+      "height": 38
+    },
+    {
+      "name": "magic/audience/3_paw_right",
+      "x": 328,
+      "y": 490,
+      "width": 32,
+      "height": 38
+    },
+    {
+      "name": "magic/audience/3_applause",
+      "x": 270,
+      "y": 421,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/3_dismay",
+      "x": 335,
+      "y": 433,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/seats_center",
+      "x": 373,
+      "y": 440,
+      "width": 364,
+      "height": 82
+    },
+    {
+      "name": "magic/audience/7_body",
+      "x": 648,
+      "y": 435,
+      "width": 91,
+      "height": 113
+    },
+    {
+      "name": "magic/audience/7_feet",
+      "x": 660,
+      "y": 517,
+      "width": 67,
+      "height": 39
+    },
+    {
+      "name": "magic/audience/7_scuff",
+      "x": 643,
+      "y": 541,
+      "width": 100,
+      "height": 16
+    },
+    {
+      "name": "magic/audience/7_eyes_idle",
+      "x": 674,
+      "y": 472,
+      "width": 38,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/7_eyes_pleased",
+      "x": 670,
+      "y": 471,
+      "width": 47,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/7_eyes_boo",
+      "x": 668,
+      "y": 461,
+      "width": 50,
+      "height": 27
+    },
+    {
+      "name": "magic/audience/7_mouth_smile",
+      "x": 683,
+      "y": 489,
+      "width": 20,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/7_mouth_pleased",
+      "x": 678,
+      "y": 486,
+      "width": 30,
+      "height": 21
+    },
+    {
+      "name": "magic/audience/7_mouth_boo",
+      "x": 677,
+      "y": 484,
+      "width": 32,
+      "height": 20
+    },
+    {
+      "name": "magic/audience/7_paw_left",
+      "x": 646,
+      "y": 489,
+      "width": 31,
+      "height": 37
+    },
+    {
+      "name": "magic/audience/7_paw_right",
+      "x": 709,
+      "y": 489,
+      "width": 31,
+      "height": 37
+    },
+    {
+      "name": "magic/audience/7_applause",
+      "x": 651,
+      "y": 420,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/7_dismay",
+      "x": 716,
+      "y": 432,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/6_body",
+      "x": 556,
+      "y": 426,
+      "width": 81,
+      "height": 98
+    },
+    {
+      "name": "magic/audience/6_feet",
+      "x": 567,
+      "y": 495,
+      "width": 60,
+      "height": 36
+    },
+    {
+      "name": "magic/audience/6_scuff",
+      "x": 551,
+      "y": 517,
+      "width": 90,
+      "height": 15
+    },
+    {
+      "name": "magic/audience/6_eyes_idle",
+      "x": 579,
+      "y": 456,
+      "width": 34,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/6_eyes_pleased",
+      "x": 575,
+      "y": 454,
+      "width": 42,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/6_eyes_boo",
+      "x": 574,
+      "y": 446,
+      "width": 44,
+      "height": 24
+    },
+    {
+      "name": "magic/audience/6_mouth_smile",
+      "x": 587,
+      "y": 470,
+      "width": 18,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/6_mouth_pleased",
+      "x": 582,
+      "y": 468,
+      "width": 28,
+      "height": 20
+    },
+    {
+      "name": "magic/audience/6_mouth_boo",
+      "x": 581,
+      "y": 467,
+      "width": 30,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/6_paw_left",
+      "x": 554,
+      "y": 471,
+      "width": 28,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/6_paw_right",
+      "x": 610,
+      "y": 471,
+      "width": 28,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/6_applause",
+      "x": 554,
+      "y": 403,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/6_dismay",
+      "x": 619,
+      "y": 415,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/5_body",
+      "x": 458,
+      "y": 438,
+      "width": 93,
+      "height": 112
+    },
+    {
+      "name": "magic/audience/5_feet",
+      "x": 470,
+      "y": 518,
+      "width": 69,
+      "height": 40
+    },
+    {
+      "name": "magic/audience/5_scuff",
+      "x": 452,
+      "y": 543,
+      "width": 104,
+      "height": 16
+    },
+    {
+      "name": "magic/audience/5_eyes_idle",
+      "x": 485,
+      "y": 472,
+      "width": 38,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/5_eyes_pleased",
+      "x": 480,
+      "y": 471,
+      "width": 48,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/5_eyes_boo",
+      "x": 478,
+      "y": 460,
+      "width": 52,
+      "height": 28
+    },
+    {
+      "name": "magic/audience/5_mouth_smile",
+      "x": 494,
+      "y": 489,
+      "width": 20,
+      "height": 11
+    },
+    {
+      "name": "magic/audience/5_mouth_pleased",
+      "x": 488,
+      "y": 487,
+      "width": 32,
+      "height": 21
+    },
+    {
+      "name": "magic/audience/5_mouth_boo",
+      "x": 487,
+      "y": 485,
+      "width": 34,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/5_paw_left",
+      "x": 456,
+      "y": 489,
+      "width": 32,
+      "height": 39
+    },
+    {
+      "name": "magic/audience/5_paw_right",
+      "x": 520,
+      "y": 489,
+      "width": 32,
+      "height": 39
+    },
+    {
+      "name": "magic/audience/5_applause",
+      "x": 462,
+      "y": 420,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/5_dismay",
+      "x": 527,
+      "y": 432,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/4_body",
+      "x": 368,
+      "y": 437,
+      "width": 86,
+      "height": 89
+    },
+    {
+      "name": "magic/audience/4_feet",
+      "x": 382,
+      "y": 498,
+      "width": 59,
+      "height": 35
+    },
+    {
+      "name": "magic/audience/4_scuff",
+      "x": 367,
+      "y": 519,
+      "width": 88,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/4_eyes_idle",
+      "x": 395,
+      "y": 460,
+      "width": 32,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/4_eyes_pleased",
+      "x": 390,
+      "y": 458,
+      "width": 42,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/4_eyes_boo",
+      "x": 389,
+      "y": 450,
+      "width": 44,
+      "height": 24
+    },
+    {
+      "name": "magic/audience/4_mouth_smile",
+      "x": 402,
+      "y": 474,
+      "width": 18,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/4_mouth_pleased",
+      "x": 398,
+      "y": 472,
+      "width": 26,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/4_mouth_boo",
+      "x": 396,
+      "y": 470,
+      "width": 29,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/4_paw_left",
+      "x": 370,
+      "y": 474,
+      "width": 28,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/4_paw_right",
+      "x": 424,
+      "y": 474,
+      "width": 28,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/4_applause",
+      "x": 369,
+      "y": 407,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/4_dismay",
+      "x": 434,
+      "y": 419,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/seats_right",
+      "x": 754,
+      "y": 444,
+      "width": 338,
+      "height": 74
+    },
+    {
+      "name": "magic/audience/11_body",
+      "x": 1013,
+      "y": 438,
+      "width": 81,
+      "height": 100
+    },
+    {
+      "name": "magic/audience/11_feet",
+      "x": 1024,
+      "y": 510,
+      "width": 59,
+      "height": 35
+    },
+    {
+      "name": "magic/audience/11_scuff",
+      "x": 1008,
+      "y": 531,
+      "width": 90,
+      "height": 15
+    },
+    {
+      "name": "magic/audience/11_eyes_idle",
+      "x": 1036,
+      "y": 471,
+      "width": 34,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/11_eyes_pleased",
+      "x": 1032,
+      "y": 469,
+      "width": 42,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/11_eyes_boo",
+      "x": 1031,
+      "y": 461,
+      "width": 44,
+      "height": 24
+    },
+    {
+      "name": "magic/audience/11_mouth_smile",
+      "x": 1044,
+      "y": 485,
+      "width": 18,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/11_mouth_pleased",
+      "x": 1039,
+      "y": 483,
+      "width": 28,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/11_mouth_boo",
+      "x": 1038,
+      "y": 482,
+      "width": 30,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/11_paw_left",
+      "x": 1011,
+      "y": 486,
+      "width": 29,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/11_paw_right",
+      "x": 1066,
+      "y": 485,
+      "width": 29,
+      "height": 34
+    },
+    {
+      "name": "magic/audience/11_applause",
+      "x": 1011,
+      "y": 418,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/11_dismay",
+      "x": 1076,
+      "y": 430,
+      "width": 24,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/10_body",
+      "x": 947,
+      "y": 432,
+      "width": 67,
+      "height": 81
+    },
+    {
+      "name": "magic/audience/10_feet",
+      "x": 955,
+      "y": 489,
+      "width": 50,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/10_scuff",
+      "x": 943,
+      "y": 506,
+      "width": 74,
+      "height": 13
+    },
+    {
+      "name": "magic/audience/10_eyes_idle",
+      "x": 966,
+      "y": 456,
+      "width": 28,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/10_eyes_pleased",
+      "x": 962,
+      "y": 455,
+      "width": 36,
+      "height": 11
+    },
+    {
+      "name": "magic/audience/10_eyes_boo",
+      "x": 961,
+      "y": 448,
+      "width": 38,
+      "height": 21
+    },
+    {
+      "name": "magic/audience/10_mouth_smile",
+      "x": 972,
+      "y": 468,
+      "width": 16,
+      "height": 9
+    },
+    {
+      "name": "magic/audience/10_mouth_pleased",
+      "x": 968,
+      "y": 466,
+      "width": 24,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/10_mouth_boo",
+      "x": 967,
+      "y": 465,
+      "width": 26,
+      "height": 15
+    },
+    {
+      "name": "magic/audience/10_paw_left",
+      "x": 945,
+      "y": 468,
+      "width": 24,
+      "height": 29
+    },
+    {
+      "name": "magic/audience/10_paw_right",
+      "x": 991,
+      "y": 468,
+      "width": 24,
+      "height": 29
+    },
+    {
+      "name": "magic/audience/10_applause",
+      "x": 938,
+      "y": 403,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/10_dismay",
+      "x": 1003,
+      "y": 415,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/9_body",
+      "x": 837,
+      "y": 444,
+      "width": 98,
+      "height": 102
+    },
+    {
+      "name": "magic/audience/9_feet",
+      "x": 853,
+      "y": 514,
+      "width": 67,
+      "height": 40
+    },
+    {
+      "name": "magic/audience/9_scuff",
+      "x": 836,
+      "y": 538,
+      "width": 100,
+      "height": 16
+    },
+    {
+      "name": "magic/audience/9_eyes_idle",
+      "x": 868,
+      "y": 470,
+      "width": 36,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/9_eyes_pleased",
+      "x": 863,
+      "y": 469,
+      "width": 46,
+      "height": 12
+    },
+    {
+      "name": "magic/audience/9_eyes_boo",
+      "x": 861,
+      "y": 459,
+      "width": 50,
+      "height": 27
+    },
+    {
+      "name": "magic/audience/9_mouth_smile",
+      "x": 876,
+      "y": 487,
+      "width": 20,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/9_mouth_pleased",
+      "x": 871,
+      "y": 484,
+      "width": 30,
+      "height": 21
+    },
+    {
+      "name": "magic/audience/9_mouth_boo",
+      "x": 870,
+      "y": 482,
+      "width": 32,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/9_paw_left",
+      "x": 839,
+      "y": 487,
+      "width": 32,
+      "height": 37
+    },
+    {
+      "name": "magic/audience/9_paw_right",
+      "x": 901,
+      "y": 487,
+      "width": 32,
+      "height": 37
+    },
+    {
+      "name": "magic/audience/9_applause",
+      "x": 844,
+      "y": 418,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/9_dismay",
+      "x": 909,
+      "y": 430,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/8_body",
+      "x": 753,
+      "y": 405,
+      "width": 77,
+      "height": 120
+    },
+    {
+      "name": "magic/audience/8_feet",
+      "x": 763,
+      "y": 498,
+      "width": 57,
+      "height": 33
+    },
+    {
+      "name": "magic/audience/8_scuff",
+      "x": 749,
+      "y": 518,
+      "width": 84,
+      "height": 14
+    },
+    {
+      "name": "magic/audience/8_eyes_idle",
+      "x": 775,
+      "y": 461,
+      "width": 32,
+      "height": 10
+    },
+    {
+      "name": "magic/audience/8_eyes_pleased",
+      "x": 771,
+      "y": 460,
+      "width": 40,
+      "height": 11
+    },
+    {
+      "name": "magic/audience/8_eyes_boo",
+      "x": 770,
+      "y": 451,
+      "width": 42,
+      "height": 24
+    },
+    {
+      "name": "magic/audience/8_mouth_smile",
+      "x": 782,
+      "y": 475,
+      "width": 18,
+      "height": 9
+    },
+    {
+      "name": "magic/audience/8_mouth_pleased",
+      "x": 778,
+      "y": 472,
+      "width": 26,
+      "height": 19
+    },
+    {
+      "name": "magic/audience/8_mouth_boo",
+      "x": 777,
+      "y": 471,
+      "width": 28,
+      "height": 17
+    },
+    {
+      "name": "magic/audience/8_paw_left",
+      "x": 752,
+      "y": 475,
+      "width": 26,
+      "height": 31
+    },
+    {
+      "name": "magic/audience/8_paw_right",
+      "x": 804,
+      "y": 475,
+      "width": 26,
+      "height": 31
+    },
+    {
+      "name": "magic/audience/8_applause",
+      "x": 749,
+      "y": 408,
+      "width": 84,
+      "height": 30
+    },
+    {
+      "name": "magic/audience/8_dismay",
+      "x": 814,
+      "y": 420,
+      "width": 27,
+      "height": 14
+    },
+    {
+      "name": "magic/curtain/light",
+      "x": 314,
+      "y": 8,
+      "width": 472,
+      "height": 409
+    },
+    {
+      "name": "magic/curtain/magician",
+      "x": 403,
+      "y": 314,
+      "width": 111,
+      "height": 89
+    },
+    {
+      "name": "magic/curtain/magician_bow",
+      "x": 401,
+      "y": 165,
+      "width": 116,
+      "height": 198
+    },
+    {
+      "name": "magic/curtain/magician_eyes",
+      "x": 443,
+      "y": 254,
+      "width": 32,
+      "height": 10
+    },
+    {
+      "name": "magic/curtain/magician_bow_eyes",
+      "x": 441,
+      "y": 257,
+      "width": 36,
+      "height": 8
+    },
+    {
+      "name": "magic/curtain/rabbit_shadow",
+      "x": 587,
+      "y": 382,
+      "width": 77,
+      "height": 20
+    },
+    {
+      "name": "magic/curtain/rabbit",
+      "x": 584,
+      "y": 374,
+      "width": 84,
+      "height": 20
+    },
+    {
+      "name": "magic/curtain/rabbit_bow",
+      "x": 584,
+      "y": 255,
+      "width": 84,
+      "height": 125
+    },
+    {
+      "name": "magic/curtain/rabbit_eyes",
+      "x": 601,
+      "y": 326,
+      "width": 53,
+      "height": 23
+    },
+    {
+      "name": "magic/stage/intro_hat_rabbit",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/ticket",
+      "x": 0,
+      "y": 0,
+      "width": 36,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/ticket_spent",
+      "x": 0,
+      "y": 0,
+      "width": 36,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/director",
+      "x": 0,
+      "y": 0,
+      "width": 190,
+      "height": 136
+    },
+    {
+      "name": "magic/stage/thrown_prop",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 34
+    },
+    {
+      "name": "magic/stage/intro_surface",
+      "x": 0,
+      "y": 0,
+      "width": 835,
+      "height": 617
+    },
+    {
+      "name": "magic/stage/shell_0",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "name": "magic/stage/shell_1",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "name": "magic/stage/shell_2",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "name": "magic/stage/shell_3",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "name": "magic/stage/icon_back",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_sound",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_mute",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_play",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_hand",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_sparkle",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/icon_eye",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "name": "magic/stage/result_walk",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_run",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_stop",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_sit",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_stand",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_open",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_close",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    },
+    {
+      "name": "magic/stage/result_bear",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 150
+    }
+  ],
+  "pivots": [
+    {
+      "name": "magic/audience/0_paw_left",
+      "x": 43.843332328995075,
+      "y": 491.91999983787537
+    },
+    {
+      "name": "magic/audience/0_paw_right",
+      "x": 86.15666767100493,
+      "y": 491.91999983787537
+    },
+    {
+      "name": "magic/audience/1_paw_left",
+      "x": 110.66916442751881,
+      "y": 516.4800009727478
+    },
+    {
+      "name": "magic/audience/1_paw_right",
+      "x": 169.3308355724812,
+      "y": 516.4800009727478
+    },
+    {
+      "name": "magic/audience/2_paw_left",
+      "x": 202.16041431228314,
+      "y": 490.30000162124634
+    },
+    {
+      "name": "magic/audience/2_paw_right",
+      "x": 247.83958568771686,
+      "y": 490.30000162124634
+    },
+    {
+      "name": "magic/audience/3_paw_left",
+      "x": 280.26499706049754,
+      "y": 523.880001783371
+    },
+    {
+      "name": "magic/audience/3_paw_right",
+      "x": 343.73500293950246,
+      "y": 523.880001783371
+    },
+    {
+      "name": "magic/audience/7_paw_left",
+      "x": 661.7458328266939,
+      "y": 522.1999983787537
+    },
+    {
+      "name": "magic/audience/7_paw_right",
+      "x": 724.2541671733061,
+      "y": 522.1999983787537
+    },
+    {
+      "name": "magic/audience/6_paw_left",
+      "x": 568.1116659941276,
+      "y": 500.43999886512756
+    },
+    {
+      "name": "magic/audience/6_paw_right",
+      "x": 623.8883340058724,
+      "y": 500.43999886512756
+    },
+    {
+      "name": "magic/audience/5_paw_left",
+      "x": 471.7841641602913,
+      "y": 523.5600011348724
+    },
+    {
+      "name": "magic/audience/5_paw_right",
+      "x": 536.2158358397087,
+      "y": 523.5600011348724
+    },
+    {
+      "name": "magic/audience/4_paw_left",
+      "x": 384.0733317945401,
+      "y": 503.08000016212463
+    },
+    {
+      "name": "magic/audience/4_paw_right",
+      "x": 437.9266682054599,
+      "y": 503.08000016212463
+    },
+    {
+      "name": "magic/audience/11_paw_left",
+      "x": 1025.3520824442307,
+      "y": 515.0999991893768
+    },
+    {
+      "name": "magic/audience/11_paw_right",
+      "x": 1080.6479175557693,
+      "y": 515.0999991893768
+    },
+    {
+      "name": "magic/audience/10_paw_left",
+      "x": 957.1604143122831,
+      "y": 493.30000162124634
+    },
+    {
+      "name": "magic/audience/10_paw_right",
+      "x": 1002.8395856877169,
+      "y": 493.30000162124634
+    },
+    {
+      "name": "magic/audience/9_paw_left",
+      "x": 854.986249276797,
+      "y": 519.8599987030029
+    },
+    {
+      "name": "magic/audience/9_paw_right",
+      "x": 917.013750723203,
+      "y": 519.8599987030029
+    },
+    {
+      "name": "magic/audience/8_paw_left",
+      "x": 765.0349975949525,
+      "y": 502.7200014591217
+    },
+    {
+      "name": "magic/audience/8_paw_right",
+      "x": 816.9650024050475,
+      "y": 502.7200014591217
+    }
+  ],
+  "required": [
+    "magic/actor/cape",
+    "magic/actor/back_leg",
+    "magic/actor/front_leg",
+    "magic/actor/seated_legs",
+    "magic/actor/back_arm",
+    "magic/actor/back_hand",
+    "magic/actor/torso",
+    "magic/actor/head",
+    "magic/actor/hat",
+    "magic/actor/head_face",
+    "magic/actor/blindfold",
+    "magic/actor/head_mouth",
+    "magic/actor/front_arm",
+    "magic/actor/front_hand",
+    "magic/actor/wand",
+    "magic/actor/card",
+    "magic/actor/drum",
+    "magic/actor/flourish_star",
+    "magic/stage/background_0",
+    "magic/stage/floor_0",
+    "magic/stage/curtains_0",
+    "magic/stage/background_1",
+    "magic/stage/floor_1",
+    "magic/stage/curtains_1",
+    "magic/stage/background_2",
+    "magic/stage/floor_2",
+    "magic/stage/curtains_2",
+    "magic/stage/background_3",
+    "magic/stage/floor_3",
+    "magic/stage/curtains_3",
+    "magic/stage/center_light",
+    "magic/stage/floor_rail",
+    "magic/stage/seats_back",
+    "magic/stage/floor_edge",
+    "magic/stage/paper",
+    "magic/stage/chair_seat",
+    "magic/stage/chair_touch",
+    "magic/stage/shadow",
+    "magic/stage/phrase_ray_left",
+    "magic/stage/phrase_ray_right",
+    "magic/stage/phrase_pool",
+    "magic/stage/phrase_stars",
+    "magic/stage/vanish_curtain",
+    "magic/stage/vanish_pool",
+    "magic/stage/vanish_aura",
+    "magic/stage/vanish_charge",
+    "magic/stage/vanish_bolt",
+    "magic/stage/chair",
+    "magic/stage/vanish_spark_0",
+    "magic/stage/vanish_spark_1",
+    "magic/stage/vanish_spark_2",
+    "magic/stage/vanish_spark_3",
+    "magic/stage/vanish_spark_4",
+    "magic/stage/vanish_spark_5",
+    "magic/stage/vanish_spark_6",
+    "magic/stage/vanish_spark_7",
+    "magic/stage/vanish_spark_8",
+    "magic/stage/vanish_spark_9",
+    "magic/stage/vanish_spark_10",
+    "magic/stage/vanish_spark_11",
+    "magic/stage/vanish_spark_12",
+    "magic/stage/box_shadow",
+    "magic/stage/box_glow",
+    "magic/stage/box_back",
+    "magic/stage/box_magic",
+    "magic/stage/box_rabbit",
+    "magic/stage/box_front",
+    "magic/stage/box_lid",
+    "magic/stage/box_rabbit_mask",
+    "magic/stage/speed_lines",
+    "magic/stage/run_trails",
+    "magic/stage/brake_streaks",
+    "magic/stage/brake_puffs",
+    "magic/stage/spot_0",
+    "magic/stage/side_beam_0",
+    "magic/stage/accompanist_0",
+    "magic/stage/spot_1",
+    "magic/stage/side_beam_1",
+    "magic/stage/accompanist_1",
+    "magic/stage/lamps",
+    "magic/stage/lamp_halo_0",
+    "magic/stage/lamp_halo_1",
+    "magic/stage/lamp_halo_2",
+    "magic/stage/lamp_halo_3",
+    "magic/stage/lamp_halo_4",
+    "magic/stage/lamp_halo_5",
+    "magic/stage/lamp_halo_6",
+    "magic/stage/lamp_halo_7",
+    "magic/stage/lamp_halo_8",
+    "magic/stage/lamp_halo_9",
+    "magic/stage/lamp_halo_10",
+    "magic/audience/seats_left",
+    "magic/audience/0_body",
+    "magic/audience/0_feet",
+    "magic/audience/0_scuff",
+    "magic/audience/0_eyes_idle",
+    "magic/audience/0_eyes_pleased",
+    "magic/audience/0_eyes_boo",
+    "magic/audience/0_mouth_smile",
+    "magic/audience/0_mouth_pleased",
+    "magic/audience/0_mouth_boo",
+    "magic/audience/0_paw_left",
+    "magic/audience/0_paw_right",
+    "magic/audience/0_applause",
+    "magic/audience/0_dismay",
+    "magic/audience/1_body",
+    "magic/audience/1_feet",
+    "magic/audience/1_scuff",
+    "magic/audience/1_eyes_idle",
+    "magic/audience/1_eyes_pleased",
+    "magic/audience/1_eyes_boo",
+    "magic/audience/1_mouth_smile",
+    "magic/audience/1_mouth_pleased",
+    "magic/audience/1_mouth_boo",
+    "magic/audience/1_paw_left",
+    "magic/audience/1_paw_right",
+    "magic/audience/1_applause",
+    "magic/audience/1_dismay",
+    "magic/audience/2_body",
+    "magic/audience/2_feet",
+    "magic/audience/2_scuff",
+    "magic/audience/2_eyes_idle",
+    "magic/audience/2_eyes_pleased",
+    "magic/audience/2_eyes_boo",
+    "magic/audience/2_mouth_smile",
+    "magic/audience/2_mouth_pleased",
+    "magic/audience/2_mouth_boo",
+    "magic/audience/2_paw_left",
+    "magic/audience/2_paw_right",
+    "magic/audience/2_applause",
+    "magic/audience/2_dismay",
+    "magic/audience/3_body",
+    "magic/audience/3_feet",
+    "magic/audience/3_scuff",
+    "magic/audience/3_eyes_idle",
+    "magic/audience/3_eyes_pleased",
+    "magic/audience/3_eyes_boo",
+    "magic/audience/3_mouth_smile",
+    "magic/audience/3_mouth_pleased",
+    "magic/audience/3_mouth_boo",
+    "magic/audience/3_paw_left",
+    "magic/audience/3_paw_right",
+    "magic/audience/3_applause",
+    "magic/audience/3_dismay",
+    "magic/audience/seats_center",
+    "magic/audience/7_body",
+    "magic/audience/7_feet",
+    "magic/audience/7_scuff",
+    "magic/audience/7_eyes_idle",
+    "magic/audience/7_eyes_pleased",
+    "magic/audience/7_eyes_boo",
+    "magic/audience/7_mouth_smile",
+    "magic/audience/7_mouth_pleased",
+    "magic/audience/7_mouth_boo",
+    "magic/audience/7_paw_left",
+    "magic/audience/7_paw_right",
+    "magic/audience/7_applause",
+    "magic/audience/7_dismay",
+    "magic/audience/6_body",
+    "magic/audience/6_feet",
+    "magic/audience/6_scuff",
+    "magic/audience/6_eyes_idle",
+    "magic/audience/6_eyes_pleased",
+    "magic/audience/6_eyes_boo",
+    "magic/audience/6_mouth_smile",
+    "magic/audience/6_mouth_pleased",
+    "magic/audience/6_mouth_boo",
+    "magic/audience/6_paw_left",
+    "magic/audience/6_paw_right",
+    "magic/audience/6_applause",
+    "magic/audience/6_dismay",
+    "magic/audience/5_body",
+    "magic/audience/5_feet",
+    "magic/audience/5_scuff",
+    "magic/audience/5_eyes_idle",
+    "magic/audience/5_eyes_pleased",
+    "magic/audience/5_eyes_boo",
+    "magic/audience/5_mouth_smile",
+    "magic/audience/5_mouth_pleased",
+    "magic/audience/5_mouth_boo",
+    "magic/audience/5_paw_left",
+    "magic/audience/5_paw_right",
+    "magic/audience/5_applause",
+    "magic/audience/5_dismay",
+    "magic/audience/4_body",
+    "magic/audience/4_feet",
+    "magic/audience/4_scuff",
+    "magic/audience/4_eyes_idle",
+    "magic/audience/4_eyes_pleased",
+    "magic/audience/4_eyes_boo",
+    "magic/audience/4_mouth_smile",
+    "magic/audience/4_mouth_pleased",
+    "magic/audience/4_mouth_boo",
+    "magic/audience/4_paw_left",
+    "magic/audience/4_paw_right",
+    "magic/audience/4_applause",
+    "magic/audience/4_dismay",
+    "magic/audience/seats_right",
+    "magic/audience/11_body",
+    "magic/audience/11_feet",
+    "magic/audience/11_scuff",
+    "magic/audience/11_eyes_idle",
+    "magic/audience/11_eyes_pleased",
+    "magic/audience/11_eyes_boo",
+    "magic/audience/11_mouth_smile",
+    "magic/audience/11_mouth_pleased",
+    "magic/audience/11_mouth_boo",
+    "magic/audience/11_paw_left",
+    "magic/audience/11_paw_right",
+    "magic/audience/11_applause",
+    "magic/audience/11_dismay",
+    "magic/audience/10_body",
+    "magic/audience/10_feet",
+    "magic/audience/10_scuff",
+    "magic/audience/10_eyes_idle",
+    "magic/audience/10_eyes_pleased",
+    "magic/audience/10_eyes_boo",
+    "magic/audience/10_mouth_smile",
+    "magic/audience/10_mouth_pleased",
+    "magic/audience/10_mouth_boo",
+    "magic/audience/10_paw_left",
+    "magic/audience/10_paw_right",
+    "magic/audience/10_applause",
+    "magic/audience/10_dismay",
+    "magic/audience/9_body",
+    "magic/audience/9_feet",
+    "magic/audience/9_scuff",
+    "magic/audience/9_eyes_idle",
+    "magic/audience/9_eyes_pleased",
+    "magic/audience/9_eyes_boo",
+    "magic/audience/9_mouth_smile",
+    "magic/audience/9_mouth_pleased",
+    "magic/audience/9_mouth_boo",
+    "magic/audience/9_paw_left",
+    "magic/audience/9_paw_right",
+    "magic/audience/9_applause",
+    "magic/audience/9_dismay",
+    "magic/audience/8_body",
+    "magic/audience/8_feet",
+    "magic/audience/8_scuff",
+    "magic/audience/8_eyes_idle",
+    "magic/audience/8_eyes_pleased",
+    "magic/audience/8_eyes_boo",
+    "magic/audience/8_mouth_smile",
+    "magic/audience/8_mouth_pleased",
+    "magic/audience/8_mouth_boo",
+    "magic/audience/8_paw_left",
+    "magic/audience/8_paw_right",
+    "magic/audience/8_applause",
+    "magic/audience/8_dismay",
+    "magic/curtain/light",
+    "magic/curtain/magician",
+    "magic/curtain/magician_bow",
+    "magic/curtain/magician_eyes",
+    "magic/curtain/magician_bow_eyes",
+    "magic/curtain/rabbit_shadow",
+    "magic/curtain/rabbit",
+    "magic/curtain/rabbit_bow",
+    "magic/curtain/rabbit_eyes",
+    "magic/stage/intro_hat_rabbit",
+    "magic/stage/ticket",
+    "magic/stage/ticket_spent",
+    "magic/stage/director",
+    "magic/stage/thrown_prop",
+    "magic/stage/intro_surface",
+    "magic/stage/shell_0",
+    "magic/stage/shell_1",
+    "magic/stage/shell_2",
+    "magic/stage/shell_3",
+    "magic/stage/icon_back",
+    "magic/stage/icon_sound",
+    "magic/stage/icon_mute",
+    "magic/stage/icon_play",
+    "magic/stage/icon_hand",
+    "magic/stage/icon_sparkle",
+    "magic/stage/icon_eye",
+    "magic/stage/result_walk",
+    "magic/stage/result_run",
+    "magic/stage/result_stop",
+    "magic/stage/result_sit",
+    "magic/stage/result_stand",
+    "magic/stage/result_open",
+    "magic/stage/result_close",
+    "magic/stage/result_bear"
+  ]
+}

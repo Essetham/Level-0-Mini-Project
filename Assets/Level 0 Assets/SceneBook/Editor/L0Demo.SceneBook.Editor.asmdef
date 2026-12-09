@@ -1,0 +1,7 @@
+{
+    "name": "L0Demo.SceneBook.Editor",
+    "rootNamespace": "L0Demo.SceneBook.Editor",
+    "references": ["L0Demo.SceneBook.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

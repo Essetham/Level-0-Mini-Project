@@ -1,0 +1,235 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace L0Demo.V14
+{
+    [ExecuteAlways]
+    public class L0SpriteSequencePlayer : MonoBehaviour
+    {
+        public Image targetImage;
+        public Sprite sourceSprite;
+        public bool useSpriteSheetAnimation;
+        public bool playOnAwake = true;
+        [Min(1)] public int columns = 2;
+        [Min(1)] public int rows = 2;
+        [Min(0.5f)] public float fps = 4f;
+        public Sprite[] customFrames = Array.Empty<Sprite>();
+
+        private readonly List<Sprite> _ownedSprites = new List<Sprite>();
+        private Sprite[] _runtimeFrames = Array.Empty<Sprite>();
+        private Sprite _cachedSource;
+        private int _cachedCols;
+        private int _cachedRows;
+        private int _frameIndex;
+        private float _elapsed;
+        private bool _isPlaying;
+        private bool _playOnce;
+
+        private void OnEnable()
+        {
+            _isPlaying = playOnAwake;
+            RefreshVisual();
+        }
+
+        private void OnValidate()
+        {
+            columns = Mathf.Max(1, columns);
+            rows = Mathf.Max(1, rows);
+            fps = Mathf.Max(0.5f, fps);
+            RefreshVisual();
+        }
+
+        private void OnDestroy()
+        {
+            ReleaseOwnedSprites();
+        }
+
+        public void ApplyConfig(Sprite sprite, bool useSequence, int cols, int rowCount, float frameRate, Sprite[] frames, bool autoPlay = true)
+        {
+            sourceSprite = sprite;
+            useSpriteSheetAnimation = useSequence;
+            columns = Mathf.Max(1, cols);
+            rows = Mathf.Max(1, rowCount);
+            fps = Mathf.Max(0.5f, frameRate);
+            customFrames = frames ?? Array.Empty<Sprite>();
+            playOnAwake = autoPlay;
+            _isPlaying = autoPlay;
+            _playOnce = false;
+            RefreshVisual();
+        }
+
+        public void StartLoop()
+        {
+            if (!useSpriteSheetAnimation) return;
+            if (targetImage == null) targetImage = GetComponent<Image>();
+            if (targetImage == null) return;
+            if (!HasValidCustomFrames() && (_runtimeFrames == null || _runtimeFrames.Length == 0)) RefreshVisual();
+            _playOnce = false;
+            _isPlaying = true;
+        }
+
+        public void PlayOnce()
+        {
+            if (!useSpriteSheetAnimation) return;
+            if (targetImage == null) targetImage = GetComponent<Image>();
+            if (targetImage == null) return;
+            _frameIndex = 0;
+            _elapsed = 0f;
+            if (!HasValidCustomFrames()) EnsureSlicedFrames();
+            _playOnce = true;
+            _isPlaying = true;
+        }
+
+        public void StopAtFirstFrame()
+        {
+            _isPlaying = false;
+            _playOnce = false;
+            RefreshVisual();
+        }
+
+        public void RefreshVisual()
+        {
+            if (targetImage == null) targetImage = GetComponent<Image>();
+            if (targetImage == null) return;
+
+            targetImage.preserveAspect = true;
+            _frameIndex = 0;
+            _elapsed = 0f;
+
+            if (!useSpriteSheetAnimation)
+            {
+                targetImage.sprite = sourceSprite;
+                targetImage.enabled = sourceSprite != null;
+                return;
+            }
+
+            if (HasValidCustomFrames())
+            {
+                targetImage.sprite = FirstValidCustomFrame();
+                targetImage.enabled = targetImage.sprite != null;
+                return;
+            }
+
+            EnsureSlicedFrames();
+            if (_runtimeFrames.Length > 0)
+            {
+                targetImage.sprite = _runtimeFrames[0];
+                targetImage.enabled = true;
+            }
+            else
+            {
+                targetImage.sprite = sourceSprite;
+                targetImage.enabled = sourceSprite != null;
+            }
+        }
+
+        private void Update()
+        {
+            if (!Application.isPlaying || !_isPlaying || !useSpriteSheetAnimation || targetImage == null) return;
+
+            Sprite[] frames = HasValidCustomFrames() ? customFrames : _runtimeFrames;
+            if (frames == null || frames.Length <= 1) return;
+
+            _elapsed += Time.unscaledDeltaTime;
+            float interval = 1f / Mathf.Max(0.5f, fps);
+            if (_elapsed < interval) return;
+
+            int steps = Mathf.FloorToInt(_elapsed / interval);
+            _elapsed -= steps * interval;
+
+            if (_playOnce)
+            {
+                int advanced = _frameIndex + steps;
+                if (advanced >= frames.Length)
+                {
+                    _isPlaying = false;
+                    _playOnce = false;
+                    RefreshVisual();
+                    return;
+                }
+                _frameIndex = advanced;
+            }
+            else
+            {
+                _frameIndex = (_frameIndex + steps) % frames.Length;
+            }
+
+            Sprite next = frames[_frameIndex];
+            if (next != null)
+            {
+                targetImage.sprite = next;
+                targetImage.enabled = true;
+            }
+        }
+
+        private bool HasValidCustomFrames()
+        {
+            if (customFrames == null || customFrames.Length == 0) return false;
+            for (int i = 0; i < customFrames.Length; i++)
+                if (customFrames[i] != null) return true;
+            return false;
+        }
+
+        private Sprite FirstValidCustomFrame()
+        {
+            if (customFrames == null) return null;
+            for (int i = 0; i < customFrames.Length; i++)
+                if (customFrames[i] != null) return customFrames[i];
+            return null;
+        }
+
+        private void EnsureSlicedFrames()
+        {
+            if (sourceSprite == null || sourceSprite.texture == null)
+            {
+                ReleaseOwnedSprites();
+                _runtimeFrames = Array.Empty<Sprite>();
+                _cachedSource = null;
+                return;
+            }
+
+            if (_cachedSource == sourceSprite && _cachedCols == columns && _cachedRows == rows && _runtimeFrames.Length == columns * rows)
+                return;
+
+            ReleaseOwnedSprites();
+            _cachedSource = sourceSprite;
+            _cachedCols = columns;
+            _cachedRows = rows;
+
+            Texture2D tex = sourceSprite.texture;
+            Rect srcRect = sourceSprite.rect;
+            float cellW = srcRect.width / columns;
+            float cellH = srcRect.height / rows;
+            float ppu = sourceSprite.pixelsPerUnit > 0f ? sourceSprite.pixelsPerUnit : 100f;
+
+            var list = new List<Sprite>(columns * rows);
+            for (int r = 0; r < rows; r++)
+            {
+                float y = srcRect.y + (rows - 1 - r) * cellH;
+                for (int c = 0; c < columns; c++)
+                {
+                    float x = srcRect.x + c * cellW;
+                    var frame = Sprite.Create(tex, new Rect(x, y, cellW, cellH), new Vector2(0.5f, 0.5f), ppu);
+                    frame.name = $"{sourceSprite.name}_f{r * columns + c}";
+                    frame.hideFlags = HideFlags.DontSave;
+                    _ownedSprites.Add(frame);
+                    list.Add(frame);
+                }
+            }
+            _runtimeFrames = list.ToArray();
+        }
+
+        private void ReleaseOwnedSprites()
+        {
+            for (int i = 0; i < _ownedSprites.Count; i++)
+            {
+                if (_ownedSprites[i] == null) continue;
+                if (Application.isPlaying) Destroy(_ownedSprites[i]);
+                else DestroyImmediate(_ownedSprites[i]);
+            }
+            _ownedSprites.Clear();
+        }
+    }
+}

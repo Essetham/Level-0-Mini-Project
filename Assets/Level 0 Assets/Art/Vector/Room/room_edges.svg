@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560"><defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="tp-oak" x2=".3" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#e5b77f"/><stop offset="1" stop-color="#bf8b5f"/>
+      </linearGradient></defs>
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path d="m570 249 6 129q1 9 15 9 10 0 12-9l12-129m220 0 8 126q2 11 14 9 10-1 11-9l10-126" fill="url(#tp-oak)" stroke="#875f44" stroke-width="4"/>
+        <path d="m583 273 5 96m265-98 6 98" fill="none" stroke="#f1c99b" stroke-width="3" opacity=".75"/>
+        <path d="M528 247q180-5 372-1l-3 7q-192-3-365 2Z" fill="#d8a775" stroke="#986a48" stroke-width="2.6"/>
+      </g>
+    </svg>

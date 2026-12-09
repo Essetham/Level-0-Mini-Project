@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "file": "mw_room_bg.png",
+      "w": 2048,
+      "h": 1536,
+      "border": null
+    },
+    {
+      "file": "mw_meter_bg.png",
+      "w": 628,
+      "h": 184,
+      "pad": 34
+    },
+    {
+      "file": "mw_rail_bg.png",
+      "w": 1828,
+      "h": 252,
+      "pad": 34
+    },
+    {
+      "file": "mw_hint_bubble.png",
+      "w": 908,
+      "h": 252,
+      "pad": 34
+    },
+    {
+      "file": "mw_challenge_panel.png",
+      "w": 1352,
+      "h": 1092,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_card_panel.png",
+      "w": 992,
+      "h": 1192,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_milestone_panel.png",
+      "w": 1092,
+      "h": 892,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_album_panel.png",
+      "w": 1672,
+      "h": 1292,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_hotspot_idle.png",
+      "w": 96,
+      "h": 96,
+      "border": null
+    },
+    {
+      "file": "mw_hotspot_done.png",
+      "w": 96,
+      "h": 96,
+      "border": null
+    }
+  ]
+}

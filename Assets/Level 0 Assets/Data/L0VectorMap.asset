@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f54cf75571482945a31cfcd6d185439, type: 3}
+  m_Name: L0VectorMap
+  m_EditorClassIdentifier: 
+  entries:
+  - key: ui.icon.arrow_left
+    sprite: {fileID: 3286163911610860551, guid: 9c3e3898b725a0e4da926a3f7e2adedf, type: 3}
+  - key: ui.icon.arrow_right
+    sprite: {fileID: 3286163911610860551, guid: daebcf7da0e26634faf9294375731be6, type: 3}
+  - key: ui.icon.back
+    sprite: {fileID: 3286163911610860551, guid: bf3eb250b4e58e446a53b1dafccb2a5b, type: 3}
+  - key: ui.icon.book
+    sprite: {fileID: 3286163911610860551, guid: dbbaea5b291552543a9632d7b7de8116, type: 3}
+  - key: ui.icon.card_count
+    sprite: {fileID: 3286163911610860551, guid: 95b8cedc2f2cb6245b34d059a93f3f4b, type: 3}
+  - key: ui.icon.check
+    sprite: {fileID: 3286163911610860551, guid: 55cddbeafe2ae144d98911ba91d0cda5, type: 3}
+  - key: ui.icon.check_badge
+    sprite: {fileID: 3286163911610860551, guid: a023fbaac82f0664fb89b66ec6891300, type: 3}
+  - key: ui.icon.close
+    sprite: {fileID: 3286163911610860551, guid: 9a175b2a4d84620449904f9c580207ca, type: 3}
+  - key: ui.icon.edge_left
+    sprite: {fileID: 3286163911610860551, guid: 8856a68cc1f8c9744b3d3ed163bb3a60, type: 3}
+  - key: ui.icon.edge_right
+    sprite: {fileID: 3286163911610860551, guid: 04af65b1b441cee44b8224d4a1d74d61, type: 3}
+  - key: ui.icon.info
+    sprite: {fileID: 3286163911610860551, guid: 54a70e70cf4a01845912ee939bbdda86, type: 3}
+  - key: ui.icon.lock
+    sprite: {fileID: 3286163911610860551, guid: e8e120f33008b734d93bb94b0812a502, type: 3}
+  - key: ui.icon.lock_badge
+    sprite: {fileID: 3286163911610860551, guid: b3e6719661a0bda438e83e3ac11486fa, type: 3}
+  - key: ui.icon.parent
+    sprite: {fileID: 3286163911610860551, guid: 367d96d1f246ec245a2edb29fe6c239c, type: 3}
+  - key: ui.icon.play
+    sprite: {fileID: 3286163911610860551, guid: e2da94cdd23dace4a995551d13f98483, type: 3}
+  - key: ui.icon.play_outline
+    sprite: {fileID: 3286163911610860551, guid: e9572c1cd2cb37447a54e6e386b1f0fe, type: 3}
+  - key: ui.icon.replay
+    sprite: {fileID: 3286163911610860551, guid: 87278e3e56f7a7840a7b356ab8378b9f, type: 3}
+  - key: ui.icon.replay_alt
+    sprite: {fileID: 3286163911610860551, guid: c8f36c6463956b94d9cf65352195a1c9, type: 3}
+  - key: ui.icon.star
+    sprite: {fileID: 3286163911610860551, guid: babd7d26b90c0cf489a26b3048bd8130, type: 3}
+  - key: ui.icon.star_badge
+    sprite: {fileID: 3286163911610860551, guid: 9530186f0335f0348ac86ddea622f4ce, type: 3}
+  - key: ui.icon.star_filled
+    sprite: {fileID: 3286163911610860551, guid: 9e14b1e12cb7e704082741b70fc9703d, type: 3}
+  - key: ui.icon.star_small
+    sprite: {fileID: 3286163911610860551, guid: b16a979587e6c9b44b9732b8c3559fd1, type: 3}
+  - key: ui.circle
+    sprite: {fileID: 3286163911610860551, guid: d19e1be0a3879114b9644196ac48ef3d, type: 3}
+  - key: ui.dashed.12
+    sprite: {fileID: 3286163911610860551, guid: 46c9aedc048ce8e458d8bf2a04c7635a, type: 3}
+  - key: ui.dashed.15
+    sprite: {fileID: 3286163911610860551, guid: 1a4b95b14039be64aa7d907aaf1f8302, type: 3}
+  - key: ui.dashed.16
+    sprite: {fileID: 3286163911610860551, guid: 4857d2d4b0015a443b729254666deb45, type: 3}
+  - key: ui.dashed.18
+    sprite: {fileID: 3286163911610860551, guid: 718e32d135aef694a8e3d232a2c77d0a, type: 3}
+  - key: ui.dashed.20
+    sprite: {fileID: 3286163911610860551, guid: 0b7255fd527af0646a35eba12cac8eb1, type: 3}
+  - key: ui.dashed.24
+    sprite: {fileID: 3286163911610860551, guid: fdac8528d6d9c5449994a7729399a5a8, type: 3}
+  - key: ui.dashed.32
+    sprite: {fileID: 3286163911610860551, guid: 385eea983b6f7924eb8b7bbf912f89cd, type: 3}
+  - key: ui.dashed.48
+    sprite: {fileID: 3286163911610860551, guid: e2bae51cffa7ee04ca1a93203e375dfc, type: 3}
+  - key: ui.dashed.64
+    sprite: {fileID: 3286163911610860551, guid: 3991237bedafe90448029b5f0ac2fce9, type: 3}
+  - key: ui.dashed.8
+    sprite: {fileID: 3286163911610860551, guid: 492cf96697efab54b9296b5407293483, type: 3}
+  - key: ui.dashed.96
+    sprite: {fileID: 3286163911610860551, guid: 549e8abd9dd9ce64d967bb6b723ea60a, type: 3}
+  - key: ui.pouch.ring
+    sprite: {fileID: 3286163911610860551, guid: 905bd18d462690143ae278b057e5a188, type: 3}
+  - key: ui.rounded.12
+    sprite: {fileID: 3286163911610860551, guid: c02be1462407bc4419b2abdf1a32ce28, type: 3}
+  - key: ui.rounded.15
+    sprite: {fileID: 3286163911610860551, guid: 379dce8c882d43341b1e1b065b8f75f0, type: 3}
+  - key: ui.rounded.16
+    sprite: {fileID: 3286163911610860551, guid: 934d004258ab586499a5f0bb074913d0, type: 3}
+  - key: ui.rounded.18
+    sprite: {fileID: 3286163911610860551, guid: 63bb000a20f7e194495434aadf15cc0f, type: 3}
+  - key: ui.rounded.20
+    sprite: {fileID: 3286163911610860551, guid: e24ac557bf88884408540ca514561df5, type: 3}
+  - key: ui.rounded.24
+    sprite: {fileID: 3286163911610860551, guid: 01c10341c1adcd64780440208ad6175f, type: 3}
+  - key: ui.rounded.32
+    sprite: {fileID: 3286163911610860551, guid: e96b8f07b88a8bc428598d7f240b85bc, type: 3}
+  - key: ui.rounded.48
+    sprite: {fileID: 3286163911610860551, guid: 471af92f08dddbf4fa9eefb3be3ecff6, type: 3}
+  - key: ui.rounded.64
+    sprite: {fileID: 3286163911610860551, guid: 11379508eabd7af4384096144b6e7077, type: 3}
+  - key: ui.rounded.8
+    sprite: {fileID: 3286163911610860551, guid: 6d4fa37a097655b4eba5adc086f23abc, type: 3}
+  - key: ui.rounded.96
+    sprite: {fileID: 3286163911610860551, guid: d9828a61e8d6c004eb7f3ca81ff85d18, type: 3}

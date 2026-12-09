@@ -1,0 +1,1197 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 625cdfa22281bf240971e659568d15e4, type: 3}
+  m_Name: L0ArtMap
+  m_EditorClassIdentifier: 
+  entries:
+  - key: world.01
+    generated: {fileID: 21300000, guid: 15881ec0ab4b5d940a32f2349cc54a96, type: 3}
+    project: {fileID: 0}
+  - key: world.02
+    generated: {fileID: 21300000, guid: f3eeba6d5bb7ea8469bd1ccb0b90becd, type: 3}
+    project: {fileID: 0}
+  - key: world.03
+    generated: {fileID: 21300000, guid: 9307aed70f3233c4f9b6a8fe27ffdf37, type: 3}
+    project: {fileID: 0}
+  - key: world.04
+    generated: {fileID: 21300000, guid: 7aff1bb2e0415bb4cafda4e97b389b67, type: 3}
+    project: {fileID: 0}
+  - key: world.05
+    generated: {fileID: 21300000, guid: 48f1ac342997d794dbf1e70a2555cb42, type: 3}
+    project: {fileID: 0}
+  - key: world.06
+    generated: {fileID: 21300000, guid: 0f6b78cbb5d68d84cb00403d8ecc7f02, type: 3}
+    project: {fileID: 0}
+  - key: world.07
+    generated: {fileID: 21300000, guid: 3ff28d6f1a4720d4db5a4d34640d2e13, type: 3}
+    project: {fileID: 0}
+  - key: world.08
+    generated: {fileID: 21300000, guid: 20319bce670d89944be2661b4576fc31, type: 3}
+    project: {fileID: 0}
+  - key: world.09
+    generated: {fileID: 21300000, guid: 62e5a0d0c99795940b63ffc95c27120e, type: 3}
+    project: {fileID: 0}
+  - key: world.10
+    generated: {fileID: 21300000, guid: 63277688c36ce814097ce6c8e0af97f8, type: 3}
+    project: {fileID: 0}
+  - key: world.11
+    generated: {fileID: 21300000, guid: a55409d7ff5ead34ba08ed7e11433b7a, type: 3}
+    project: {fileID: 0}
+  - key: world.12
+    generated: {fileID: 21300000, guid: e76b2038b7dbae54982c35ffa69a79e2, type: 3}
+    project: {fileID: 0}
+  - key: world.13
+    generated: {fileID: 21300000, guid: f9d6f90cd15f70341ad3355dda7b98cc, type: 3}
+    project: {fileID: 0}
+  - key: world.14
+    generated: {fileID: 21300000, guid: 85e56c6b2c5a98b48b19798904b12650, type: 3}
+    project: {fileID: 0}
+  - key: world.15
+    generated: {fileID: 21300000, guid: e5646adbb235a224c890bc42224940a3, type: 3}
+    project: {fileID: 0}
+  - key: world.16
+    generated: {fileID: 21300000, guid: 47bdb7ea759e77a48acc28e04b7054d7, type: 3}
+    project: {fileID: 0}
+  - key: world.17
+    generated: {fileID: 21300000, guid: 0dd065d44cde2c4499f6c02e8733ebfe, type: 3}
+    project: {fileID: 0}
+  - key: world.18
+    generated: {fileID: 21300000, guid: 1642731bb117c65479f77c37b53929dc, type: 3}
+    project: {fileID: 0}
+  - key: world.19
+    generated: {fileID: 21300000, guid: dcd6d577f27d44a4ba84200273fbfe25, type: 3}
+    project: {fileID: 0}
+  - key: world.20
+    generated: {fileID: 21300000, guid: aad8fbd9267ffde4681cedd31cb62bab, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.poster
+    generated: {fileID: 21300000, guid: 15881ec0ab4b5d940a32f2349cc54a96, type: 3}
+    project: {fileID: 0}
+  - key: unit.nia.poster
+    generated: {fileID: 21300000, guid: f3eeba6d5bb7ea8469bd1ccb0b90becd, type: 3}
+    project: {fileID: 0}
+  - key: unit.milo.poster
+    generated: {fileID: 21300000, guid: 9307aed70f3233c4f9b6a8fe27ffdf37, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.portrait
+    generated: {fileID: 21300000, guid: e3028def59e671d4f8f704d0fc4ff9cf, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.story.01
+    generated: {fileID: 21300000, guid: 4b7b3d0fcb892394bae5589e0228c357, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.story.02
+    generated: {fileID: 21300000, guid: 05bea4e150a2b3c4383f47a049fd389c, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.story.03
+    generated: {fileID: 21300000, guid: 67518f43953764a41b1659e51cbd45c7, type: 3}
+    project: {fileID: 0}
+  - key: unit.nia.story.01
+    generated: {fileID: 21300000, guid: f7bb3c04ab6917b4c88731dbeb82df8f, type: 3}
+    project: {fileID: 0}
+  - key: unit.nia.story.02
+    generated: {fileID: 21300000, guid: 9ac14eff2c5aadb49b85f31c6d2d8b0a, type: 3}
+    project: {fileID: 0}
+  - key: unit.nia.story.03
+    generated: {fileID: 21300000, guid: 9bf944b6763d5ed49950ab5e2a67df84, type: 3}
+    project: {fileID: 0}
+  - key: unit.milo.story.01
+    generated: {fileID: 21300000, guid: dac891f564722674b944adeeedcd237b, type: 3}
+    project: {fileID: 0}
+  - key: unit.milo.story.02
+    generated: {fileID: 21300000, guid: 833740d18e43e294691fc20dc21b1b5b, type: 3}
+    project: {fileID: 0}
+  - key: unit.milo.story.03
+    generated: {fileID: 21300000, guid: 5b41b1ca19277b048989d2c223d2c6e2, type: 3}
+    project: {fileID: 0}
+  - key: ui.pouch.empty
+    generated: {fileID: 21300000, guid: 59f74c9d785ba7b4e9771b168f7955a5, type: 3}
+    project: {fileID: 0}
+  - key: ui.pouch.stars
+    generated: {fileID: 21300000, guid: b2ae24a1365bfb84a88bcdbbcd0215d4, type: 3}
+    project: {fileID: 0}
+  - key: ui.parcel.box
+    generated: {fileID: 21300000, guid: e50c2a7e47fc62e4e87cef99219371a2, type: 3}
+    project: {fileID: 0}
+  - key: ui.card.stack
+    generated: {fileID: 21300000, guid: cd49b79eae914a34781bf704f7bf32c6, type: 3}
+    project: {fileID: 0}
+  - key: ui.star
+    generated: {fileID: 21300000, guid: a830c3a86542f704ba9f303ebf7cb0f6, type: 3}
+    project: {fileID: 0}
+  - key: ui.card.pocket
+    generated: {fileID: 21300000, guid: c07151978681207489130d65516b2bf9, type: 3}
+    project: {fileID: 0}
+  - key: ui.book.open
+    generated: {fileID: 21300000, guid: 090b526cdb1b3304981185a3d823775c, type: 3}
+    project: {fileID: 0}
+  - key: ui.paper
+    generated: {fileID: 21300000, guid: 5a065b8dd8126754992f28d9fad5d734, type: 3}
+    project: {fileID: 0}
+  - key: ui.backdrop.star_library
+    generated: {fileID: 21300000, guid: 9358620a1d414914aaa9aed0deba4cc6, type: 3}
+    project: {fileID: 0}
+  - key: unit.luna.gift
+    generated: {fileID: 21300000, guid: 47ae9213bc7c64c47a65eeb0e70534cd, type: 3}
+    project: {fileID: 0}
+  - key: unit.nia.gift
+    generated: {fileID: 21300000, guid: a8748b280596df545b1461ca10aa5444, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.arrow_left
+    generated: {fileID: 21300000, guid: 553103886d850d44cb97cd3f77b90375, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.arrow_right
+    generated: {fileID: 21300000, guid: a12687c216d6bc1468923775f0152ec4, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.back
+    generated: {fileID: 21300000, guid: bb453f82b9970b44cad767a7d8932a05, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.back_album
+    generated: {fileID: 21300000, guid: c03bd48f3312a634989b6e1e222532f6, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.book
+    generated: {fileID: 21300000, guid: 7bc108996db1f414ca1b2fa36eab9242, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.book_mark
+    generated: {fileID: 21300000, guid: a7aee7b2cd2acdc4583514a4860d794e, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.card_count
+    generated: {fileID: 21300000, guid: 0146a6d6ac03d8e43af1727e181b2f14, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.check
+    generated: {fileID: 21300000, guid: d97bb5085bb21034db0ea230fe2e33bb, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.check_badge
+    generated: {fileID: 21300000, guid: d225605dab6d16c418d322817d21c6d7, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.close
+    generated: {fileID: 21300000, guid: ce7019d5bcc04864394d60575dde6453, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.edge_left
+    generated: {fileID: 21300000, guid: 27948328e3c6e9944aa14a4199a09b50, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.edge_right
+    generated: {fileID: 21300000, guid: 7ebbc09ab33ae244db5d9f83e9a6040b, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.info
+    generated: {fileID: 21300000, guid: 01a3d5d764bfcca4fbd38551a9dc69f8, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.lock
+    generated: {fileID: 21300000, guid: 49a338edf42e4884b9aadd66c69a69e4, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.lock_badge
+    generated: {fileID: 21300000, guid: 31e6d11f29c53694fbdee53e4f63fd97, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.page_next
+    generated: {fileID: 21300000, guid: 33bcc7334c63ca74da3abf2e07c27223, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.page_prev
+    generated: {fileID: 21300000, guid: 611956c5f3b2a2d4284238c74ae4d52a, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.parent
+    generated: {fileID: 21300000, guid: 2b4fc0ad3a5b1f241b2eacab521c812a, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.play
+    generated: {fileID: 21300000, guid: 1aa99f237de7bae4199059249623bb7c, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.replay
+    generated: {fileID: 21300000, guid: 8d4ef575c113d4443b38c8d9535f7fe7, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.replay_alt
+    generated: {fileID: 21300000, guid: 5e20fa7fb78b71943808cf5deefdbf10, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.star
+    generated: {fileID: 21300000, guid: 2e44cbe330244e04b9d1ea89b144609d, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.star_badge
+    generated: {fileID: 21300000, guid: 6a5ab936dcebd214088db5ef0958d99f, type: 3}
+    project: {fileID: 0}
+  - key: ui.icon.star_small
+    generated: {fileID: 21300000, guid: 15610be4297c99e4cbe1c0cf3de55ba2, type: 3}
+    project: {fileID: 0}
+  - key: cover.game1
+    generated: {fileID: 21300000, guid: c22137eb9dd53f04db09a7c887abacff, type: 3}
+    project: {fileID: 0}
+  - key: cover.game2
+    generated: {fileID: 21300000, guid: 03ac9dc7bd0917f45a64250227b1f35c, type: 3}
+    project: {fileID: 0}
+  - key: cover.game3
+    generated: {fileID: 21300000, guid: 838a0929de0321c4c8c4e21861b185be, type: 3}
+    project: {fileID: 0}
+  - key: cover.game4
+    generated: {fileID: 21300000, guid: c5de062bfef3a0b448ff57a0e228f7d8, type: 3}
+    project: {fileID: 0}
+  - key: cover.room
+    generated: {fileID: 21300000, guid: cd61d533c089e384aa0bc6de48106ac3, type: 3}
+    project: {fileID: 0}
+  - key: cover.theater
+    generated: {fileID: 21300000, guid: 5513e4dfb853c8549a7fe1e8ef2f6fd4, type: 3}
+    project: {fileID: 0}
+  - key: word.open
+    generated: {fileID: 21300000, guid: 4be01071d3f17d542b0813ad4c00879d, type: 3}
+    project: {fileID: 0}
+  - key: word.close
+    generated: {fileID: 21300000, guid: f357bb27e6241704a9b7671c7d16eee1, type: 3}
+    project: {fileID: 0}
+  - key: word.listen
+    generated: {fileID: 21300000, guid: 5657ce4c6e26d02499fb516e127ccd72, type: 3}
+    project: {fileID: 0}
+  - key: word.run
+    generated: {fileID: 21300000, guid: fc96e2611f874bc4bb50c2fa8c59eb9c, type: 3}
+    project: {fileID: 0}
+  - key: word.ball
+    generated: {fileID: 21300000, guid: aab94215cd4c4aa47a3fd983bba0ca73, type: 3}
+    project: {fileID: 0}
+  - key: word.cat
+    generated: {fileID: 21300000, guid: 0b83e6d2a0029044da0edfd945f67afc, type: 3}
+    project: {fileID: 0}
+  - key: word.book
+    generated: {fileID: 21300000, guid: 2d66026c73c58c649baf95ac2fbaf595, type: 3}
+    project: {fileID: 0}
+  - key: word.sleep
+    generated: {fileID: 21300000, guid: f8c0ffc904367644283c54a3dbdfe833, type: 3}
+    project: {fileID: 0}
+  - key: word.bear
+    generated: {fileID: 21300000, guid: d675f28e7f569f349ad31ebff28958a3, type: 3}
+    project: {fileID: 0}
+  - key: word.walk
+    generated: {fileID: 21300000, guid: 448dd40de89d8dd4285aa65baffb7d24, type: 3}
+    project: {fileID: 0}
+  - key: word.round
+    generated: {fileID: 21300000, guid: 826c277cd92be2d46abf338c502f6655, type: 3}
+    project: {fileID: 0}
+  - key: word.in
+    generated: {fileID: 21300000, guid: 128163b7949f8d841a5486f057a9df97, type: 3}
+    project: {fileID: 0}
+  - key: word.bird
+    generated: {fileID: 21300000, guid: 7309b6287c88ecf4baa57a850ec29fd6, type: 3}
+    project: {fileID: 0}
+  - key: word.sit
+    generated: {fileID: 21300000, guid: 1b3583d0a5e8c764284354f1fc3035b3, type: 3}
+    project: {fileID: 0}
+  - key: word.stand
+    generated: {fileID: 21300000, guid: b720d6def32e038448e024307cd5e0b4, type: 3}
+    project: {fileID: 0}
+  - key: word.out
+    generated: {fileID: 21300000, guid: 41617ec353a88644387e53044a81fbc3, type: 3}
+    project: {fileID: 0}
+  - key: word.sun
+    generated: {fileID: 21300000, guid: 12f6fee0f5cab4b46b4662f74c6d44c7, type: 3}
+    project: {fileID: 0}
+  - key: word.wake-up
+    generated: {fileID: 21300000, guid: 028b6e28d2d80ec5b401225fbe337ec1, type: 3}
+    project: {fileID: 0}
+  - key: word.good-night
+    generated: {fileID: 21300000, guid: 1e305f94a4009afaef2c032cb4ec01ef, type: 3}
+    project: {fileID: 0}
+  - key: word.big
+    generated: {fileID: 21300000, guid: 1a429ff0be0b18a4e85ed2ea91fa6c72, type: 3}
+    project: {fileID: 0}
+  - key: word.small
+    generated: {fileID: 21300000, guid: c8b865ce48f5ce544875a1468f6e53ba, type: 3}
+    project: {fileID: 0}
+  - key: word.soft
+    generated: {fileID: 21300000, guid: 28fdcc3220c34c746ab78415feda52fb, type: 3}
+    project: {fileID: 0}
+  - key: word.on
+    generated: {fileID: 21300000, guid: f4321be93a501064e8947d95e31f9566, type: 3}
+    project: {fileID: 0}
+  - key: word.under
+    generated: {fileID: 21300000, guid: 69e9cfd1b88f5db46a1f9660ed6c0d73, type: 3}
+    project: {fileID: 0}
+  - key: word.play
+    generated: {fileID: 21300000, guid: 0830a4f710e67884483b1ccfe9a4ec6c, type: 3}
+    project: {fileID: 0}
+  - key: word.happy
+    generated: {fileID: 21300000, guid: aa6c9bd45b88f884e8ee1a423c1a5244, type: 3}
+    project: {fileID: 0}
+  - key: word.up
+    generated: {fileID: 21300000, guid: aecbb93746154e64994599ea2355eb6f, type: 3}
+    project: {fileID: 0}
+  - key: word.down
+    generated: {fileID: 21300000, guid: b70a5682140b5234da6f9e02075c3e6f, type: 3}
+    project: {fileID: 0}
+  - key: word.slow
+    generated: {fileID: 21300000, guid: 9f79c84103a94f34eb8c8cb7280dbbfd, type: 3}
+    project: {fileID: 0}
+  - key: word.fast
+    generated: {fileID: 21300000, guid: d9dcf4465d186c84e948c103b4198831, type: 3}
+    project: {fileID: 0}
+  - key: word.turn
+    generated: {fileID: 21300000, guid: 701d967f3bba6b44498f4e42301ff265, type: 3}
+    project: {fileID: 0}
+  - key: word.stop
+    generated: {fileID: 21300000, guid: 3234e8dbe4338e9479bc0db1cd84b915, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_animation
+    generated: {fileID: 3286163911610860551, guid: 073fe676d3c6a2c4394c7e00866f1797, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.animation
+    generated: {fileID: 3286163911610860551, guid: 073fe676d3c6a2c4394c7e00866f1797, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_game1
+    generated: {fileID: 3286163911610860551, guid: 1b076444e5ae7c94689e0600b0b2256f, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.game1
+    generated: {fileID: 3286163911610860551, guid: 1b076444e5ae7c94689e0600b0b2256f, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_game2
+    generated: {fileID: 3286163911610860551, guid: 7b985290edb7a4a4ba0ab7142373c44a, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.game2
+    generated: {fileID: 3286163911610860551, guid: 7b985290edb7a4a4ba0ab7142373c44a, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_game3
+    generated: {fileID: 3286163911610860551, guid: 396398e728a990e4ebcc7a5dcd55f271, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.game3
+    generated: {fileID: 3286163911610860551, guid: 396398e728a990e4ebcc7a5dcd55f271, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_game4
+    generated: {fileID: 3286163911610860551, guid: a83e072280eaa2744a0c96411c21d815, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.game4
+    generated: {fileID: 3286163911610860551, guid: a83e072280eaa2744a0c96411c21d815, type: 3}
+    project: {fileID: 0}
+  - key: vec.covers.cover_room
+    generated: {fileID: 3286163911610860551, guid: b0028d742334b834a8df55db0dc8474a, type: 3}
+    project: {fileID: 0}
+  - key: vec.cover.room
+    generated: {fileID: 3286163911610860551, guid: b0028d742334b834a8df55db0dc8474a, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.big
+    generated: {fileID: 3286163911610860551, guid: 6b376a82de317b6732c5d23cc7de1493, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.close
+    generated: {fileID: 3286163911610860551, guid: 815a6578b70e34fea253d39c6460f31f, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.down
+    generated: {fileID: 3286163911610860551, guid: 8429295dfb04787560257a5691e56822, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_bear
+    generated: {fileID: 3286163911610860551, guid: 3c11ee94d88a72275a1fe2e9e0bcd7ea, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_fox
+    generated: {fileID: 3286163911610860551, guid: f776db445d5146d86cd769268f2f4e7a, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_giraffe
+    generated: {fileID: 3286163911610860551, guid: a69fd9518ea478794ede9542c91bedd4, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_mouse
+    generated: {fileID: 3286163911610860551, guid: b6b57ddde7420a610157fa055faeda04, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_rabbit
+    generated: {fileID: 3286163911610860551, guid: 98a35edbccd819868478cdbd5047d467, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.guest_turtle
+    generated: {fileID: 3286163911610860551, guid: bba0b9e0092c55c07ef08b1605dcddf9, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.open
+    generated: {fileID: 3286163911610860551, guid: 0a6074a3d84e927843d808e71e154b33, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.shop
+    generated: {fileID: 3286163911610860551, guid: 84afa4882165b56d6edc19b8c942871a, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.small
+    generated: {fileID: 3286163911610860551, guid: 63ceae95d807c34c6a593b819242acdc, type: 3}
+    project: {fileID: 0}
+  - key: vec.dessert.up
+    generated: {fileID: 3286163911610860551, guid: 1ee615f65316e81fad6cb033b155d4f2, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_arrow_right
+    generated: {fileID: 3286163911610860551, guid: f850839f62dcb4a40ac86005c60e690b, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.arrow_right
+    generated: {fileID: 3286163911610860551, guid: f850839f62dcb4a40ac86005c60e690b, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_back
+    generated: {fileID: 3286163911610860551, guid: 78e157f13e268bd4691777f475e611ef, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.back
+    generated: {fileID: 3286163911610860551, guid: 78e157f13e268bd4691777f475e611ef, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_check
+    generated: {fileID: 3286163911610860551, guid: b79e2788059e00945a57451f563cb4c5, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.check
+    generated: {fileID: 3286163911610860551, guid: b79e2788059e00945a57451f563cb4c5, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_clock
+    generated: {fileID: 3286163911610860551, guid: dad08b9d8f54f284681172d14c20f118, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.clock
+    generated: {fileID: 3286163911610860551, guid: dad08b9d8f54f284681172d14c20f118, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_eye
+    generated: {fileID: 3286163911610860551, guid: c19f4caaa521fac479ac70a635e139dd, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.eye
+    generated: {fileID: 3286163911610860551, guid: c19f4caaa521fac479ac70a635e139dd, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_guide_hand
+    generated: {fileID: 3286163911610860551, guid: 2f9a6ae2a3404995b7c88c528bd7eabd, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.guide_hand
+    generated: {fileID: 3286163911610860551, guid: 2f9a6ae2a3404995b7c88c528bd7eabd, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_hand
+    generated: {fileID: 3286163911610860551, guid: 40d688e8396d07b4ab7d46754be68f12, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.hand
+    generated: {fileID: 3286163911610860551, guid: 40d688e8396d07b4ab7d46754be68f12, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_lock
+    generated: {fileID: 3286163911610860551, guid: c508aa6956632da40abe81c9c1fc3bfa, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.lock
+    generated: {fileID: 3286163911610860551, guid: c508aa6956632da40abe81c9c1fc3bfa, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_pause
+    generated: {fileID: 3286163911610860551, guid: 820d222404ccb2e46a57a03f6b6c8d1e, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.pause
+    generated: {fileID: 3286163911610860551, guid: 820d222404ccb2e46a57a03f6b6c8d1e, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_play
+    generated: {fileID: 3286163911610860551, guid: c52a03b2a6c8aad48ba285468c1d26f6, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.play
+    generated: {fileID: 3286163911610860551, guid: c52a03b2a6c8aad48ba285468c1d26f6, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_replay
+    generated: {fileID: 3286163911610860551, guid: 734ab4f4d044a574caae3446c04279f0, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.replay
+    generated: {fileID: 3286163911610860551, guid: 734ab4f4d044a574caae3446c04279f0, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_sound
+    generated: {fileID: 3286163911610860551, guid: 6eefbaa5501925548b349a050d5cb423, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.sound
+    generated: {fileID: 3286163911610860551, guid: 6eefbaa5501925548b349a050d5cb423, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_star
+    generated: {fileID: 3286163911610860551, guid: 0f510737999d133449a25b0ea4f07459, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.star
+    generated: {fileID: 3286163911610860551, guid: 0f510737999d133449a25b0ea4f07459, type: 3}
+    project: {fileID: 0}
+  - key: vec.icons.icon_swap
+    generated: {fileID: 3286163911610860551, guid: 7f772ad44029450791b7321ee93fd047, type: 3}
+    project: {fileID: 0}
+  - key: vec.icon.swap
+    generated: {fileID: 3286163911610860551, guid: 7f772ad44029450791b7321ee93fd047, type: 3}
+    project: {fileID: 0}
+  - key: vec.magic.chair
+    generated: {fileID: 3286163911610860551, guid: 80b600f65cbaec6990153a01a267f74b, type: 3}
+    project: {fileID: 0}
+  - key: vec.magic.hat
+    generated: {fileID: 3286163911610860551, guid: 606a19e2f8cbe5a6638654c901a8e404, type: 3}
+    project: {fileID: 0}
+  - key: vec.magic.magician
+    generated: {fileID: 3286163911610860551, guid: b98298de087c51b11e9b8511a1590707, type: 3}
+    project: {fileID: 0}
+  - key: vec.magic.rabbit
+    generated: {fileID: 3286163911610860551, guid: fc2a5590ed263986cf0bc249a6eec103, type: 3}
+    project: {fileID: 0}
+  - key: vec.magic.stage
+    generated: {fileID: 3286163911610860551, guid: d1bac7a6e7b8b161f6ae4c9c819dca66, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.clock_ring
+    generated: {fileID: 3286163911610860551, guid: bbdb53e6c4d972e43bc7167e1cd29ac3, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.room_base
+    generated: {fileID: 3286163911610860551, guid: f8a535cb1d4afd34dbeef51bf2253800, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.base
+    generated: {fileID: 3286163911610860551, guid: f8a535cb1d4afd34dbeef51bf2253800, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.room_contact
+    generated: {fileID: 3286163911610860551, guid: a66f7f7166317884a8b4b924b12d694b, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.contact
+    generated: {fileID: 3286163911610860551, guid: a66f7f7166317884a8b4b924b12d694b, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.room_edges
+    generated: {fileID: 3286163911610860551, guid: ef5d76747433fad45bd7f566b49b8604, type: 3}
+    project: {fileID: 0}
+  - key: vec.room.edges
+    generated: {fileID: 3286163911610860551, guid: ef5d76747433fad45bd7f566b49b8604, type: 3}
+    project: {fileID: 0}
+  - key: vec.stage.runner
+    generated: {fileID: 3286163911610860551, guid: a0c38bd334ff75c44a3719aa29b43d47, type: 3}
+    project: {fileID: 0}
+  - key: vec.toys.toy_bear
+    generated: {fileID: 3286163911610860551, guid: 7ff350bb4ce283445b56a7d46d8c52a2, type: 3}
+    project: {fileID: 0}
+  - key: vec.toy.bear
+    generated: {fileID: 3286163911610860551, guid: 7ff350bb4ce283445b56a7d46d8c52a2, type: 3}
+    project: {fileID: 0}
+  - key: vec.toys.toy_bird
+    generated: {fileID: 3286163911610860551, guid: 91daf8c0944030a43a5258d39a16cbdb, type: 3}
+    project: {fileID: 0}
+  - key: vec.toy.bird
+    generated: {fileID: 3286163911610860551, guid: 91daf8c0944030a43a5258d39a16cbdb, type: 3}
+    project: {fileID: 0}
+  - key: vec.toys.toy_cat
+    generated: {fileID: 3286163911610860551, guid: 4fa061b2a8053c84995d2bc2f35d85fe, type: 3}
+    project: {fileID: 0}
+  - key: vec.toy.cat
+    generated: {fileID: 3286163911610860551, guid: 4fa061b2a8053c84995d2bc2f35d85fe, type: 3}
+    project: {fileID: 0}
+  - key: vec.toys.toy_dog
+    generated: {fileID: 3286163911610860551, guid: 2319f9f20f27a0248be03a7cf568b3d8, type: 3}
+    project: {fileID: 0}
+  - key: vec.toy.dog
+    generated: {fileID: 3286163911610860551, guid: 2319f9f20f27a0248be03a7cf568b3d8, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon_blue
+    generated: {fileID: 3286163911610860551, guid: 6111e47cf32b4c3478d8bc5c6f5f36e0, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon.blue
+    generated: {fileID: 3286163911610860551, guid: 6111e47cf32b4c3478d8bc5c6f5f36e0, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon_green
+    generated: {fileID: 3286163911610860551, guid: efeebd82ad86d2e44a12371a6718472e, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon.green
+    generated: {fileID: 3286163911610860551, guid: efeebd82ad86d2e44a12371a6718472e, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon_pink
+    generated: {fileID: 3286163911610860551, guid: 000cf53820b75f44b871cb6feea22419, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon.pink
+    generated: {fileID: 3286163911610860551, guid: 000cf53820b75f44b871cb6feea22419, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon_round
+    generated: {fileID: 3286163911610860551, guid: 1154a004132de9ff6f807a9be4a47cb3, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon.round
+    generated: {fileID: 3286163911610860551, guid: 1154a004132de9ff6f807a9be4a47cb3, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon_yellow
+    generated: {fileID: 3286163911610860551, guid: e95df370abed32c40bfd2162f1fca995, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.balloon.yellow
+    generated: {fileID: 3286163911610860551, guid: e95df370abed32c40bfd2162f1fca995, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.card_paper
+    generated: {fileID: 3286163911610860551, guid: 63b29a0c1cb919143a96dfbc8cd129c2, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.card_slot
+    generated: {fileID: 3286163911610860551, guid: 1aa92eee94716104e8efe5b00df8758e, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.cloud
+    generated: {fileID: 3286163911610860551, guid: 932449fe06e3fa54b86bbe94945ad54b, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.ribbon
+    generated: {fileID: 3286163911610860551, guid: 8d70c2170a1389540b645aee33c75e06, type: 3}
+    project: {fileID: 0}
+  - key: vec.ui.stage
+    generated: {fileID: 3286163911610860551, guid: 14a56999d7045f44d8155d6f32decb7f, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_ball
+    generated: {fileID: 3286163911610860551, guid: 7b02b013f16e31e49832bf2a30a3b2e3, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.ball
+    generated: {fileID: 3286163911610860551, guid: 7b02b013f16e31e49832bf2a30a3b2e3, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_bear
+    generated: {fileID: 3286163911610860551, guid: 5be7d5b560c06e14d976b0f20ac6938c, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.bear
+    generated: {fileID: 3286163911610860551, guid: 5be7d5b560c06e14d976b0f20ac6938c, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_big
+    generated: {fileID: 3286163911610860551, guid: 39565d062a0290944b3971464e8f6f47, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.big
+    generated: {fileID: 3286163911610860551, guid: 39565d062a0290944b3971464e8f6f47, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_bird
+    generated: {fileID: 3286163911610860551, guid: 67dbe682767f2d441a18f6102e7dc749, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.bird
+    generated: {fileID: 3286163911610860551, guid: 67dbe682767f2d441a18f6102e7dc749, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_book
+    generated: {fileID: 3286163911610860551, guid: d8ebb9096f72fcc438668a05c2979a7b, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.book
+    generated: {fileID: 3286163911610860551, guid: d8ebb9096f72fcc438668a05c2979a7b, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_cat
+    generated: {fileID: 3286163911610860551, guid: 22dbd2c87f9f4b74e964ab29c6d99d3c, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.cat
+    generated: {fileID: 3286163911610860551, guid: 22dbd2c87f9f4b74e964ab29c6d99d3c, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_close
+    generated: {fileID: 3286163911610860551, guid: af53abe4812423a48ae8299cb4678c0f, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.close
+    generated: {fileID: 3286163911610860551, guid: af53abe4812423a48ae8299cb4678c0f, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_down
+    generated: {fileID: 3286163911610860551, guid: 57450fd437ec17444b7493f6163348cb, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.down
+    generated: {fileID: 3286163911610860551, guid: 57450fd437ec17444b7493f6163348cb, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_fast
+    generated: {fileID: 3286163911610860551, guid: 055cc33861a16ae418ff9a3646f2457f, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.fast
+    generated: {fileID: 3286163911610860551, guid: 055cc33861a16ae418ff9a3646f2457f, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_happy
+    generated: {fileID: 3286163911610860551, guid: 13ccd5253bc5ba742871e0ea654b8d5e, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.happy
+    generated: {fileID: 3286163911610860551, guid: 13ccd5253bc5ba742871e0ea654b8d5e, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_in
+    generated: {fileID: 3286163911610860551, guid: 763b963f307cbe146ab1f8d8fc6fcff9, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.in
+    generated: {fileID: 3286163911610860551, guid: 763b963f307cbe146ab1f8d8fc6fcff9, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_listen
+    generated: {fileID: 3286163911610860551, guid: 2a73369171034d9489fa9caa1d2ecbb2, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.listen
+    generated: {fileID: 3286163911610860551, guid: 2a73369171034d9489fa9caa1d2ecbb2, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_on
+    generated: {fileID: 3286163911610860551, guid: 971386fddfbdaac49b92ebffc255e2a9, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.on
+    generated: {fileID: 3286163911610860551, guid: 971386fddfbdaac49b92ebffc255e2a9, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_open
+    generated: {fileID: 3286163911610860551, guid: f7e8837992e185b49b2b80fe392ae571, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.open
+    generated: {fileID: 3286163911610860551, guid: f7e8837992e185b49b2b80fe392ae571, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_out
+    generated: {fileID: 3286163911610860551, guid: 552d96de992155344b4365dd1b9f73cd, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.out
+    generated: {fileID: 3286163911610860551, guid: 552d96de992155344b4365dd1b9f73cd, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_play
+    generated: {fileID: 3286163911610860551, guid: 1c0f4c57b251ae74388c3ff1aae5c814, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.play
+    generated: {fileID: 3286163911610860551, guid: 1c0f4c57b251ae74388c3ff1aae5c814, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_round
+    generated: {fileID: 3286163911610860551, guid: e4abff51e8f069f45919a29aa359511a, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.round
+    generated: {fileID: 3286163911610860551, guid: e4abff51e8f069f45919a29aa359511a, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_run
+    generated: {fileID: 3286163911610860551, guid: d086d9c245844684d846a3c78cf63a8f, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.run
+    generated: {fileID: 3286163911610860551, guid: d086d9c245844684d846a3c78cf63a8f, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_sit
+    generated: {fileID: 3286163911610860551, guid: 7b2f9edf729864d47be2e6b33b3bf03d, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.sit
+    generated: {fileID: 3286163911610860551, guid: 7b2f9edf729864d47be2e6b33b3bf03d, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_sleep
+    generated: {fileID: 3286163911610860551, guid: cf37ef7b5641198459b4d7a8927cfe6c, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.sleep
+    generated: {fileID: 3286163911610860551, guid: cf37ef7b5641198459b4d7a8927cfe6c, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_slow
+    generated: {fileID: 3286163911610860551, guid: 18f9455f57b2bcf4a985d0ea6600e258, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.slow
+    generated: {fileID: 3286163911610860551, guid: 18f9455f57b2bcf4a985d0ea6600e258, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_small
+    generated: {fileID: 3286163911610860551, guid: b9b4efa347dcac24dad2ad2c102397df, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.small
+    generated: {fileID: 3286163911610860551, guid: b9b4efa347dcac24dad2ad2c102397df, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_soft
+    generated: {fileID: 3286163911610860551, guid: 1464b287c3273ac45b47fb1853e18289, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.soft
+    generated: {fileID: 3286163911610860551, guid: 1464b287c3273ac45b47fb1853e18289, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_stand
+    generated: {fileID: 3286163911610860551, guid: 4d376e7ebf0d66c4b963394af20c98a5, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.stand
+    generated: {fileID: 3286163911610860551, guid: 4d376e7ebf0d66c4b963394af20c98a5, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_stop
+    generated: {fileID: 3286163911610860551, guid: d5f9b065d5b178641ac5906c80fae02c, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.stop
+    generated: {fileID: 3286163911610860551, guid: d5f9b065d5b178641ac5906c80fae02c, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_sun
+    generated: {fileID: 3286163911610860551, guid: 22cfa2275641a654b97dc96ff1520c3e, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.sun
+    generated: {fileID: 3286163911610860551, guid: 22cfa2275641a654b97dc96ff1520c3e, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_turn
+    generated: {fileID: 3286163911610860551, guid: 3963275873dd02b4ea7f318ec1296b88, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.turn
+    generated: {fileID: 3286163911610860551, guid: 3963275873dd02b4ea7f318ec1296b88, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_under
+    generated: {fileID: 3286163911610860551, guid: 7c7b607aca2524047bb2ff1300f7f7a3, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.under
+    generated: {fileID: 3286163911610860551, guid: 7c7b607aca2524047bb2ff1300f7f7a3, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_up
+    generated: {fileID: 3286163911610860551, guid: b6ffe1a6b1e5e6b48822b6d356214083, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.up
+    generated: {fileID: 3286163911610860551, guid: b6ffe1a6b1e5e6b48822b6d356214083, type: 3}
+    project: {fileID: 0}
+  - key: vec.words.word_walk
+    generated: {fileID: 3286163911610860551, guid: c505bbe7c22b01646a4fb270395e6438, type: 3}
+    project: {fileID: 0}
+  - key: vec.word.walk
+    generated: {fileID: 3286163911610860551, guid: c505bbe7c22b01646a4fb270395e6438, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_arrow_left
+    generated: {fileID: 3286163911610860551, guid: 9c3e3898b725a0e4da926a3f7e2adedf, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_arrow_right
+    generated: {fileID: 3286163911610860551, guid: daebcf7da0e26634faf9294375731be6, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_back
+    generated: {fileID: 3286163911610860551, guid: bf3eb250b4e58e446a53b1dafccb2a5b, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_book
+    generated: {fileID: 3286163911610860551, guid: dbbaea5b291552543a9632d7b7de8116, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_card_count
+    generated: {fileID: 3286163911610860551, guid: 95b8cedc2f2cb6245b34d059a93f3f4b, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_check
+    generated: {fileID: 3286163911610860551, guid: 55cddbeafe2ae144d98911ba91d0cda5, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_check_badge
+    generated: {fileID: 3286163911610860551, guid: a023fbaac82f0664fb89b66ec6891300, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_close
+    generated: {fileID: 3286163911610860551, guid: 9a175b2a4d84620449904f9c580207ca, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_edge_left
+    generated: {fileID: 3286163911610860551, guid: 8856a68cc1f8c9744b3d3ed163bb3a60, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_edge_right
+    generated: {fileID: 3286163911610860551, guid: 04af65b1b441cee44b8224d4a1d74d61, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_info
+    generated: {fileID: 3286163911610860551, guid: 54a70e70cf4a01845912ee939bbdda86, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_lock
+    generated: {fileID: 3286163911610860551, guid: e8e120f33008b734d93bb94b0812a502, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_lock_badge
+    generated: {fileID: 3286163911610860551, guid: b3e6719661a0bda438e83e3ac11486fa, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_parent
+    generated: {fileID: 3286163911610860551, guid: 367d96d1f246ec245a2edb29fe6c239c, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_play
+    generated: {fileID: 3286163911610860551, guid: e2da94cdd23dace4a995551d13f98483, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_play_outline
+    generated: {fileID: 3286163911610860551, guid: e9572c1cd2cb37447a54e6e386b1f0fe, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_replay
+    generated: {fileID: 3286163911610860551, guid: 87278e3e56f7a7840a7b356ab8378b9f, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_replay_alt
+    generated: {fileID: 3286163911610860551, guid: c8f36c6463956b94d9cf65352195a1c9, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_star
+    generated: {fileID: 3286163911610860551, guid: babd7d26b90c0cf489a26b3048bd8130, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_star_badge
+    generated: {fileID: 3286163911610860551, guid: 9530186f0335f0348ac86ddea622f4ce, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_star_filled
+    generated: {fileID: 3286163911610860551, guid: 9e14b1e12cb7e704082741b70fc9703d, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.icons.icon_star_small
+    generated: {fileID: 3286163911610860551, guid: b16a979587e6c9b44b9732b8c3559fd1, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.circle
+    generated: {fileID: 3286163911610860551, guid: d19e1be0a3879114b9644196ac48ef3d, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_12
+    generated: {fileID: 3286163911610860551, guid: 46c9aedc048ce8e458d8bf2a04c7635a, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_15
+    generated: {fileID: 3286163911610860551, guid: 1a4b95b14039be64aa7d907aaf1f8302, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_16
+    generated: {fileID: 3286163911610860551, guid: 4857d2d4b0015a443b729254666deb45, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_18
+    generated: {fileID: 3286163911610860551, guid: 718e32d135aef694a8e3d232a2c77d0a, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_20
+    generated: {fileID: 3286163911610860551, guid: 0b7255fd527af0646a35eba12cac8eb1, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_24
+    generated: {fileID: 3286163911610860551, guid: fdac8528d6d9c5449994a7729399a5a8, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_32
+    generated: {fileID: 3286163911610860551, guid: 385eea983b6f7924eb8b7bbf912f89cd, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_48
+    generated: {fileID: 3286163911610860551, guid: e2bae51cffa7ee04ca1a93203e375dfc, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_64
+    generated: {fileID: 3286163911610860551, guid: 3991237bedafe90448029b5f0ac2fce9, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_8
+    generated: {fileID: 3286163911610860551, guid: 492cf96697efab54b9296b5407293483, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.dashed_96
+    generated: {fileID: 3286163911610860551, guid: 549e8abd9dd9ce64d967bb6b723ea60a, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.pouch_ring
+    generated: {fileID: 3286163911610860551, guid: 905bd18d462690143ae278b057e5a188, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_12
+    generated: {fileID: 3286163911610860551, guid: c02be1462407bc4419b2abdf1a32ce28, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_15
+    generated: {fileID: 3286163911610860551, guid: 379dce8c882d43341b1e1b065b8f75f0, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_16
+    generated: {fileID: 3286163911610860551, guid: 934d004258ab586499a5f0bb074913d0, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_18
+    generated: {fileID: 3286163911610860551, guid: 63bb000a20f7e194495434aadf15cc0f, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_20
+    generated: {fileID: 3286163911610860551, guid: e24ac557bf88884408540ca514561df5, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_24
+    generated: {fileID: 3286163911610860551, guid: 01c10341c1adcd64780440208ad6175f, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_32
+    generated: {fileID: 3286163911610860551, guid: e96b8f07b88a8bc428598d7f240b85bc, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_48
+    generated: {fileID: 3286163911610860551, guid: 471af92f08dddbf4fa9eefb3be3ecff6, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_64
+    generated: {fileID: 3286163911610860551, guid: 11379508eabd7af4384096144b6e7077, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_8
+    generated: {fileID: 3286163911610860551, guid: 6d4fa37a097655b4eba5adc086f23abc, type: 3}
+    project: {fileID: 0}
+  - key: vec.l0ui.ui.rounded_96
+    generated: {fileID: 3286163911610860551, guid: d9828a61e8d6c004eb7f3ca81ff85d18, type: 3}
+    project: {fileID: 0}
+  - key: png.cover.game1
+    generated: {fileID: 21300000, guid: a54991ef5f5c8e56908601fa9af0d99c, type: 3}
+    project: {fileID: 0}
+  - key: png.cover.game2
+    generated: {fileID: 21300000, guid: e6e0cc442e259500903fb3d91bbf82e3, type: 3}
+    project: {fileID: 0}
+  - key: png.cover.game3
+    generated: {fileID: 21300000, guid: 8f7986f3fbf6b2e56b84246354b5732a, type: 3}
+    project: {fileID: 0}
+  - key: png.cover.game4
+    generated: {fileID: 21300000, guid: edbe6c563e7a844dc129933634411ce7, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bear_in
+    generated: {fileID: 21300000, guid: dadd1c7a3e82cbe6a78ec10ef34f2157, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bear_on
+    generated: {fileID: 21300000, guid: 89a0d7df9432787757c0897624365b81, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bear_out
+    generated: {fileID: 21300000, guid: 2379f8f16310024c80fadcb989ee9dc9, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bear_under
+    generated: {fileID: 21300000, guid: 09903f153760e127c73f4dfbdff6e8c9, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bird_in
+    generated: {fileID: 21300000, guid: 20813ee82a6608f004518e19a8101273, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bird_on
+    generated: {fileID: 21300000, guid: f42a80ceb112837d054f4be358a016e5, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bird_out
+    generated: {fileID: 21300000, guid: c4e7bc3af9cedaa8553dd27f6d87be06, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.bird_under
+    generated: {fileID: 21300000, guid: 7c33ee06d8553bcee8ef42fac9bda1d4, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.cat_in
+    generated: {fileID: 21300000, guid: 82adef09fe075c84b0aff65622431764, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.cat_on
+    generated: {fileID: 21300000, guid: 3cf544eebaec171d64bfb9067cd7c066, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.cat_out
+    generated: {fileID: 21300000, guid: 7de638c03ae6877835091672bd3adccc, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.cat_under
+    generated: {fileID: 21300000, guid: be90a802b7244494a41eea97a565287d, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.dog_in
+    generated: {fileID: 21300000, guid: 30aeecf8e313900220432ab94c179c22, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.dog_on
+    generated: {fileID: 21300000, guid: a174716625e3221c77e455bbd0967093, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.dog_out
+    generated: {fileID: 21300000, guid: b4b799a1a7005857c71ca8b9b43eaada, type: 3}
+    project: {fileID: 0}
+  - key: png.cue.dog_under
+    generated: {fileID: 21300000, guid: 003a2266f64f6c03673a716681f3cfdc, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.big
+    generated: {fileID: 21300000, guid: a62a33f1299456b393218ef25d0078dd, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.close
+    generated: {fileID: 21300000, guid: 1a54bd0c6981053e4841385b6dca704e, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.down
+    generated: {fileID: 21300000, guid: 4e5c5c8002ce270fb55e0f65df8fc131, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.open
+    generated: {fileID: 21300000, guid: 2538cb7f359304de91ed1169ab07344e, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.small
+    generated: {fileID: 21300000, guid: 035b80ed1e99afc467e5ad0507a2e8d3, type: 3}
+    project: {fileID: 0}
+  - key: png.dessert.up
+    generated: {fileID: 21300000, guid: 4c7460ee050fd55b97942f95c8b726ca, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.bear
+    generated: {fileID: 21300000, guid: b88e372e2a82739b510a2244b0dc3fb7, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.fox
+    generated: {fileID: 21300000, guid: e4b5a2b0bcb0ba253c0226cb7b034729, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.giraffe
+    generated: {fileID: 21300000, guid: 22cfc47bafb64bb2e1bfea872b2a232d, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.mouse
+    generated: {fileID: 21300000, guid: 38a6659f1bad6decbc8480a3e4846d82, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.rabbit
+    generated: {fileID: 21300000, guid: c9ca28362f233a20943a1e34eac260b0, type: 3}
+    project: {fileID: 0}
+  - key: png.guest.turtle
+    generated: {fileID: 21300000, guid: b48ece5f85707934ee954ccdf326a165, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.ball
+    generated: {fileID: 21300000, guid: 9332e86f658ff4bc14a028bf83597742, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.balloon_body_0
+    generated: {fileID: 21300000, guid: 3d6f497677734bee80bff12af15d2fd4, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.balloon_body_1
+    generated: {fileID: 21300000, guid: cb54801d4633456fa4f4095495a23d2c, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.balloon_body_2
+    generated: {fileID: 21300000, guid: 0451df58951b4ebe9f817b7ea8140c5d, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.balloon_body_3
+    generated: {fileID: 21300000, guid: cb86b9688d0c41ce9ab31544cb3df612, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.bear
+    generated: {fileID: 21300000, guid: 86a2903ba5bffedad887fcab5945bf1d, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.bird
+    generated: {fileID: 21300000, guid: dd294b214d3413984f29a546c57b5147, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.book
+    generated: {fileID: 21300000, guid: 9668e1df5e620f589dcb90c7f9e595b9, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.cat
+    generated: {fileID: 21300000, guid: 2a71697ee7bc2e03c3867d5d2df8dee7, type: 3}
+    project: {fileID: 0}
+  - key: png.listen.sun
+    generated: {fileID: 21300000, guid: 6f29e30a0acd0ed2c2705f63652ea8df, type: 3}
+    project: {fileID: 0}
+  - key: png.magic.box_back
+    generated: {fileID: 21300000, guid: 9dea3c91041eab67ba599eeb2d947c03, type: 3}
+    project: {fileID: 0}
+  - key: png.magic.box_front
+    generated: {fileID: 21300000, guid: 39602796a44ba6f0456b82106ed973b2, type: 3}
+    project: {fileID: 0}
+  - key: png.magic.box_lid
+    generated: {fileID: 21300000, guid: 0dfeebac4d5c75f22f5881961cb3de29, type: 3}
+    project: {fileID: 0}
+  - key: png.magic.box_rabbit
+    generated: {fileID: 21300000, guid: a2f13f566ac4a31b1a93b67225273fed, type: 3}
+    project: {fileID: 0}
+  - key: png.magic.performer
+    generated: {fileID: 21300000, guid: 24d758fb85fc9e9ee0958b8cf93c2c53, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.back_circle
+    generated: {fileID: 21300000, guid: d09e495ea83c95044be13e3c64329768, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.card_frame
+    generated: {fileID: 21300000, guid: 5626288a1c642b740bcdec96f7d2f5f3, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.card_frame_gold
+    generated: {fileID: 21300000, guid: 9039e0305142afe4293a2f43a53dc61e, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.go_btn
+    generated: {fileID: 21300000, guid: 81f01a92801b54948a2f94d84039e9b4, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.lang_thumb
+    generated: {fileID: 21300000, guid: 6d57015355192c74fad7fdd8ef932352, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.lang_track
+    generated: {fileID: 21300000, guid: 6755e3c7292dc2b42aa780d82e4957b9, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.lock_pill
+    generated: {fileID: 21300000, guid: 0b7685404cae24741ba079f672c7cb1b, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.mini_world_art
+    generated: {fileID: 21300000, guid: 9cddee661b743a64d9eb07c8b7ec6a51, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.page_tab_left
+    generated: {fileID: 21300000, guid: fb497fc963eab8f4e9a5f8d39c39ba78, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.page_tab_right
+    generated: {fileID: 21300000, guid: d2ad374cb42699146a61bc8ec2dbe9d3, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.parcel_locked_box
+    generated: {fileID: 21300000, guid: c47ff2536c6f3194aab8d34ca998c41b, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.parcel_sealed_box
+    generated: {fileID: 21300000, guid: c27e25b0fa2b5d34dbb03e00e99df29d, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.stat_pill
+    generated: {fileID: 21300000, guid: 11ecdf79f843d9d408033dd651db3992, type: 3}
+    project: {fileID: 0}
+  - key: png.outer.theater_art
+    generated: {fileID: 21300000, guid: f3e90d9d0a09e144b808464d21980699, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.bear
+    generated: {fileID: 21300000, guid: d1f58eea477b0367360705030e2d9017, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.bird
+    generated: {fileID: 21300000, guid: 5b71fa72d841ed988dc9cc7040cd36df, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.cat
+    generated: {fileID: 21300000, guid: 72b727abba0d6d27ce7c27790c1a63ad, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.celebration_bear_body
+    generated: {fileID: 21300000, guid: a85f6ce134a046a888b3b8fe3d9827c2, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.celebration_bear_front
+    generated: {fileID: 21300000, guid: 268f2b31e8a94982a9f6547c8ce0743c, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.celebration_bear_left
+    generated: {fileID: 21300000, guid: a81199a009af4f3e936ae148d00295b4, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.celebration_bear_right
+    generated: {fileID: 21300000, guid: 929c709742fd4a8684fd266119041194, type: 3}
+    project: {fileID: 0}
+  - key: png.toy.dog
+    generated: {fileID: 21300000, guid: 24816e61d1c4d852621fd84dfe5fa601, type: 3}
+    project: {fileID: 0}
+  - key: ui.circle
+    generated: {fileID: 21300000, guid: 16c9a7078b488d44297fbfe41f9a9292, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.12
+    generated: {fileID: 21300000, guid: 8a9789b613d7e9a459e35e61edd4225b, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.15
+    generated: {fileID: 21300000, guid: 9151078804ee4dd48bda3406648ec43b, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.16
+    generated: {fileID: 21300000, guid: ae05bc825d37c614e8b667fc0c4949d2, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.18
+    generated: {fileID: 21300000, guid: 83572afe9ed2c6a48bfb3a9573c8c318, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.20
+    generated: {fileID: 21300000, guid: 820655517670a374b8f86f9176d03068, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.24
+    generated: {fileID: 21300000, guid: 17cd61fff95776d4aa0e89393c205d8b, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.32
+    generated: {fileID: 21300000, guid: 4b6c2dce5807ff04d9aad16a67b2b4c3, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.48
+    generated: {fileID: 21300000, guid: 4922c8eb9f35d44419fadf7bf7580264, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.64
+    generated: {fileID: 21300000, guid: df416c1ef9aa1674d844b87853b718f7, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.8
+    generated: {fileID: 21300000, guid: f255bca97d0b61343ac9636ffdd056e9, type: 3}
+    project: {fileID: 0}
+  - key: ui.dashed.96
+    generated: {fileID: 21300000, guid: 740be7b590dbeaa4290519c90459e97e, type: 3}
+    project: {fileID: 0}
+  - key: ui.pouch.ring
+    generated: {fileID: 21300000, guid: c41936cd02d605f47973ae743d72a005, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.12
+    generated: {fileID: 21300000, guid: eb3f2b42831ef054b83a7bb15241620b, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.15
+    generated: {fileID: 21300000, guid: 83be9356c1ec6354db7d61042a1d2667, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.16
+    generated: {fileID: 21300000, guid: 59b1eee593a10f9439450133770a6a76, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.18
+    generated: {fileID: 21300000, guid: f1faac2bff185c34bb343303c870d3eb, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.20
+    generated: {fileID: 21300000, guid: f7d6833c3dc7d8e46979c5e540c60d09, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.24
+    generated: {fileID: 21300000, guid: cbc8fc5220c18d74eb9657e5ab7ab504, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.32
+    generated: {fileID: 21300000, guid: e1d3e209b68924b42b3b68562230804c, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.48
+    generated: {fileID: 21300000, guid: 5e3e0b9d21b0dee4689767852dabfb5d, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.64
+    generated: {fileID: 21300000, guid: 53b4bebacef5fc24084e03f1733cad70, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.8
+    generated: {fileID: 21300000, guid: 8ea10d49efadff14db65ece1bb266b22, type: 3}
+    project: {fileID: 0}
+  - key: ui.rounded.96
+    generated: {fileID: 21300000, guid: 4dafceeaf75322b42ae0c504b8a50024, type: 3}
+    project: {fileID: 0}

@@ -1,0 +1,144 @@
+{
+ "entries": [
+  {
+   "name": "back_circle",
+   "file": "back_circle.png",
+   "w": 140,
+   "h": 140,
+   "pad": 4
+  },
+  {
+   "name": "stat_pill",
+   "file": "stat_pill.png",
+   "w": 320,
+   "h": 140,
+   "pad": 4,
+   "border": [
+    88,
+    56,
+    88,
+    56
+   ]
+  },
+  {
+   "name": "card_frame",
+   "file": "card_frame.png",
+   "w": 328,
+   "h": 328,
+   "pad": 24,
+   "border": [
+    80,
+    72,
+    80,
+    72
+   ]
+  },
+  {
+   "name": "card_frame_gold",
+   "file": "card_frame_gold.png",
+   "w": 332,
+   "h": 332,
+   "pad": 26,
+   "border": [
+    82,
+    74,
+    82,
+    74
+   ]
+  },
+  {
+   "name": "lock_pill",
+   "file": "lock_pill.png",
+   "w": 160,
+   "h": 72,
+   "pad": 4,
+   "border": [
+    44,
+    32,
+    44,
+    32
+   ]
+  },
+  {
+   "name": "lang_track",
+   "file": "lang_track.png",
+   "w": 296,
+   "h": 96,
+   "pad": 4,
+   "border": [
+    52,
+    36,
+    52,
+    36
+   ]
+  },
+  {
+   "name": "lang_thumb",
+   "file": "lang_thumb.png",
+   "w": 148,
+   "h": 76,
+   "pad": 4,
+   "border": [
+    44,
+    32,
+    44,
+    32
+   ]
+  },
+  {
+   "name": "go_btn",
+   "file": "go_btn.png",
+   "w": 336,
+   "h": 124,
+   "pad": 4,
+   "border": [
+    64,
+    44,
+    64,
+    44
+   ]
+  },
+  {
+   "name": "page_tab_left",
+   "file": "page_tab_left.png",
+   "w": 104,
+   "h": 140,
+   "pad": 4
+  },
+  {
+   "name": "page_tab_right",
+   "file": "page_tab_right.png",
+   "w": 104,
+   "h": 140,
+   "pad": 4
+  },
+  {
+   "name": "parcel_sealed_box",
+   "file": "parcel_sealed_box.png",
+   "w": 1429,
+   "h": 1101,
+   "pad": 0
+  },
+  {
+   "name": "parcel_locked_box",
+   "file": "parcel_locked_box.png",
+   "w": 1429,
+   "h": 1101,
+   "pad": 0
+  },
+  {
+   "name": "mini_world_art",
+   "file": "mini_world_art.png",
+   "w": 720,
+   "h": 480,
+   "pad": 0
+  },
+  {
+   "name": "theater_art",
+   "file": "theater_art.png",
+   "w": 720,
+   "h": 480,
+   "pad": 0
+  }
+ ]
+}

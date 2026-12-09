@@ -1,0 +1,351 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b0aed127045c1b4a951439e786a36c7, type: 3}
+  m_Name: L0V14Art
+  m_EditorClassIdentifier: 
+  entries:
+  - key: sb_lesson1_1_morning.png
+    sprite: {fileID: 21300000, guid: 37f8e08cdafbc094ab96b7587049ddf5, type: 3}
+  - key: sb_lesson1_1_morning
+    sprite: {fileID: 21300000, guid: 37f8e08cdafbc094ab96b7587049ddf5, type: 3}
+  - key: sb_lesson1_2_sun.png
+    sprite: {fileID: 21300000, guid: ac788bdd1db18cb4ca4d9b829fa8a0bf, type: 3}
+  - key: sb_lesson1_2_sun
+    sprite: {fileID: 21300000, guid: ac788bdd1db18cb4ca4d9b829fa8a0bf, type: 3}
+  - key: sb_lesson1_3_toys.png
+    sprite: {fileID: 21300000, guid: 21153f0936aff03468d91c20b5d5cbaf, type: 3}
+  - key: sb_lesson1_3_toys
+    sprite: {fileID: 21300000, guid: 21153f0936aff03468d91c20b5d5cbaf, type: 3}
+  - key: sb_lesson1_4_awake.png
+    sprite: {fileID: 21300000, guid: 82ff06b4a63f3dc479cd2c02449a636a, type: 3}
+  - key: sb_lesson1_4_awake
+    sprite: {fileID: 21300000, guid: 82ff06b4a63f3dc479cd2c02449a636a, type: 3}
+  - key: sb_lesson2_1_opening.png
+    sprite: {fileID: 21300000, guid: 0721bbbf6a33d084489cf5057eb7a78e, type: 3}
+  - key: sb_lesson2_1_opening
+    sprite: {fileID: 21300000, guid: 0721bbbf6a33d084489cf5057eb7a78e, type: 3}
+  - key: sb_lesson2_2_play.png
+    sprite: {fileID: 21300000, guid: 34eab15f2c0305f419b3b38da1473609, type: 3}
+  - key: sb_lesson2_2_play
+    sprite: {fileID: 21300000, guid: 34eab15f2c0305f419b3b38da1473609, type: 3}
+  - key: sb_lesson2_3_finale.png
+    sprite: {fileID: 21300000, guid: 8b616e1b308aaec4289b5e0d0b5d4b25, type: 3}
+  - key: sb_lesson2_3_finale
+    sprite: {fileID: 21300000, guid: 8b616e1b308aaec4289b5e0d0b5d4b25, type: 3}
+  - key: sb_story3_1_evening.png
+    sprite: {fileID: 21300000, guid: a8d244a6662d1d648a41d5860a498a6f, type: 3}
+  - key: sb_story3_1_evening
+    sprite: {fileID: 21300000, guid: a8d244a6662d1d648a41d5860a498a6f, type: 3}
+  - key: sb_story3_2_closed.png
+    sprite: {fileID: 21300000, guid: cb4b9d0b428e56e4db72630af9d11176, type: 3}
+  - key: sb_story3_2_closed
+    sprite: {fileID: 21300000, guid: cb4b9d0b428e56e4db72630af9d11176, type: 3}
+  - key: sb_story3_3_sleep.png
+    sprite: {fileID: 21300000, guid: 47c7f2cbe0172d1418c4b5b2693168f6, type: 3}
+  - key: sb_story3_3_sleep
+    sprite: {fileID: 21300000, guid: 47c7f2cbe0172d1418c4b5b2693168f6, type: 3}
+  - key: var__QA.png
+    sprite: {fileID: 21300000, guid: d1a96ea69c9c7d145aef39d9b092dc9f, type: 3}
+  - key: var__QA
+    sprite: {fileID: 21300000, guid: d1a96ea69c9c7d145aef39d9b092dc9f, type: 3}
+  - key: var__x.png
+    sprite: {fileID: 21300000, guid: 7ec3ec09c55e1a248aff8f1caae5ccd8, type: 3}
+  - key: var__x
+    sprite: {fileID: 21300000, guid: 7ec3ec09c55e1a248aff8f1caae5ccd8, type: 3}
+  - key: var_ABA.png
+    sprite: {fileID: 21300000, guid: 42015407470077b41ba551e6f1c217b1, type: 3}
+  - key: var_ABA
+    sprite: {fileID: 21300000, guid: 42015407470077b41ba551e6f1c217b1, type: 3}
+  - key: var_af.png
+    sprite: {fileID: 21300000, guid: a2dd89f99ad2d024e8e2f653b482f714, type: 3}
+  - key: var_af
+    sprite: {fileID: 21300000, guid: a2dd89f99ad2d024e8e2f653b482f714, type: 3}
+  - key: var_aqA.png
+    sprite: {fileID: 21300000, guid: a33f867e96d71b9449aff743f7cab842, type: 3}
+  - key: var_aqA
+    sprite: {fileID: 21300000, guid: a33f867e96d71b9449aff743f7cab842, type: 3}
+  - key: var_bf.png
+    sprite: {fileID: 21300000, guid: 05bbf59e6d80f794793f9df0334422c2, type: 3}
+  - key: var_bf
+    sprite: {fileID: 21300000, guid: 05bbf59e6d80f794793f9df0334422c2, type: 3}
+  - key: var_bqA.png
+    sprite: {fileID: 21300000, guid: c47d368fa2082b548b7aa5b107dd7324, type: 3}
+  - key: var_bqA
+    sprite: {fileID: 21300000, guid: c47d368fa2082b548b7aa5b107dd7324, type: 3}
+  - key: var_cf.png
+    sprite: {fileID: 21300000, guid: 90eef4daaed700e43a2eb32663639c4c, type: 3}
+  - key: var_cf
+    sprite: {fileID: 21300000, guid: 90eef4daaed700e43a2eb32663639c4c, type: 3}
+  - key: var_cqA.png
+    sprite: {fileID: 21300000, guid: 98f35daf240dbf145b170edaf488192d, type: 3}
+  - key: var_cqA
+    sprite: {fileID: 21300000, guid: 98f35daf240dbf145b170edaf488192d, type: 3}
+  - key: var_dEA.png
+    sprite: {fileID: 21300000, guid: 38b772c5520b49a41b97bcbffa0399b7, type: 3}
+  - key: var_dEA
+    sprite: {fileID: 21300000, guid: 38b772c5520b49a41b97bcbffa0399b7, type: 3}
+  - key: var_Df.png
+    sprite: {fileID: 21300000, guid: 09616d2e1156fa242b14d36138178c16, type: 3}
+  - key: var_Df
+    sprite: {fileID: 21300000, guid: 09616d2e1156fa242b14d36138178c16, type: 3}
+  - key: var_dQA.png
+    sprite: {fileID: 21300000, guid: 887501347bfd6474cb8580ec563d3dc5, type: 3}
+  - key: var_dQA
+    sprite: {fileID: 21300000, guid: 887501347bfd6474cb8580ec563d3dc5, type: 3}
+  - key: var_EBA.png
+    sprite: {fileID: 21300000, guid: 24dfb89f9255377468f3a4d70286d67f, type: 3}
+  - key: var_EBA
+    sprite: {fileID: 21300000, guid: 24dfb89f9255377468f3a4d70286d67f, type: 3}
+  - key: var_EK.png
+    sprite: {fileID: 21300000, guid: 406105d83202e3c409f46d6df340fbaa, type: 3}
+  - key: var_EK
+    sprite: {fileID: 21300000, guid: 406105d83202e3c409f46d6df340fbaa, type: 3}
+  - key: var_eQA.png
+    sprite: {fileID: 21300000, guid: a626555add5c752418f98c7db233847d, type: 3}
+  - key: var_eQA
+    sprite: {fileID: 21300000, guid: a626555add5c752418f98c7db233847d, type: 3}
+  - key: var_F_.png
+    sprite: {fileID: 21300000, guid: a5d590ae31d138c4e889f92921420275, type: 3}
+  - key: var_F_
+    sprite: {fileID: 21300000, guid: a5d590ae31d138c4e889f92921420275, type: 3}
+  - key: var_Ff.png
+    sprite: {fileID: 21300000, guid: 5f199f935e0d7974591703bf2439a8ea, type: 3}
+  - key: var_Ff
+    sprite: {fileID: 21300000, guid: 5f199f935e0d7974591703bf2439a8ea, type: 3}
+  - key: var_fl.jpeg
+    sprite: {fileID: 21300000, guid: 4e0259f0259fbb6459756523769bd4eb, type: 3}
+  - key: var_fl
+    sprite: {fileID: 21300000, guid: 4e0259f0259fbb6459756523769bd4eb, type: 3}
+  - key: var_fQA.png
+    sprite: {fileID: 21300000, guid: 040548ad5af77574ba5e75184e8978f3, type: 3}
+  - key: var_fQA
+    sprite: {fileID: 21300000, guid: 040548ad5af77574ba5e75184e8978f3, type: 3}
+  - key: var_fx.png
+    sprite: {fileID: 21300000, guid: 25a9dcba2d668144fa203146d62b31de, type: 3}
+  - key: var_fx
+    sprite: {fileID: 21300000, guid: 25a9dcba2d668144fa203146d62b31de, type: 3}
+  - key: var_GQA.png
+    sprite: {fileID: 21300000, guid: 41556b9717b18be4589a8651cfcc946b, type: 3}
+  - key: var_GQA
+    sprite: {fileID: 21300000, guid: 41556b9717b18be4589a8651cfcc946b, type: 3}
+  - key: var_Gv.png
+    sprite: {fileID: 21300000, guid: f32f6fe9d14cf4a43878ff63b64599db, type: 3}
+  - key: var_Gv
+    sprite: {fileID: 21300000, guid: f32f6fe9d14cf4a43878ff63b64599db, type: 3}
+  - key: var_h_.jpeg
+    sprite: {fileID: 21300000, guid: db9ca9256acd6ab42b8dfa16249a2aa1, type: 3}
+  - key: var_h_
+    sprite: {fileID: 21300000, guid: db9ca9256acd6ab42b8dfa16249a2aa1, type: 3}
+  - key: var_hf.png
+    sprite: {fileID: 21300000, guid: 3aee3dac821d0a14c9b225d66543aa67, type: 3}
+  - key: var_hf
+    sprite: {fileID: 21300000, guid: 3aee3dac821d0a14c9b225d66543aa67, type: 3}
+  - key: var_HQA.png
+    sprite: {fileID: 21300000, guid: 1125002e4cf4ee34abc4bc8eaf055bfe, type: 3}
+  - key: var_HQA
+    sprite: {fileID: 21300000, guid: 1125002e4cf4ee34abc4bc8eaf055bfe, type: 3}
+  - key: var_iv.png
+    sprite: {fileID: 21300000, guid: d2802f16ace17c54499136ab9fa8d493, type: 3}
+  - key: var_iv
+    sprite: {fileID: 21300000, guid: d2802f16ace17c54499136ab9fa8d493, type: 3}
+  - key: var_Jf.png
+    sprite: {fileID: 21300000, guid: a1868febbc4e3494bbd7f928513c679c, type: 3}
+  - key: var_Jf
+    sprite: {fileID: 21300000, guid: a1868febbc4e3494bbd7f928513c679c, type: 3}
+  - key: var_Kf.png
+    sprite: {fileID: 21300000, guid: 63a8395a8d229a14fa1e8ef5f2c5e84e, type: 3}
+  - key: var_Kf
+    sprite: {fileID: 21300000, guid: 63a8395a8d229a14fa1e8ef5f2c5e84e, type: 3}
+  - key: var_kv.png
+    sprite: {fileID: 21300000, guid: 780f3864cd1b93240a4b3a475f74a88a, type: 3}
+  - key: var_kv
+    sprite: {fileID: 21300000, guid: 780f3864cd1b93240a4b3a475f74a88a, type: 3}
+  - key: var_l_.png
+    sprite: {fileID: 21300000, guid: 06223f80dc4c67348be3fbc54a6a4907, type: 3}
+  - key: var_l_
+    sprite: {fileID: 21300000, guid: 06223f80dc4c67348be3fbc54a6a4907, type: 3}
+  - key: var_lf.png
+    sprite: {fileID: 21300000, guid: 09573174155365649a0f4e510bd70c2d, type: 3}
+  - key: var_lf
+    sprite: {fileID: 21300000, guid: 09573174155365649a0f4e510bd70c2d, type: 3}
+  - key: var_LQA.png
+    sprite: {fileID: 21300000, guid: c4fd7c8b0552a1d4581e262557516b74, type: 3}
+  - key: var_LQA
+    sprite: {fileID: 21300000, guid: c4fd7c8b0552a1d4581e262557516b74, type: 3}
+  - key: var_m_.png
+    sprite: {fileID: 21300000, guid: 560f7dea9d71d284bab4a66529b5c6d5, type: 3}
+  - key: var_m_
+    sprite: {fileID: 21300000, guid: 560f7dea9d71d284bab4a66529b5c6d5, type: 3}
+  - key: var_mf.png
+    sprite: {fileID: 21300000, guid: dda33fecfaaa415478fdfcba9b501a52, type: 3}
+  - key: var_mf
+    sprite: {fileID: 21300000, guid: dda33fecfaaa415478fdfcba9b501a52, type: 3}
+  - key: var_Mv.png
+    sprite: {fileID: 21300000, guid: e9882da54258e47469305b9910d34ecc, type: 3}
+  - key: var_Mv
+    sprite: {fileID: 21300000, guid: e9882da54258e47469305b9910d34ecc, type: 3}
+  - key: var_N_.png
+    sprite: {fileID: 21300000, guid: 59a78070a46935648a8705cc8d3cfb8b, type: 3}
+  - key: var_N_
+    sprite: {fileID: 21300000, guid: 59a78070a46935648a8705cc8d3cfb8b, type: 3}
+  - key: var_Nf.png
+    sprite: {fileID: 21300000, guid: 428929abd5aa01b488dc2895c983ef5a, type: 3}
+  - key: var_Nf
+    sprite: {fileID: 21300000, guid: 428929abd5aa01b488dc2895c983ef5a, type: 3}
+  - key: var_nm.png
+    sprite: {fileID: 21300000, guid: a2f027d123db4da47820c1116a3ea11e, type: 3}
+  - key: var_nm
+    sprite: {fileID: 21300000, guid: a2f027d123db4da47820c1116a3ea11e, type: 3}
+  - key: var_nqA.png
+    sprite: {fileID: 21300000, guid: 14de6e21d4259764aae9fab7538e6bbc, type: 3}
+  - key: var_nqA
+    sprite: {fileID: 21300000, guid: 14de6e21d4259764aae9fab7538e6bbc, type: 3}
+  - key: var_O_.png
+    sprite: {fileID: 21300000, guid: 5b5bf2897b052cc4195da98e82155e7e, type: 3}
+  - key: var_O_
+    sprite: {fileID: 21300000, guid: 5b5bf2897b052cc4195da98e82155e7e, type: 3}
+  - key: var_Of.png
+    sprite: {fileID: 21300000, guid: 92424a80a4c7a3a43bb469de44099f56, type: 3}
+  - key: var_Of
+    sprite: {fileID: 21300000, guid: 92424a80a4c7a3a43bb469de44099f56, type: 3}
+  - key: var_oJ.png
+    sprite: {fileID: 21300000, guid: 039d89dba9d40b345873e872633ea7c6, type: 3}
+  - key: var_oJ
+    sprite: {fileID: 21300000, guid: 039d89dba9d40b345873e872633ea7c6, type: 3}
+  - key: var_ov.png
+    sprite: {fileID: 21300000, guid: 3e1ff96ad496e994d9c6d0578e51318b, type: 3}
+  - key: var_ov
+    sprite: {fileID: 21300000, guid: 3e1ff96ad496e994d9c6d0578e51318b, type: 3}
+  - key: var_p_.png
+    sprite: {fileID: 21300000, guid: 52d903a86f53d9d48802038243ad127f, type: 3}
+  - key: var_p_
+    sprite: {fileID: 21300000, guid: 52d903a86f53d9d48802038243ad127f, type: 3}
+  - key: var_pf.png
+    sprite: {fileID: 21300000, guid: 93751e9308dca67469e178c52089b2e9, type: 3}
+  - key: var_pf
+    sprite: {fileID: 21300000, guid: 93751e9308dca67469e178c52089b2e9, type: 3}
+  - key: var_PqA.png
+    sprite: {fileID: 21300000, guid: e32c3552f092f3e4298fdd5703798b14, type: 3}
+  - key: var_PqA
+    sprite: {fileID: 21300000, guid: e32c3552f092f3e4298fdd5703798b14, type: 3}
+  - key: var_qBA.png
+    sprite: {fileID: 21300000, guid: b43b7df58fbe97d449daf97cb94da0b0, type: 3}
+  - key: var_qBA
+    sprite: {fileID: 21300000, guid: b43b7df58fbe97d449daf97cb94da0b0, type: 3}
+  - key: var_rf.png
+    sprite: {fileID: 21300000, guid: 113d01b2e15c0b3428fb193820d801d6, type: 3}
+  - key: var_rf
+    sprite: {fileID: 21300000, guid: 113d01b2e15c0b3428fb193820d801d6, type: 3}
+  - key: var_rqA.png
+    sprite: {fileID: 21300000, guid: 03865ce89d5b14943956687cbf180089, type: 3}
+  - key: var_rqA
+    sprite: {fileID: 21300000, guid: 03865ce89d5b14943956687cbf180089, type: 3}
+  - key: var_Rv.png
+    sprite: {fileID: 21300000, guid: e8b6ded39ec655b4b91783c5498831ca, type: 3}
+  - key: var_Rv
+    sprite: {fileID: 21300000, guid: e8b6ded39ec655b4b91783c5498831ca, type: 3}
+  - key: var_s_.png
+    sprite: {fileID: 21300000, guid: 4aba9250ceffd524faff767bea74dab7, type: 3}
+  - key: var_s_
+    sprite: {fileID: 21300000, guid: 4aba9250ceffd524faff767bea74dab7, type: 3}
+  - key: var_sf.png
+    sprite: {fileID: 21300000, guid: 8351d88c5ad686348af9db369f048967, type: 3}
+  - key: var_sf
+    sprite: {fileID: 21300000, guid: 8351d88c5ad686348af9db369f048967, type: 3}
+  - key: var_Sv.png
+    sprite: {fileID: 21300000, guid: e35dd580b21e71f4eacddab1f00f30af, type: 3}
+  - key: var_Sv
+    sprite: {fileID: 21300000, guid: e35dd580b21e71f4eacddab1f00f30af, type: 3}
+  - key: var_t_.png
+    sprite: {fileID: 21300000, guid: 1ccd4dec5a1f00e4da7c5a812da02f7d, type: 3}
+  - key: var_t_
+    sprite: {fileID: 21300000, guid: 1ccd4dec5a1f00e4da7c5a812da02f7d, type: 3}
+  - key: var_tf.png
+    sprite: {fileID: 21300000, guid: f127a1a6148ce0e4e88b0e59ee677b2b, type: 3}
+  - key: var_tf
+    sprite: {fileID: 21300000, guid: f127a1a6148ce0e4e88b0e59ee677b2b, type: 3}
+  - key: var_U_.png
+    sprite: {fileID: 21300000, guid: 65011cc8c6f1e0b46846d2a281f33050, type: 3}
+  - key: var_U_
+    sprite: {fileID: 21300000, guid: 65011cc8c6f1e0b46846d2a281f33050, type: 3}
+  - key: var_uf.png
+    sprite: {fileID: 21300000, guid: 24acc0d7f6d33904096f627faa8fcf1f, type: 3}
+  - key: var_uf
+    sprite: {fileID: 21300000, guid: 24acc0d7f6d33904096f627faa8fcf1f, type: 3}
+  - key: var_UQA.png
+    sprite: {fileID: 21300000, guid: a7abc6bce3f73324ea1cfe1f1e04ab07, type: 3}
+  - key: var_UQA
+    sprite: {fileID: 21300000, guid: a7abc6bce3f73324ea1cfe1f1e04ab07, type: 3}
+  - key: var_Uv.png
+    sprite: {fileID: 21300000, guid: 03d7ab50e21b95f4ba42bb90a788b558, type: 3}
+  - key: var_Uv
+    sprite: {fileID: 21300000, guid: 03d7ab50e21b95f4ba42bb90a788b558, type: 3}
+  - key: var_vQA.png
+    sprite: {fileID: 21300000, guid: 4499baf31ea1e56449fadc6d222e408a, type: 3}
+  - key: var_vQA
+    sprite: {fileID: 21300000, guid: 4499baf31ea1e56449fadc6d222e408a, type: 3}
+  - key: var_vx.png
+    sprite: {fileID: 21300000, guid: 656a7c87009daa745987b461c47112e7, type: 3}
+  - key: var_vx
+    sprite: {fileID: 21300000, guid: 656a7c87009daa745987b461c47112e7, type: 3}
+  - key: var_Wf.png
+    sprite: {fileID: 21300000, guid: 0a4765625304d284b87bf26351297112, type: 3}
+  - key: var_Wf
+    sprite: {fileID: 21300000, guid: 0a4765625304d284b87bf26351297112, type: 3}
+  - key: var_wv.png
+    sprite: {fileID: 21300000, guid: 9b274eb364a9db94cb33d957ae2defc0, type: 3}
+  - key: var_wv
+    sprite: {fileID: 21300000, guid: 9b274eb364a9db94cb33d957ae2defc0, type: 3}
+  - key: var_xf.png
+    sprite: {fileID: 21300000, guid: e5b1e6f97e7282940988bdae5f7a80bc, type: 3}
+  - key: var_xf
+    sprite: {fileID: 21300000, guid: e5b1e6f97e7282940988bdae5f7a80bc, type: 3}
+  - key: var_XG.png
+    sprite: {fileID: 21300000, guid: f9f177aa4213095459f77f48cb36c026, type: 3}
+  - key: var_XG
+    sprite: {fileID: 21300000, guid: f9f177aa4213095459f77f48cb36c026, type: 3}
+  - key: var_XQA.png
+    sprite: {fileID: 21300000, guid: 42ce964e32b55b64faa0e2fd5c00a94c, type: 3}
+  - key: var_XQA
+    sprite: {fileID: 21300000, guid: 42ce964e32b55b64faa0e2fd5c00a94c, type: 3}
+  - key: var_Xx.png
+    sprite: {fileID: 21300000, guid: 7c43cfb08d0a7fd479ebcbefeb1a480c, type: 3}
+  - key: var_Xx
+    sprite: {fileID: 21300000, guid: 7c43cfb08d0a7fd479ebcbefeb1a480c, type: 3}
+  - key: var_yEA.png
+    sprite: {fileID: 21300000, guid: ed2725f114d57bb4b897006782fcf022, type: 3}
+  - key: var_yEA
+    sprite: {fileID: 21300000, guid: ed2725f114d57bb4b897006782fcf022, type: 3}
+  - key: var_yf.png
+    sprite: {fileID: 21300000, guid: 8190d164715fa7b43ad30d0c528555b6, type: 3}
+  - key: var_yf
+    sprite: {fileID: 21300000, guid: 8190d164715fa7b43ad30d0c528555b6, type: 3}
+  - key: var_yQA.png
+    sprite: {fileID: 21300000, guid: fd25101392e3629438fba25b3bb09f15, type: 3}
+  - key: var_yQA
+    sprite: {fileID: 21300000, guid: fd25101392e3629438fba25b3bb09f15, type: 3}
+  - key: var_Yv.png
+    sprite: {fileID: 21300000, guid: f4cd75609102fbb4bad6069889d99eea, type: 3}
+  - key: var_Yv
+    sprite: {fileID: 21300000, guid: f4cd75609102fbb4bad6069889d99eea, type: 3}
+  - key: var_Z_.jpeg
+    sprite: {fileID: 21300000, guid: d3842f8cb7801c14ba94aac797f8cb03, type: 3}
+  - key: var_Z_
+    sprite: {fileID: 21300000, guid: d3842f8cb7801c14ba94aac797f8cb03, type: 3}
+  - key: var_Zf.png
+    sprite: {fileID: 21300000, guid: 1857add7dc9056f47981783f47c8709e, type: 3}
+  - key: var_Zf
+    sprite: {fileID: 21300000, guid: 1857add7dc9056f47981783f47c8709e, type: 3}
+  - key: var_zqA.png
+    sprite: {fileID: 21300000, guid: b335805c00c484e49944c4f16581edc9, type: 3}
+  - key: var_zqA
+    sprite: {fileID: 21300000, guid: b335805c00c484e49944c4f16581edc9, type: 3}

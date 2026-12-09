@@ -1,0 +1,334 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d265f0e8a9134e438ff4d0e5b7909462, type: 3}
+  m_Name: Lesson2Lines
+  m_EditorClassIdentifier: 
+  storyId: lesson2
+  headerTitleEn: LUNA, LET'S PLAY!
+  headerTitleZh: "LUNA\uFF0C\u4E00\u8D77\u6765\u73A9\u5427\uFF01"
+  titleEn: "Luna, let\u2019s play!"
+  titleZh: "Luna\uFF0C\u4E00\u8D77\u6765\u73A9\u5427\uFF01"
+  endingEn: One happy puppy!
+  endingZh: "\u5C0F\u72D7\u73A9\u5F97\u771F\u5F00\u5FC3\uFF01"
+  lines:
+  - beatId: relay-luna-up
+    en: Luna is up.
+    zh: "Luna \u8D77\u5E8A\u5566\u3002"
+    audioEn: en_relay-luna-up.mp3
+    audioZh: zh_relay-luna-up.mp3
+    speaker: narrator
+  - beatId: relay-what-to-do
+    en: What can I do?
+    zh: "\u6211\u53EF\u4EE5\u505A\u4EC0\u4E48\u5462\uFF1F"
+    audioEn: en_relay-what-to-do.mp3
+    audioZh: zh_relay-what-to-do.mp3
+    speaker: luna
+  - beatId: relay-new-toy
+    en: A new toy!
+    zh: "\u4E00\u4E2A\u65B0\u73A9\u5177\uFF01"
+    audioEn: en_relay-new-toy.mp3
+    audioZh: zh_relay-new-toy.mp3
+    speaker: narrator
+  - beatId: relay-meet-puppy
+    en: This is Puppy.
+    zh: "\u8FD9\u662F\u5C0F\u72D7\u3002"
+    audioEn: en_relay-meet-puppy.mp3
+    audioZh: zh_relay-meet-puppy.mp3
+    speaker: luna
+  - beatId: relay-puppy-wants-play
+    en: Puppy wants to play.
+    zh: "\u5C0F\u72D7\u4E5F\u60F3\u73A9\u3002"
+    audioEn: en_relay-puppy-wants-play.mp3
+    audioZh: zh_relay-puppy-wants-play.mp3
+    speaker: narrator
+  - beatId: relay-friends
+    en: Come and play with us!
+    zh: "\u6765\u548C\u6211\u4EEC\u4E00\u8D77\u73A9\u5427\uFF01"
+    audioEn: en_relay-friends.mp3
+    audioZh: zh_relay-friends.mp3
+    speaker: luna
+  - beatId: relay-bear-there
+    en: Here is Bear.
+    zh: "\u5C0F\u718A\u5728\u8FD9\u513F\u3002"
+    audioEn: en_relay-bear-there.mp3
+    audioZh: zh_relay-bear-there.mp3
+    speaker: narrator
+  - beatId: relay-hello-puppy
+    en: Hi, Puppy!
+    zh: "\u4F60\u597D\uFF0C\u5C0F\u72D7\uFF01"
+    audioEn: en_relay-hello-puppy.mp3
+    audioZh: zh_relay-hello-puppy.mp3
+    speaker: toy
+  - beatId: relay-ball
+    en: Here is the ball.
+    zh: "\u5C0F\u7403\u5728\u8FD9\u513F\u3002"
+    audioEn: en_relay-ball.mp3
+    audioZh: zh_relay-ball.mp3
+    speaker: narrator
+  - beatId: relay-ball-bounces
+    en: Up goes the ball!
+    zh: "\u5C0F\u7403\u5F39\u8D77\u6765\u5566\uFF01"
+    audioEn: en_relay-ball-bounces.mp3
+    audioZh: zh_relay-ball-bounces.mp3
+    speaker: narrator
+  - beatId: relay-ball-check
+    en: "Which word says \u201Cball\u201D?"
+    zh: "\u54EA\u4E2A\u5355\u8BCD\u5FF5 ball\uFF1F"
+    audioEn: en_relay-find-ball.mp3
+    audioZh: zh_relay-find-ball.mp3
+    speaker: 
+  - beatId: relay-toy-walks
+    en: The toy can walk.
+    zh: "\u53D1\u6761\u5C0F\u4EBA\u4F1A\u8D70\u8DEF\u3002"
+    audioEn: en_relay-toy-walks.mp3
+    audioZh: zh_relay-toy-walks.mp3
+    speaker: narrator
+  - beatId: relay-can-walk
+    en: I can walk.
+    zh: I can walk.
+    audioEn: en_relay-can-walk.mp3
+    audioZh: zh_relay-can-walk.mp3
+    speaker: toy
+  - beatId: relay-walk-to-ball
+    en: He walks to the ball.
+    zh: "\u4ED6\u8D70\u5230\u5C0F\u7403\u65C1\u8FB9\u3002"
+    audioEn: en_relay-walk-to-ball.mp3
+    audioZh: zh_relay-walk-to-ball.mp3
+    speaker: narrator
+  - beatId: relay-walk-check
+    en: Which picture shows the toy walking?
+    zh: "\u54EA\u5F20\u56FE\u91CC\u7684\u53D1\u6761\u5C0F\u4EBA\u5728\u8D70\u8DEF\uFF1F"
+    audioEn: en_relay-walk-question.mp3
+    audioZh: zh_relay-walk-question.mp3
+    speaker: 
+  - beatId: relay-walks-back
+    en: The toy walks back.
+    zh: "\u53D1\u6761\u5C0F\u4EBA\u8D70\u56DE\u6765\u4E86\u3002"
+    audioEn: en_relay-walks-back.mp3
+    audioZh: zh_relay-walks-back.mp3
+    speaker: narrator
+  - beatId: relay-can-run
+    en: I can run, too.
+    zh: I can run, too.
+    audioEn: en_relay-can-run.mp3
+    audioZh: zh_relay-can-run.mp3
+    speaker: toy
+  - beatId: relay-toy-runs
+    en: The toy can run.
+    zh: "\u53D1\u6761\u5C0F\u4EBA\u4E5F\u4F1A\u8DD1\u3002"
+    audioEn: en_relay-toy-runs.mp3
+    audioZh: zh_relay-toy-runs.mp3
+    speaker: narrator
+  - beatId: relay-too-far
+    en: He runs too far!
+    zh: "\u4ED6\u8DD1\u8FC7\u5934\u5566\uFF01"
+    audioEn: en_relay-too-far.mp3
+    audioZh: zh_relay-too-far.mp3
+    speaker: narrator
+  - beatId: relay-run-check
+    en: Which picture shows the toy running?
+    zh: "\u54EA\u5F20\u56FE\u91CC\u7684\u53D1\u6761\u5C0F\u4EBA\u5728\u8DD1\uFF1F"
+    audioEn: en_relay-run-question.mp3
+    audioZh: zh_relay-run-question.mp3
+    speaker: 
+  - beatId: relay-dog-can-run
+    en: Puppy can run.
+    zh: "\u5C0F\u72D7\u4F1A\u8DD1\u3002"
+    audioEn: en_relay-dog-can-run.mp3
+    audioZh: zh_relay-dog-can-run.mp3
+    speaker: narrator
+  - beatId: relay-dog-runs
+    en: Puppy runs fast.
+    zh: "\u5C0F\u72D7\u8DD1\u5F97\u771F\u5FEB\u3002"
+    audioEn: en_relay-dog-runs.mp3
+    audioZh: zh_relay-dog-runs.mp3
+    speaker: narrator
+  - beatId: relay-practice-question
+    en: Can you tell Puppy to run?
+    zh: "\u4F60\u80FD\u53EB\u5C0F\u72D7\u8DD1\u8D77\u6765\u5417\uFF1F"
+    audioEn: en_relay-practice-question.mp3
+    audioZh: zh_relay-practice-question.mp3
+    speaker: narrator
+  - beatId: relay-practice-run
+    en: Run!
+    zh: Run!
+    audioEn: en_relay-practice-run.mp3
+    audioZh: zh_relay-practice-run.mp3
+    speaker: luna
+  - beatId: relay-practice-question
+    en: Run!
+    zh: Run!
+    audioEn: en_relay-practice-run.mp3
+    audioZh: zh_relay-practice-run.mp3
+    speaker: 
+  - beatId: relay-practice-result
+    en: Run, Puppy, run!
+    zh: "\u8DD1\u5440\uFF0C\u5C0F\u72D7\uFF0C\u8DD1\u5440\uFF01"
+    audioEn: en_relay-practice-result.mp3
+    audioZh: zh_relay-practice-result.mp3
+    speaker: luna
+  - beatId: relay-bear-shows
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_relay-bear-shows.mp3
+    audioZh: zh_relay-bear-shows.mp3
+    speaker: narrator
+  - beatId: relay-bear-shows
+    en: Can you help Bear?
+    zh: "\u80FD\u5E2E\u5E2E\u5C0F\u718A\u5417\uFF1F"
+    audioEn: en_relay-bear-shows.mp3
+    audioZh: zh_relay-bear-shows.mp3
+    speaker: 
+  - beatId: relay-bear-can-stop
+    en: I can stop the ball!
+    zh: "\u6211\u80FD\u8BA9\u5C0F\u7403\u505C\u4E0B\u6765\uFF01"
+    audioEn: en_relay-bear-can-stop.mp3
+    audioZh: zh_relay-bear-can-stop.mp3
+    speaker: bear
+  - beatId: relay-bear-stops
+    en: Bear stops the ball.
+    zh: "\u5C0F\u718A\u8BA9\u7403\u505C\u4E0B\u6765\u4E86\u3002"
+    audioEn: en_relay-bear-stops.mp3
+    audioZh: zh_relay-bear-stops.mp3
+    speaker: narrator
+  - beatId: relay-roll-back
+    en: The ball rolls back.
+    zh: "\u5C0F\u7403\u6EDA\u56DE\u6765\u5566\u3002"
+    audioEn: en_relay-roll-back.mp3
+    audioZh: zh_relay-roll-back.mp3
+    speaker: narrator
+  - beatId: relay-come-here
+    en: Come here, everyone!
+    zh: "\u5927\u5BB6\u8FC7\u6765\u5440\uFF01"
+    audioEn: en_relay-come-here.mp3
+    audioZh: zh_relay-come-here.mp3
+    speaker: luna
+  - beatId: relay-play
+    en: "Let\u2019s play together!"
+    zh: "\u6211\u4EEC\u4E00\u8D77\u73A9\u5427\uFF01"
+    audioEn: en_relay-play.mp3
+    audioZh: zh_relay-play.mp3
+    speaker: luna
+  - beatId: relay-play-goal
+    en: "Let\u2019s get the ball to Bear!"
+    zh: "\u6211\u4EEC\u4E00\u8D77\u628A\u7403\u9001\u7ED9\u5C0F\u718A\u5427\uFF01"
+    audioEn: en_relay-play-goal.mp3
+    audioZh: zh_relay-play-goal.mp3
+    speaker: luna
+  - beatId: relay-toy-ready
+    en: Toy, you go first!
+    zh: "\u53D1\u6761\u5C0F\u4EBA\uFF0C\u4F60\u5148\u6765\uFF01"
+    audioEn: en_relay-toy-ready.mp3
+    audioZh: zh_relay-toy-ready.mp3
+    speaker: luna
+  - beatId: relay-help-luna
+    en: Can you tell Toy to walk?
+    zh: "\u4F60\u80FD\u53EB\u53D1\u6761\u5C0F\u4EBA\u8D70\u8D77\u6765\u5417\uFF1F"
+    audioEn: en_relay-help-luna.mp3
+    audioZh: zh_relay-help-luna.mp3
+    speaker: narrator
+  - beatId: relay-walk
+    en: Walk!
+    zh: Walk!
+    audioEn: en_relay-walk.mp3
+    audioZh: zh_relay-walk.mp3
+    speaker: luna
+  - beatId: relay-help-luna
+    en: Walk!
+    zh: Walk!
+    audioEn: en_relay-walk.mp3
+    audioZh: zh_relay-walk.mp3
+    speaker: 
+  - beatId: relay-walk-command
+    en: Walk to the ball.
+    zh: "\u8D70\u5230\u5C0F\u7403\u65C1\u8FB9\u3002"
+    audioEn: en_relay-walk-command.mp3
+    audioZh: zh_relay-walk-command.mp3
+    speaker: luna
+  - beatId: relay-stop-by-ball
+    en: He stops by the ball.
+    zh: "\u4ED6\u5728\u5C0F\u7403\u65C1\u8FB9\u505C\u4F4F\u4E86\u3002"
+    audioEn: en_relay-stop-by-ball.mp3
+    audioZh: zh_relay-stop-by-ball.mp3
+    speaker: narrator
+  - beatId: relay-kick-ball
+    en: The ball rolls to Puppy.
+    zh: "\u5C0F\u7403\u6EDA\u5411\u5C0F\u72D7\u3002"
+    audioEn: en_relay-kick-ball.mp3
+    audioZh: zh_relay-kick-ball.mp3
+    speaker: narrator
+  - beatId: relay-ball-stopped
+    en: The ball is by Puppy.
+    zh: "\u7403\u505C\u5728\u5C0F\u72D7\u65C1\u8FB9\u3002"
+    audioEn: en_relay-ball-stopped.mp3
+    audioZh: zh_relay-ball-stopped.mp3
+    speaker: narrator
+  - beatId: relay-dog-ready
+    en: Puppy, your turn!
+    zh: "\u5C0F\u72D7\uFF0C\u8F6E\u5230\u4F60\u5566\uFF01"
+    audioEn: en_relay-dog-ready.mp3
+    audioZh: zh_relay-dog-ready.mp3
+    speaker: luna
+  - beatId: relay-your-turn
+    en: Puppy is ready.
+    zh: "\u5C0F\u72D7\u51C6\u5907\u597D\u4E86\u3002"
+    audioEn: en_relay-your-turn.mp3
+    audioZh: zh_relay-your-turn.mp3
+    speaker: narrator
+  - beatId: relay-run-prompt
+    en: Run!
+    zh: Run!
+    audioEn: en_relay-run.mp3
+    audioZh: zh_relay-run.mp3
+    speaker: 
+  - beatId: relay-go-dog
+    en: Puppy is running!
+    zh: "\u5C0F\u72D7\u8DD1\u8D77\u6765\u5566\uFF01"
+    audioEn: en_relay-go-dog.mp3
+    audioZh: zh_relay-go-dog.mp3
+    speaker: narrator
+  - beatId: relay-roll-to-bear
+    en: The ball rolls to Bear.
+    zh: "\u5C0F\u7403\u6EDA\u5230\u5C0F\u718A\u90A3\u91CC\u3002"
+    audioEn: en_relay-roll-to-bear.mp3
+    audioZh: zh_relay-roll-to-bear.mp3
+    speaker: narrator
+  - beatId: relay-bear-gets
+    en: I have the ball!
+    zh: "\u6211\u62FF\u5230\u7403\u5566\uFF01"
+    audioEn: en_relay-bear-gets.mp3
+    audioZh: zh_relay-bear-gets.mp3
+    speaker: bear
+  - beatId: relay-back-to-luna
+    en: Here comes the ball, Luna!
+    zh: "Luna\uFF0C\u7403\u98DE\u6765\u5566\uFF01"
+    audioEn: en_relay-back-to-luna.mp3
+    audioZh: zh_relay-back-to-luna.mp3
+    speaker: bear
+  - beatId: relay-luna-catches
+    en: I have the ball!
+    zh: "\u6211\u63A5\u5230\u7403\u5566\uFF01"
+    audioEn: en_relay-luna-catches.mp3
+    audioZh: zh_relay-luna-catches.mp3
+    speaker: luna
+  - beatId: relay-tease-puppy
+    en: Look at the ball, Puppy!
+    zh: "\u5C0F\u72D7\uFF0C\u770B\u770B\u8FD9\u4E2A\u7403\uFF01"
+    audioEn: en_relay-tease-puppy.mp3
+    audioZh: zh_relay-tease-puppy.mp3
+    speaker: luna
+  - beatId: relay-played
+    en: We did it!
+    zh: "\u6211\u4EEC\u505A\u5230\u5566\uFF01"
+    audioEn: en_relay-played.mp3
+    audioZh: zh_relay-played.mp3
+    speaker: luna

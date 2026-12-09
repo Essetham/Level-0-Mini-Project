@@ -1,0 +1,6 @@
+{
+    "name": "L0Demo.SceneBook.Runtime",
+    "rootNamespace": "L0Demo.SceneBook",
+    "references": ["Unity.RenderPipelines.Universal.Runtime", "UnityEngine.UI"],
+    "autoReferenced": true
+}

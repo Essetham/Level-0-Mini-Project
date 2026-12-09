@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9a927eee70247de933444e6a142c86e, type: 3}
+  m_Name: Lesson1Popups
+  m_EditorClassIdentifier: 
+  storyId: lesson1
+  instructionEn: Choose the right one
+  instructionZh: "\u9009\u4E00\u5F20\u56FE"
+  audioToTextInstructionEn: Choose the right word
+  audioToTextInstructionZh: "\u9009\u51FA\u5BF9\u5E94\u7684\u8BCD"
+  matchInstructionEn: Tap the matching picture
+  matchInstructionZh: "\u70B9\u51FA\u5BF9\u5E94\u7684\u56FE"
+  speechGoalEn: Say it
+  speechGoalZh: "\u8BF4\u51FA\u6765"
+  endingHomeEn: Back to lessons
+  endingHomeZh: "\u8FD4\u56DE\u4E66\u67B6"
+  endingReplayEn: Play again
+  endingReplayZh: "\u518D\u73A9\u4E00\u6B21"
+  popups:
+  - beatId: sleep
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: Luna is sleeping.
+    correctZh: "Luna \u5728\u7761\u89C9\u3002"
+    correctAudioEn: en_wake-sleep-found.mp3
+    correctAudioZh: zh_wake-sleep-found.mp3
+    choices:
+    - id: awake
+      labelEn: Luna sitting up
+      labelZh: "Luna \u5750\u8D77\u6765\u4E86"
+      audioEn: 
+      audioZh: 
+    - id: sleep
+      labelEn: Luna sleeping
+      labelZh: "Luna \u5728\u7761\u89C9"
+      audioEn: 
+      audioZh: 
+  - beatId: sun
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: You found the sun!
+    correctZh: "\u4F60\u627E\u5230\u592A\u9633\u5566\uFF01"
+    correctAudioEn: en_wake-sun-found.mp3
+    correctAudioZh: zh_wake-sun-found.mp3
+    choices:
+    - id: sun
+      labelEn: Sun
+      labelZh: "\u592A\u9633"
+      audioEn: 
+      audioZh: 
+    - id: moon
+      labelEn: Moon
+      labelZh: "\u6708\u4EAE"
+      audioEn: 
+      audioZh: 
+  - beatId: bear-choice
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: You found Bear!
+    correctZh: "\u4F60\u627E\u5230\u5C0F\u718A\u5566\uFF01"
+    correctAudioEn: en_wake-bear-found.mp3
+    correctAudioZh: zh_wake-bear-found.mp3
+    choices:
+    - id: toy
+      labelEn: Wind-up toy
+      labelZh: "\u53D1\u6761\u5C0F\u4EBA"
+      audioEn: 
+      audioZh: 
+    - id: bear
+      labelEn: Bear
+      labelZh: "\u5C0F\u718A"
+      audioEn: 
+      audioZh: 
+  - beatId: wake-say-with-me
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you say it with me?
+    promptZh: "\u4F60\u80FD\u8DDF\u6211\u4E00\u8D77\u8BF4\u5417\uFF1F"
+    promptAudioEn: en_wake-say-with-me.mp3
+    promptAudioZh: zh_wake-say-with-me.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: wake-again
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you say it again?
+    promptZh: "\u4F60\u80FD\u518D\u8BF4\u4E00\u6B21\u5417\uFF1F"
+    promptAudioEn: en_wake-again.mp3
+    promptAudioZh: zh_wake-again.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: wake-one-more
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you call to Luna one more time?
+    promptZh: "\u4F60\u80FD\u518D\u53EB Luna \u4E00\u6B21\u5417\uFF1F"
+    promptAudioEn: en_wake-one-more.mp3
+    promptAudioZh: zh_wake-one-more.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []

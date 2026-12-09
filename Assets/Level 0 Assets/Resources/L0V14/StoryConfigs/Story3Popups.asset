@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9a927eee70247de933444e6a142c86e, type: 3}
+  m_Name: Story3Popups
+  m_EditorClassIdentifier: 
+  storyId: story3
+  instructionEn: Choose the right one
+  instructionZh: "\u9009\u4E00\u5F20\u56FE"
+  audioToTextInstructionEn: Choose the right word
+  audioToTextInstructionZh: "\u9009\u51FA\u5BF9\u5E94\u7684\u8BCD"
+  matchInstructionEn: Tap the matching picture
+  matchInstructionZh: "\u70B9\u51FA\u5BF9\u5E94\u7684\u56FE"
+  speechGoalEn: Say it
+  speechGoalZh: "\u8BF4\u51FA\u6765"
+  endingHomeEn: Back to lessons
+  endingHomeZh: "\u8FD4\u56DE\u4E66\u67B6"
+  endingReplayEn: Play again
+  endingReplayZh: "\u518D\u73A9\u4E00\u6B21"
+  popups:
+  - beatId: bedtime-match-choice
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: Close and sleep. Well done!
+    correctZh: "\u5173\u4E0A\uFF0C\u7761\u89C9\u3002\u90FD\u914D\u5BF9\u5566\uFF01"
+    correctAudioEn: en_bedtime-close-yes.mp3
+    correctAudioZh: zh_bedtime-close-yes.mp3
+    choices:
+    - id: close
+      labelEn: Close
+      labelZh: Close
+      audioEn: en_bedtime-match-close.mp3
+      audioZh: zh_bedtime-match-close.mp3
+    - id: sleep
+      labelEn: Sleep
+      labelZh: Sleep
+      audioEn: en_bedtime-match-sleep.mp3
+      audioZh: zh_bedtime-match-sleep.mp3
+  - beatId: bedtime-night-choice
+    instructionEn: 
+    instructionZh: 
+    promptEn: 
+    promptZh: 
+    promptAudioEn: 
+    promptAudioZh: 
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: They say good night.
+    correctZh: "\u4ED6\u4EEC\u5728\u4E92\u9053\u665A\u5B89\u3002"
+    correctAudioEn: en_bedtime-night-yes.mp3
+    correctAudioZh: zh_bedtime-night-yes.mp3
+    choices:
+    - id: wake-up
+      labelEn: Luna gets up in the morning
+      labelZh: "Luna \u5728\u65E9\u6668\u81EA\u5DF1\u8D77\u5E8A"
+      audioEn: 
+      audioZh: 
+    - id: good-night
+      labelEn: Toy and Luna say good night under the moon
+      labelZh: "\u6708\u4EAE\u4E0B\uFF0C\u5C0F\u4EBA\u548C Luna \u4E92\u9053\u665A\u5B89"
+      audioEn: 
+      audioZh: 
+  - beatId: bedtime-say-to-toy
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you say good night to Toy?
+    promptZh: "\u4F60\u80FD\u5BF9\u53D1\u6761\u5C0F\u4EBA\u8BF4\u665A\u5B89\u5417\uFF1F"
+    promptAudioEn: en_bedtime-say-to-toy.mp3
+    promptAudioZh: zh_bedtime-say-to-toy.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: bedtime-say-to-bear
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you say good night to Bear?
+    promptZh: "\u4F60\u80FD\u5BF9\u5C0F\u718A\u8BF4\u665A\u5B89\u5417\uFF1F"
+    promptAudioEn: en_bedtime-say-to-bear.mp3
+    promptAudioZh: zh_bedtime-say-to-bear.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []
+  - beatId: bedtime-night-luna
+    instructionEn: 
+    instructionZh: 
+    promptEn: Can you say good night to Luna?
+    promptZh: "\u4F60\u80FD\u5BF9 Luna \u8BF4\u665A\u5B89\u5417\uFF1F"
+    promptAudioEn: en_bedtime-night-luna.mp3
+    promptAudioZh: zh_bedtime-night-luna.mp3
+    speechGoalEn: 
+    speechGoalZh: 
+    correctEn: 
+    correctZh: 
+    correctAudioEn: 
+    correctAudioZh: 
+    choices: []

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/L0Demo.unity
+    guid: c518091ec5278e44f8f7f0919bee5880
+  - enabled: 1
+    path: Assets/Level 0 Assets/SceneBook/Scenes/L0SceneBookDemo.unity
+    guid: b1e00000000000000000000000000009
+  - enabled: 0
+    path: Assets/Level 0 Assets/Scenes/L0StoryVerticalSlice.unity
+    guid: facf9b52cf59267438edaa1d1b2767af
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/V14/L0Story1.unity
+    guid: 582820b5d6dd0e74893f4c8aeae7a5b5
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/V14/L0Story2.unity
+    guid: 6dd93b9c634085649a3f3b5a44e3c40f
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/V14/L0Story3.unity
+    guid: e13eb556aa9816c4fa89034b2dc43c21
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/V14/L0MiniWorld.unity
+    guid: 2d99cdf734593ef44a06a0233d25efdc
+  - enabled: 1
+    path: Assets/Level 0 Assets/Scenes/V14/L0SmallTheater.unity
+    guid: 882287a798bb05344b2fac234972d927
+  m_configObjects: {}

@@ -1,0 +1,4572 @@
+{
+ "kU": {
+  "id": "lesson1",
+  "title": {
+   "en": "Wake up, Luna!",
+   "zh": "Luna，起床啦！"
+  },
+  "words": [
+   "sleep",
+   "sun",
+   "bear",
+   "wake-up"
+  ],
+  "nodes": [
+   {
+    "id": "wake-act-1",
+    "titleEn": "Morning in Luna’s Room",
+    "titleZh": "Luna 房间的早晨",
+    "wordIds": [
+     "sun",
+     "sleep",
+     "bear"
+    ],
+    "phase": "sleeping",
+    "stateAfter": {
+     "curtainOpen": true
+    },
+    "steps": [
+     {
+      "type": "scene",
+      "name": "wake-morning",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 900
+       },
+       {
+        "type": "line",
+        "id": "wake-opening",
+        "en": "Good morning!",
+        "zh": "早上好！",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "shot",
+        "target": "wake-luna",
+        "durationMs": 1180,
+        "holdMs": 1180
+       },
+       {
+        "type": "line",
+        "id": "wake-meet-luna",
+        "en": "This is Luna.",
+        "zh": "这是 Luna。",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1180
+       },
+       {
+        "type": "line",
+        "id": "wake-sleeping",
+        "en": "Luna is sleeping.",
+        "zh": "Luna 在睡觉。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "shot",
+        "target": "wake-sleepers",
+        "durationMs": 1230,
+        "holdMs": 1160
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-sleeping",
+        "en": "Bear is sleeping, too.",
+        "zh": "小熊也在睡觉。",
+        "words": [
+         "bear",
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "emphasis": "bear"
+       },
+       {
+        "type": "wait",
+        "ms": 1200
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "sleep",
+      "model": {
+       "type": "line",
+       "id": "wake-sleep-picture",
+       "en": "Which picture shows Luna sleeping?",
+       "zh": "哪张图里的 Luna 在睡觉？",
+       "words": [
+        "sleep"
+       ],
+       "speaker": "narrator",
+       "picturePrompt": {
+        "target": {
+         "en": "Luna is sleeping.",
+         "zh": "Luna 在睡觉。"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "wake-sleep-found",
+       "en": "Luna is sleeping.",
+       "zh": "Luna 在睡觉。",
+       "words": [
+        "sleep"
+       ],
+       "speaker": "narrator",
+       "emphasis": "luna"
+      },
+      "answer": "sleep",
+      "choices": [
+       {
+        "id": "awake",
+        "art": "awake",
+        "labelEn": "Luna sitting up",
+        "labelZh": "Luna 坐起来了"
+       },
+       {
+        "id": "sleep",
+        "art": "sleep",
+        "labelEn": "Luna sleeping",
+        "labelZh": "Luna 在睡觉"
+       }
+      ],
+      "revealMs": 620,
+      "guided": true
+     },
+     {
+      "type": "shot",
+      "target": "wake-window",
+      "durationMs": 1650,
+      "holdMs": 1200
+     },
+     {
+      "type": "line",
+      "id": "wake-curtain",
+      "en": "Where is the sun?",
+      "zh": "太阳在哪儿？",
+      "words": [
+       "sun"
+      ],
+      "speaker": "narrator"
+     },
+     {
+      "type": "wait",
+      "ms": 1050
+     },
+     {
+      "type": "line",
+      "id": "wake-tap-curtain",
+      "en": "Can you let the sun in?",
+      "zh": "能让太阳进来吗？",
+      "words": [
+       "sun"
+      ],
+      "speaker": "narrator",
+      "emphasis": "curtain"
+     },
+     {
+      "type": "click",
+      "target": "curtain",
+      "guideId": "wake-tap-curtain",
+      "hintEn": "Can you let the sun in?",
+      "hintZh": "能让太阳进来吗？",
+      "words": [
+       "sun"
+      ],
+      "prompt": {
+       "type": "line",
+       "id": "wake-tap-curtain",
+       "en": "Can you let the sun in?",
+       "zh": "能让太阳进来吗？",
+       "words": [
+        "sun"
+       ],
+       "speaker": "narrator",
+       "emphasis": "curtain"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "curtain-open",
+      "lines": []
+     },
+     {
+      "type": "scene",
+      "name": "wake-sun-focus",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 680
+       },
+       {
+        "type": "line",
+        "id": "wake-sun",
+        "en": "There is the sun!",
+        "zh": "太阳出来啦！",
+        "words": [
+         "sun"
+        ],
+        "speaker": "narrator",
+        "emphasis": "sun"
+       },
+       {
+        "type": "wait",
+        "ms": 1140
+       },
+       {
+        "type": "line",
+        "id": "wake-sun-bright",
+        "en": "The sun is bright.",
+        "zh": "太阳亮亮的。",
+        "words": [
+         "sun"
+        ],
+        "speaker": "narrator",
+        "emphasis": "sun"
+       },
+       {
+        "type": "wait",
+        "ms": 1200
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "sun",
+      "model": {
+       "type": "line",
+       "id": "wake-sun-picture",
+       "en": "Which one is “sun”?",
+       "zh": "哪一个是太阳？",
+       "words": [
+        "sun"
+       ],
+       "speaker": "narrator",
+       "picturePrompt": {
+        "target": {
+         "en": "The sun.",
+         "zh": "太阳。"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "wake-sun-found",
+       "en": "You found the sun!",
+       "zh": "你找到太阳啦！",
+       "words": [
+        "sun"
+       ],
+       "speaker": "narrator",
+       "emphasis": "sun"
+      },
+      "answer": "sun",
+      "choices": [
+       {
+        "id": "sun",
+        "art": "sun",
+        "labelEn": "Sun",
+        "labelZh": "太阳"
+       },
+       {
+        "id": "moon",
+        "art": "moon",
+        "labelEn": "Moon",
+        "labelZh": "月亮"
+       }
+      ],
+      "revealMs": 620,
+      "mode": "text-to-picture"
+     },
+     {
+      "type": "shot",
+      "target": "wake-sun-bedroom",
+      "durationMs": 1550,
+      "holdMs": 1200
+     },
+     {
+      "type": "scene",
+      "name": "wake-sun-stretch",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 350
+       },
+       {
+        "type": "line",
+        "id": "wake-sun-up",
+        "en": "The sun is up.",
+        "zh": "太阳升起来了。",
+        "words": [
+         "sun"
+        ],
+        "speaker": "narrator",
+        "emphasis": "sun"
+       },
+       {
+        "type": "wait",
+        "ms": 1160
+       },
+       {
+        "type": "line",
+        "id": "wake-sun-still",
+        "en": "Luna is still sleeping.",
+        "zh": "Luna 还在睡觉。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 650
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wake-act-2",
+    "titleEn": "The Toys Try",
+    "titleZh": "玩具们先试一试",
+    "wordIds": [
+     "sleep",
+     "bear",
+     "wake-up"
+    ],
+    "phase": "sleeping",
+    "stateAfter": {
+     "toyIntroduced": true,
+     "birdUsed": true
+    },
+    "steps": [
+     {
+      "type": "shot",
+      "target": "wake-toy-bear",
+      "durationMs": 1570,
+      "holdMs": 1200
+     },
+     {
+      "type": "line",
+      "id": "wake-tap-toy",
+      "en": "Can you help Toy?",
+      "zh": "能帮帮小人吗？",
+      "words": [],
+      "speaker": "narrator",
+      "emphasis": "toy"
+     },
+     {
+      "type": "click",
+      "target": "toy",
+      "guideId": "wake-tap-toy",
+      "hintEn": "Can you help Toy?",
+      "hintZh": "能帮帮小人吗？",
+      "words": [],
+      "prompt": {
+       "type": "line",
+       "id": "wake-tap-toy",
+       "en": "Can you help Toy?",
+       "zh": "能帮帮小人吗？",
+       "words": [],
+       "speaker": "narrator",
+       "emphasis": "toy"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "wake-toy-bear",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 720
+       },
+       {
+        "type": "line",
+        "id": "wake-toy-call",
+        "en": "Wake up, Bear!",
+        "zh": "Wake up, Bear!",
+        "words": [
+         "bear"
+        ],
+        "speaker": "toy",
+        "emphasis": "bear"
+       },
+       {
+        "type": "wait",
+        "ms": 1050
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-up",
+        "en": "Bear is up!",
+        "zh": "小熊起来啦！",
+        "words": [
+         "bear"
+        ],
+        "speaker": "narrator",
+        "emphasis": "bear"
+       },
+       {
+        "type": "wait",
+        "ms": 1150
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "bear-choice",
+      "model": {
+       "type": "line",
+       "id": "wake-bear-picture",
+       "en": "Which picture shows Bear?",
+       "zh": "哪张图里是小熊？",
+       "words": [
+        "bear"
+       ],
+       "speaker": "narrator",
+       "picturePrompt": {
+        "target": {
+         "en": "Bear.",
+         "zh": "小熊。"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "wake-bear-found",
+       "en": "You found Bear!",
+       "zh": "你找到小熊啦！",
+       "words": [
+        "bear"
+       ],
+       "speaker": "narrator",
+       "emphasis": "bear"
+      },
+      "answer": "bear",
+      "choices": [
+       {
+        "id": "toy",
+        "art": "morning-toy",
+        "labelEn": "Wind-up toy",
+        "labelZh": "发条小人"
+       },
+       {
+        "id": "bear",
+        "art": "bear-awake",
+        "labelEn": "Bear",
+        "labelZh": "小熊"
+       }
+      ],
+      "revealMs": 620
+     },
+     {
+      "type": "wait",
+      "ms": 1180
+     },
+     {
+      "type": "line",
+      "id": "wake-tap-bear",
+      "en": "Can you help Bear?",
+      "zh": "能帮帮小熊吗？",
+      "words": [
+       "bear"
+      ],
+      "speaker": "narrator",
+      "emphasis": "bear"
+     },
+     {
+      "type": "click",
+      "target": "bear",
+      "guideId": "wake-tap-bear",
+      "hintEn": "Can you help Bear?",
+      "hintZh": "能帮帮小熊吗？",
+      "words": [
+       "bear"
+      ],
+      "prompt": {
+       "type": "line",
+       "id": "wake-tap-bear",
+       "en": "Can you help Bear?",
+       "zh": "能帮帮小熊吗？",
+       "words": [
+        "bear"
+       ],
+       "speaker": "narrator",
+       "emphasis": "bear"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "shot",
+      "target": "wake-bear-bird",
+      "durationMs": 1480,
+      "holdMs": 710
+     },
+     {
+      "type": "scene",
+      "name": "wake-bear-bird",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 820
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-call",
+        "en": "Wake up, Bird!",
+        "zh": "Wake up, Bird!",
+        "words": [],
+        "speaker": "bear",
+        "emphasis": "bird"
+       },
+       {
+        "type": "wait",
+        "ms": 1080
+       },
+       {
+        "type": "line",
+        "id": "wake-bird-up",
+        "en": "Bird is up!",
+        "zh": "小鸟起来啦！",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "bird"
+       },
+       {
+        "type": "wait",
+        "ms": 1100
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "wake-bedside",
+      "durationMs": 1700,
+      "holdMs": 1200
+     },
+     {
+      "type": "line",
+      "id": "wake-try-luna",
+      "en": "Can they wake up Luna?",
+      "zh": "它们能叫醒 Luna 吗？",
+      "words": [],
+      "speaker": "narrator",
+      "emphasis": "luna"
+     },
+     {
+      "type": "wait",
+      "ms": 1060
+     },
+     {
+      "type": "scene",
+      "name": "wake-toys-try",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 970
+       },
+       {
+        "type": "line",
+        "id": "wake-toy-calls-luna",
+        "en": "Wake up, Luna!",
+        "zh": "Wake up, Luna!",
+        "words": [],
+        "speaker": "toy",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 840
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-calls-luna",
+        "en": "Wake up, Luna!",
+        "zh": "Wake up, Luna!",
+        "words": [],
+        "speaker": "bear",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1040
+       },
+       {
+        "type": "line",
+        "id": "wake-rolled-away",
+        "en": "Luna is still sleeping.",
+        "zh": "Luna 还在睡觉。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 420
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 760
+     },
+     {
+      "type": "line",
+      "id": "wake-bear-again",
+      "en": "Try again, Bear.",
+      "zh": "小熊，再试一次吧。",
+      "words": [
+       "bear"
+      ],
+      "speaker": "narrator",
+      "emphasis": "bear"
+     },
+     {
+      "type": "wait",
+      "ms": 1150
+     },
+     {
+      "type": "line",
+      "id": "wake-tap-bear",
+      "en": "Can you help Bear?",
+      "zh": "能帮帮小熊吗？",
+      "words": [
+       "bear"
+      ],
+      "speaker": "narrator",
+      "emphasis": "bear"
+     },
+     {
+      "type": "click",
+      "target": "bear",
+      "guideId": "wake-tap-bear",
+      "hintEn": "Can you help Bear?",
+      "hintZh": "能帮帮小熊吗？",
+      "words": [
+       "bear"
+      ],
+      "prompt": {
+       "type": "line",
+       "id": "wake-tap-bear",
+       "en": "Can you help Bear?",
+       "zh": "能帮帮小熊吗？",
+       "words": [
+        "bear"
+       ],
+       "speaker": "narrator",
+       "emphasis": "bear"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "wake-luna-hides",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1050
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-asks-luna",
+        "en": "Please wake up, Luna.",
+        "zh": "Please wake up, Luna.",
+        "words": [],
+        "speaker": "bear",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1130
+       },
+       {
+        "type": "line",
+        "id": "wake-luna-hiding",
+        "en": "Where is Luna?",
+        "zh": "Luna 在哪儿呢？",
+        "words": [],
+        "speaker": "narrator"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wake-act-3",
+    "titleEn": "Can You Wake Luna?",
+    "titleZh": "轮到你叫 Luna 起床啦",
+    "wordIds": [
+     "wake-up"
+    ],
+    "phase": "awake",
+    "stateAfter": {
+     "lunaJoined": true
+    },
+    "steps": [
+     {
+      "type": "scene",
+      "name": "wake-toys-stumped",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 380
+       },
+       {
+        "type": "line",
+        "id": "wake-stumped",
+        "en": "The toys need help.",
+        "zh": "玩具们需要帮忙。",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "wait",
+        "ms": 1100
+       },
+       {
+        "type": "line",
+        "id": "wake-handoff",
+        "en": "Help Luna wake up.",
+        "zh": "帮 Luna 起床吧。",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "wake-helpers",
+      "durationMs": 1560,
+      "holdMs": 0
+     },
+     {
+      "type": "scene",
+      "name": "wake-player-turn",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1120
+       },
+       {
+        "type": "line",
+        "id": "wake-toy-needs-you",
+        "en": "Can you help the toys?",
+        "zh": "你能帮帮玩具们吗？",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "wait",
+        "ms": 950
+       },
+       {
+        "type": "line",
+        "id": "wake-bear-magic-words",
+        "en": "Use your magic words!",
+        "zh": "用你的魔法咒语吧！",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "wait",
+        "ms": 1070
+       },
+       {
+        "type": "line",
+        "id": "wake-voice-magic",
+        "en": "Your voice has magic.",
+        "zh": "你的声音有魔法。",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "wait",
+        "ms": 1060
+       },
+       {
+        "type": "line",
+        "id": "wake-say-with-me",
+        "en": "Can you say it with me?",
+        "zh": "你能跟我一起说吗？",
+        "words": [],
+        "speaker": "narrator"
+       },
+       {
+        "type": "wait",
+        "ms": 940
+       },
+       {
+        "type": "line",
+        "id": "wake-model",
+        "en": "Wake up!",
+        "zh": "Wake up!",
+        "words": [],
+        "speaker": "narrator"
+       }
+      ]
+     },
+     {
+      "type": "speak",
+      "target": "wake-up",
+      "attempt": 1,
+      "model": {
+       "type": "line",
+       "id": "wake-model",
+       "en": "Wake up!",
+       "zh": "Wake up!",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "modelPresented": true,
+      "art": "sleep",
+      "prompt": {
+       "type": "line",
+       "id": "wake-say-with-me",
+       "en": "Can you say it with me?",
+       "zh": "你能跟我一起说吗？",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "wake-response-one",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 560
+       },
+       {
+        "type": "shot",
+        "target": "wake-bedside",
+        "durationMs": 1520,
+        "holdMs": 0
+       },
+       {
+        "type": "wait",
+        "ms": 1540
+       },
+       {
+        "type": "line",
+        "id": "wake-try-again",
+        "en": "Luna heard you!",
+        "zh": "Luna 听见你啦！",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1060
+       },
+       {
+        "type": "line",
+        "id": "wake-again",
+        "en": "Can you say it again?",
+        "zh": "你能再说一次吗？",
+        "words": [],
+        "speaker": "narrator"
+       }
+      ]
+     },
+     {
+      "type": "speak",
+      "target": "wake-up",
+      "attempt": 2,
+      "model": {
+       "type": "line",
+       "id": "wake-model",
+       "en": "Wake up!",
+       "zh": "Wake up!",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "modelPresented": false,
+      "art": "sleep",
+      "prompt": {
+       "type": "line",
+       "id": "wake-again",
+       "en": "Can you say it again?",
+       "zh": "你能再说一次吗？",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "questionPresented": true,
+      "mode": "text-to-speech"
+     },
+     {
+      "type": "scene",
+      "name": "wake-response-two",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 2250
+       },
+       {
+        "type": "line",
+        "id": "wake-luna-sits",
+        "en": "Luna is sitting up!",
+        "zh": "Luna 坐起来啦！",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1160
+       },
+       {
+        "type": "line",
+        "id": "wake-one-more",
+        "en": "Can you call to Luna one more time?",
+        "zh": "你能再叫 Luna 一次吗？",
+        "words": [],
+        "speaker": "narrator"
+       }
+      ]
+     },
+     {
+      "type": "speak",
+      "target": "wake-up",
+      "attempt": 3,
+      "model": {
+       "type": "line",
+       "id": "wake-model",
+       "en": "Wake up!",
+       "zh": "Wake up!",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "modelPresented": true,
+      "art": "awake",
+      "prompt": {
+       "type": "line",
+       "id": "wake-one-more",
+       "en": "Can you call to Luna one more time?",
+       "zh": "你能再叫 Luna 一次吗？",
+       "words": [],
+       "speaker": "narrator"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "wake-response-three",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 900
+       },
+       {
+        "type": "shot",
+        "target": "wake-finale",
+        "durationMs": 2400,
+        "holdMs": 0
+       },
+       {
+        "type": "wait",
+        "ms": 2520
+       },
+       {
+        "type": "line",
+        "id": "wake-luna-up",
+        "en": "Luna is up!",
+        "zh": "Luna 起床啦！",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna"
+       },
+       {
+        "type": "wait",
+        "ms": 1120
+       },
+       {
+        "type": "line",
+        "id": "wake-success",
+        "en": "You did it!",
+        "zh": "你叫醒她啦！",
+        "words": [],
+        "speaker": "narrator",
+        "celebrate": true
+       },
+       {
+        "type": "wait",
+        "ms": 1080
+       },
+       {
+        "type": "line",
+        "id": "wake-good-morning",
+        "en": "Good morning, Luna!",
+        "zh": "Good morning, Luna!",
+        "words": [],
+        "speaker": "bear"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 1200
+     }
+    ]
+   }
+  ],
+  "lines": [
+   {
+    "type": "line",
+    "id": "wake-opening",
+    "en": "Good morning!",
+    "zh": "早上好！",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-meet-luna",
+    "en": "This is Luna.",
+    "zh": "这是 Luna。",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-sleeping",
+    "en": "Luna is sleeping.",
+    "zh": "Luna 在睡觉。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-sleeping",
+    "en": "Bear is sleeping, too.",
+    "zh": "小熊也在睡觉。",
+    "words": [
+     "bear",
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-sleep-picture",
+    "en": "Which picture shows Luna sleeping?",
+    "zh": "哪张图里的 Luna 在睡觉？",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "picturePrompt": {
+     "target": {
+      "en": "Luna is sleeping.",
+      "zh": "Luna 在睡觉。"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "wake-sleep-found",
+    "en": "Luna is sleeping.",
+    "zh": "Luna 在睡觉。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-curtain",
+    "en": "Where is the sun?",
+    "zh": "太阳在哪儿？",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-tap-curtain",
+    "en": "Can you let the sun in?",
+    "zh": "能让太阳进来吗？",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "emphasis": "curtain"
+   },
+   {
+    "type": "line",
+    "id": "wake-sun",
+    "en": "There is the sun!",
+    "zh": "太阳出来啦！",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "emphasis": "sun"
+   },
+   {
+    "type": "line",
+    "id": "wake-sun-bright",
+    "en": "The sun is bright.",
+    "zh": "太阳亮亮的。",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "emphasis": "sun"
+   },
+   {
+    "type": "line",
+    "id": "wake-sun-picture",
+    "en": "Which one is “sun”?",
+    "zh": "哪一个是太阳？",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "picturePrompt": {
+     "target": {
+      "en": "The sun.",
+      "zh": "太阳。"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "wake-sun-found",
+    "en": "You found the sun!",
+    "zh": "你找到太阳啦！",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "emphasis": "sun"
+   },
+   {
+    "type": "line",
+    "id": "wake-sun-up",
+    "en": "The sun is up.",
+    "zh": "太阳升起来了。",
+    "words": [
+     "sun"
+    ],
+    "speaker": "narrator",
+    "emphasis": "sun"
+   },
+   {
+    "type": "line",
+    "id": "wake-sun-still",
+    "en": "Luna is still sleeping.",
+    "zh": "Luna 还在睡觉。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-tap-toy",
+    "en": "Can you help Toy?",
+    "zh": "能帮帮小人吗？",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "toy"
+   },
+   {
+    "type": "line",
+    "id": "wake-toy-call",
+    "en": "Wake up, Bear!",
+    "zh": "Wake up, Bear!",
+    "words": [
+     "bear"
+    ],
+    "speaker": "toy",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-up",
+    "en": "Bear is up!",
+    "zh": "小熊起来啦！",
+    "words": [
+     "bear"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-picture",
+    "en": "Which picture shows Bear?",
+    "zh": "哪张图里是小熊？",
+    "words": [
+     "bear"
+    ],
+    "speaker": "narrator",
+    "picturePrompt": {
+     "target": {
+      "en": "Bear.",
+      "zh": "小熊。"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-found",
+    "en": "You found Bear!",
+    "zh": "你找到小熊啦！",
+    "words": [
+     "bear"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-tap-bear",
+    "en": "Can you help Bear?",
+    "zh": "能帮帮小熊吗？",
+    "words": [
+     "bear"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-call",
+    "en": "Wake up, Bird!",
+    "zh": "Wake up, Bird!",
+    "words": [],
+    "speaker": "bear",
+    "emphasis": "bird"
+   },
+   {
+    "type": "line",
+    "id": "wake-bird-up",
+    "en": "Bird is up!",
+    "zh": "小鸟起来啦！",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "bird"
+   },
+   {
+    "type": "line",
+    "id": "wake-try-luna",
+    "en": "Can they wake up Luna?",
+    "zh": "它们能叫醒 Luna 吗？",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-toy-calls-luna",
+    "en": "Wake up, Luna!",
+    "zh": "Wake up, Luna!",
+    "words": [],
+    "speaker": "toy",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-calls-luna",
+    "en": "Wake up, Luna!",
+    "zh": "Wake up, Luna!",
+    "words": [],
+    "speaker": "bear",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-rolled-away",
+    "en": "Luna is still sleeping.",
+    "zh": "Luna 还在睡觉。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-again",
+    "en": "Try again, Bear.",
+    "zh": "小熊，再试一次吧。",
+    "words": [
+     "bear"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-asks-luna",
+    "en": "Please wake up, Luna.",
+    "zh": "Please wake up, Luna.",
+    "words": [],
+    "speaker": "bear",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-luna-hiding",
+    "en": "Where is Luna?",
+    "zh": "Luna 在哪儿呢？",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-stumped",
+    "en": "The toys need help.",
+    "zh": "玩具们需要帮忙。",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-handoff",
+    "en": "Help Luna wake up.",
+    "zh": "帮 Luna 起床吧。",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-toy-needs-you",
+    "en": "Can you help the toys?",
+    "zh": "你能帮帮玩具们吗？",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-bear-magic-words",
+    "en": "Use your magic words!",
+    "zh": "用你的魔法咒语吧！",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-voice-magic",
+    "en": "Your voice has magic.",
+    "zh": "你的声音有魔法。",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-say-with-me",
+    "en": "Can you say it with me?",
+    "zh": "你能跟我一起说吗？",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-model",
+    "en": "Wake up!",
+    "zh": "Wake up!",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-try-again",
+    "en": "Luna heard you!",
+    "zh": "Luna 听见你啦！",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-again",
+    "en": "Can you say it again?",
+    "zh": "你能再说一次吗？",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-luna-sits",
+    "en": "Luna is sitting up!",
+    "zh": "Luna 坐起来啦！",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-one-more",
+    "en": "Can you call to Luna one more time?",
+    "zh": "你能再叫 Luna 一次吗？",
+    "words": [],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "wake-luna-up",
+    "en": "Luna is up!",
+    "zh": "Luna 起床啦！",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "wake-success",
+    "en": "You did it!",
+    "zh": "你叫醒她啦！",
+    "words": [],
+    "speaker": "narrator",
+    "celebrate": true
+   },
+   {
+    "type": "line",
+    "id": "wake-good-morning",
+    "en": "Good morning, Luna!",
+    "zh": "Good morning, Luna!",
+    "words": [],
+    "speaker": "bear"
+   }
+  ]
+ },
+ "mc": {
+  "id": "lesson2",
+  "title": {
+   "en": "Luna, let’s play!",
+   "zh": "Luna，一起来玩吧！"
+  },
+  "words": [
+   "ball",
+   "puppy",
+   "walk",
+   "run"
+  ],
+  "lines": [
+   {
+    "type": "line",
+    "id": "relay-find-ball",
+    "en": "Which word says “ball”?",
+    "zh": "哪个单词念 ball？",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "celebrate": false,
+    "picturePrompt": {
+     "target": {
+      "en": "ball",
+      "zh": "ball"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "relay-luna-up",
+    "en": "Luna is up.",
+    "zh": "Luna 起床啦。",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "luna",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-what-to-do",
+    "en": "What can I do?",
+    "zh": "我可以做什么呢？",
+    "words": [],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-new-toy",
+    "en": "A new toy!",
+    "zh": "一个新玩具！",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "dog",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-meet-puppy",
+    "en": "This is Puppy.",
+    "zh": "这是小狗。",
+    "words": [],
+    "speaker": "luna",
+    "emphasis": "dog",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-puppy-wants-play",
+    "en": "Puppy wants to play.",
+    "zh": "小狗也想玩。",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "dog",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-hello-puppy",
+    "en": "Hi, Puppy!",
+    "zh": "你好，小狗！",
+    "words": [],
+    "speaker": "toy",
+    "emphasis": "dog",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-friends",
+    "en": "Come and play with us!",
+    "zh": "来和我们一起玩吧！",
+    "words": [],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-bear-there",
+    "en": "Here is Bear.",
+    "zh": "小熊在这儿。",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "bear",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-ball",
+    "en": "Here is the ball.",
+    "zh": "小球在这儿。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "ball",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-ball-bounces",
+    "en": "Up goes the ball!",
+    "zh": "小球弹起来啦！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "ball",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-found-ball",
+    "en": "That is the ball!",
+    "zh": "就是这个小球！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "ball",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-toy-walks",
+    "en": "The toy can walk.",
+    "zh": "发条小人会走路。",
+    "words": [
+     "walk"
+    ],
+    "speaker": "narrator",
+    "emphasis": "toy",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-can-walk",
+    "en": "I can walk.",
+    "zh": "I can walk.",
+    "words": [
+     "walk"
+    ],
+    "speaker": "toy",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-walk-to-ball",
+    "en": "He walks to the ball.",
+    "zh": "他走到小球旁边。",
+    "words": [
+     "walk",
+     "ball"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-walk-question",
+    "en": "Which picture shows the toy walking?",
+    "zh": "哪张图里的发条小人在走路？",
+    "words": [
+     "walk"
+    ],
+    "speaker": "narrator",
+    "celebrate": false,
+    "picturePrompt": {
+     "target": {
+      "en": "The toy is walking.",
+      "zh": "发条小人在走路。"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "relay-walk-correct",
+    "en": "He can walk.",
+    "zh": "他会走路。",
+    "words": [
+     "walk"
+    ],
+    "speaker": "narrator",
+    "emphasis": "toy",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-walks-back",
+    "en": "The toy walks back.",
+    "zh": "发条小人走回来了。",
+    "words": [
+     "walk"
+    ],
+    "speaker": "narrator",
+    "emphasis": "toy",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-can-run",
+    "en": "I can run, too.",
+    "zh": "I can run, too.",
+    "words": [
+     "run"
+    ],
+    "speaker": "toy",
+    "emphasis": "toy",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-toy-runs",
+    "en": "The toy can run.",
+    "zh": "发条小人也会跑。",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-too-far",
+    "en": "He runs too far!",
+    "zh": "他跑过头啦！",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-run-question",
+    "en": "Which picture shows the toy running?",
+    "zh": "哪张图里的发条小人在跑？",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "celebrate": false,
+    "picturePrompt": {
+     "target": {
+      "en": "run",
+      "zh": "run"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "relay-run-correct",
+    "en": "He can run.",
+    "zh": "他会跑。",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "emphasis": "toy",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-dog-can-run",
+    "en": "Puppy can run.",
+    "zh": "小狗会跑。",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "emphasis": "dog",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-dog-runs",
+    "en": "Puppy runs fast.",
+    "zh": "小狗跑得真快。",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "emphasis": "dog",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-practice-question",
+    "en": "Can you tell Puppy to run?",
+    "zh": "你能叫小狗跑起来吗？",
+    "words": [],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-practice-run",
+    "en": "Run!",
+    "zh": "Run!",
+    "words": [
+     "run"
+    ],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-practice-result",
+    "en": "Run, Puppy, run!",
+    "zh": "跑呀，小狗，跑呀！",
+    "words": [
+     "run"
+    ],
+    "speaker": "luna",
+    "emphasis": "dog",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-bear-shows",
+    "en": "Can you help Bear?",
+    "zh": "能帮帮小熊吗？",
+    "words": [],
+    "speaker": "narrator",
+    "emphasis": "bear",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-bear-can-stop",
+    "en": "I can stop the ball!",
+    "zh": "我能让小球停下来！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "bear",
+    "emphasis": "bear",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-bear-stops",
+    "en": "Bear stops the ball.",
+    "zh": "小熊让球停下来了。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "bear",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-roll-back",
+    "en": "The ball rolls back.",
+    "zh": "小球滚回来啦。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "ball",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-come-here",
+    "en": "Come here, everyone!",
+    "zh": "大家过来呀！",
+    "words": [],
+    "speaker": "luna",
+    "emphasis": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-play",
+    "en": "Let’s play together!",
+    "zh": "我们一起玩吧！",
+    "words": [],
+    "speaker": "luna",
+    "emphasis": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-play-goal",
+    "en": "Let’s get the ball to Bear!",
+    "zh": "我们一起把球送给小熊吧！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-toy-ready",
+    "en": "Toy, you go first!",
+    "zh": "发条小人，你先来！",
+    "words": [],
+    "speaker": "luna",
+    "emphasis": "toy",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-help-luna",
+    "en": "Can you tell Toy to walk?",
+    "zh": "你能叫发条小人走起来吗？",
+    "words": [],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-walk",
+    "en": "Walk!",
+    "zh": "Walk!",
+    "words": [
+     "walk"
+    ],
+    "speaker": "luna",
+    "emphasis": "toy",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-walk-command",
+    "en": "Walk to the ball.",
+    "zh": "走到小球旁边。",
+    "words": [
+     "walk",
+     "ball"
+    ],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-stop-by-ball",
+    "en": "He stops by the ball.",
+    "zh": "他在小球旁边停住了。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-kick-ball",
+    "en": "The ball rolls to Puppy.",
+    "zh": "小球滚向小狗。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-ball-stopped",
+    "en": "The ball is by Puppy.",
+    "zh": "球停在小狗旁边。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "emphasis": "ball",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-your-turn",
+    "en": "Puppy is ready.",
+    "zh": "小狗准备好了。",
+    "words": [],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-run-prompt",
+    "en": "Look at the picture. What should you say to Puppy?",
+    "zh": "看图。你该对小狗说什么？",
+    "words": [],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-run",
+    "en": "Run!",
+    "zh": "Run!",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-dog-ready",
+    "en": "Puppy, your turn!",
+    "zh": "小狗，轮到你啦！",
+    "words": [],
+    "speaker": "luna",
+    "emphasis": "dog",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-go-dog",
+    "en": "Puppy is running!",
+    "zh": "小狗跑起来啦！",
+    "words": [
+     "run"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-roll-to-bear",
+    "en": "The ball rolls to Bear.",
+    "zh": "小球滚到小熊那里。",
+    "words": [
+     "ball"
+    ],
+    "speaker": "narrator",
+    "celebrate": false
+   },
+   {
+    "type": "line",
+    "id": "relay-bear-gets",
+    "en": "I have the ball!",
+    "zh": "我拿到球啦！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "bear",
+    "emphasis": "bear",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-back-to-luna",
+    "en": "Here comes the ball, Luna!",
+    "zh": "Luna，球飞来啦！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "bear",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-luna-catches",
+    "en": "I have the ball!",
+    "zh": "我接到球啦！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "luna",
+    "emphasis": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-tease-puppy",
+    "en": "Look at the ball, Puppy!",
+    "zh": "小狗，看看这个球！",
+    "words": [
+     "ball"
+    ],
+    "speaker": "luna",
+    "celebrate": false,
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "relay-played",
+    "en": "We did it!",
+    "zh": "我们做到啦！",
+    "words": [],
+    "speaker": "luna",
+    "celebrate": true,
+    "voiceLanguage": "en"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "relay-act-1",
+    "phase": "awake",
+    "wordIds": [
+     "ball"
+    ],
+    "steps": [
+     {
+      "type": "scene",
+      "name": "relay-opening",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 560
+       },
+       {
+        "type": "line",
+        "id": "relay-luna-up",
+        "en": "Luna is up.",
+        "zh": "Luna 起床啦。",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "luna",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 690
+       },
+       {
+        "type": "line",
+        "id": "relay-what-to-do",
+        "en": "What can I do?",
+        "zh": "我可以做什么呢？",
+        "words": [],
+        "speaker": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 880
+       },
+       {
+        "type": "line",
+        "id": "relay-new-toy",
+        "en": "A new toy!",
+        "zh": "一个新玩具！",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "dog",
+        "celebrate": false
+       },
+       {
+        "type": "shot",
+        "target": "dog",
+        "durationMs": 1040,
+        "holdMs": 1090
+       },
+       {
+        "type": "line",
+        "id": "relay-meet-puppy",
+        "en": "This is Puppy.",
+        "zh": "这是小狗。",
+        "words": [],
+        "speaker": "luna",
+        "emphasis": "dog",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 520
+       },
+       {
+        "type": "line",
+        "id": "relay-puppy-wants-play",
+        "en": "Puppy wants to play.",
+        "zh": "小狗也想玩。",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "dog",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 680
+       },
+       {
+        "type": "line",
+        "id": "relay-friends",
+        "en": "Come and play with us!",
+        "zh": "来和我们一起玩吧！",
+        "words": [],
+        "speaker": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "shot",
+        "target": "bear",
+        "durationMs": 1020,
+        "holdMs": 1090
+       },
+       {
+        "type": "line",
+        "id": "relay-bear-there",
+        "en": "Here is Bear.",
+        "zh": "小熊在这儿。",
+        "words": [],
+        "speaker": "narrator",
+        "emphasis": "bear",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 580
+       },
+       {
+        "type": "line",
+        "id": "relay-hello-puppy",
+        "en": "Hi, Puppy!",
+        "zh": "你好，小狗！",
+        "words": [],
+        "speaker": "toy",
+        "emphasis": "dog",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "ball",
+      "durationMs": 960,
+      "holdMs": 1020
+     },
+     {
+      "type": "line",
+      "id": "relay-ball",
+      "en": "Here is the ball.",
+      "zh": "小球在这儿。",
+      "words": [
+       "ball"
+      ],
+      "speaker": "narrator",
+      "emphasis": "ball",
+      "celebrate": false,
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "scene",
+      "name": "relay-ball-focus",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1170
+       },
+       {
+        "type": "line",
+        "id": "relay-ball-bounces",
+        "en": "Up goes the ball!",
+        "zh": "小球弹起来啦！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "emphasis": "ball",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "relay-ball-check",
+      "model": {
+       "type": "line",
+       "id": "relay-find-ball",
+       "en": "Which word says “ball”?",
+       "zh": "哪个单词念 ball？",
+       "words": [
+        "ball"
+       ],
+       "speaker": "narrator",
+       "celebrate": false,
+       "picturePrompt": {
+        "target": {
+         "en": "ball",
+         "zh": "ball"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "relay-found-ball",
+       "en": "That is the ball!",
+       "zh": "就是这个小球！",
+       "words": [
+        "ball"
+       ],
+       "speaker": "narrator",
+       "emphasis": "ball",
+       "celebrate": false
+      },
+      "answer": "ball",
+      "choices": [
+       {
+        "id": "book",
+        "label": "book",
+        "labelEn": "book",
+        "labelZh": "book"
+       },
+       {
+        "id": "ball",
+        "label": "ball",
+        "labelEn": "ball",
+        "labelZh": "ball"
+       }
+      ],
+      "revealMs": 620,
+      "mode": "audio-to-text",
+      "returnShot": {
+       "target": "ball",
+       "durationMs": 620
+      }
+     }
+    ]
+   },
+   {
+    "id": "relay-act-2",
+    "phase": "awake",
+    "wordIds": [
+     "walk",
+     "run"
+    ],
+    "steps": [
+     {
+      "type": "shot",
+      "target": "toy",
+      "durationMs": 950,
+      "holdMs": 1000
+     },
+     {
+      "type": "scene",
+      "name": "relay-demo-walk",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 420
+       },
+       {
+        "type": "line",
+        "id": "relay-toy-walks",
+        "en": "The toy can walk.",
+        "zh": "发条小人会走路。",
+        "words": [
+         "walk"
+        ],
+        "speaker": "narrator",
+        "emphasis": "toy",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 570
+       },
+       {
+        "type": "line",
+        "id": "relay-can-walk",
+        "en": "I can walk.",
+        "zh": "I can walk.",
+        "words": [
+         "walk"
+        ],
+        "speaker": "toy",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 590
+       },
+       {
+        "type": "line",
+        "id": "relay-walk-to-ball",
+        "en": "He walks to the ball.",
+        "zh": "他走到小球旁边。",
+        "words": [
+         "walk",
+         "ball"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "relay-walk-check",
+      "model": {
+       "type": "line",
+       "id": "relay-walk-question",
+       "en": "Which picture shows the toy walking?",
+       "zh": "哪张图里的发条小人在走路？",
+       "words": [
+        "walk"
+       ],
+       "speaker": "narrator",
+       "celebrate": false,
+       "picturePrompt": {
+        "target": {
+         "en": "The toy is walking.",
+         "zh": "发条小人在走路。"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "relay-walk-correct",
+       "en": "He can walk.",
+       "zh": "他会走路。",
+       "words": [
+        "walk"
+       ],
+       "speaker": "narrator",
+       "emphasis": "toy",
+       "celebrate": false
+      },
+      "answer": "walk",
+      "choices": [
+       {
+        "id": "walk",
+        "art": "walk",
+        "labelEn": "The toy walking",
+        "labelZh": "走路的小人"
+       },
+       {
+        "id": "run",
+        "art": "run",
+        "labelEn": "The toy running",
+        "labelZh": "跑步的小人"
+       }
+      ],
+      "revealMs": 620,
+      "returnShot": {
+       "target": "toy",
+       "durationMs": 620
+      }
+     },
+     {
+      "type": "scene",
+      "name": "relay-toy-back",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 540
+       },
+       {
+        "type": "line",
+        "id": "relay-walks-back",
+        "en": "The toy walks back.",
+        "zh": "发条小人走回来了。",
+        "words": [
+         "walk"
+        ],
+        "speaker": "narrator",
+        "emphasis": "toy",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "scene",
+      "name": "relay-demo-run",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 470
+       },
+       {
+        "type": "line",
+        "id": "relay-can-run",
+        "en": "I can run, too.",
+        "zh": "I can run, too.",
+        "words": [
+         "run"
+        ],
+        "speaker": "toy",
+        "emphasis": "toy",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 420
+       },
+       {
+        "type": "line",
+        "id": "relay-toy-runs",
+        "en": "The toy can run.",
+        "zh": "发条小人也会跑。",
+        "words": [
+         "run"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 520
+       },
+       {
+        "type": "line",
+        "id": "relay-too-far",
+        "en": "He runs too far!",
+        "zh": "他跑过头啦！",
+        "words": [
+         "run"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "choose",
+      "target": "relay-run-check",
+      "model": {
+       "type": "line",
+       "id": "relay-run-question",
+       "en": "Which picture shows the toy running?",
+       "zh": "哪张图里的发条小人在跑？",
+       "words": [
+        "run"
+       ],
+       "speaker": "narrator",
+       "celebrate": false,
+       "picturePrompt": {
+        "target": {
+         "en": "run",
+         "zh": "run"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "relay-run-correct",
+       "en": "He can run.",
+       "zh": "他会跑。",
+       "words": [
+        "run"
+       ],
+       "speaker": "narrator",
+       "emphasis": "toy",
+       "celebrate": false
+      },
+      "answer": "run",
+      "choices": [
+       {
+        "id": "walk",
+        "art": "walk",
+        "labelEn": "The toy walking",
+        "labelZh": "走路的小人"
+       },
+       {
+        "id": "run",
+        "art": "run",
+        "labelEn": "The toy running",
+        "labelZh": "跑步的小人"
+       }
+      ],
+      "revealMs": 620,
+      "mode": "text-to-picture",
+      "returnShot": {
+       "target": "toy",
+       "durationMs": 620
+      },
+      "guided": true
+     },
+     {
+      "type": "shot",
+      "target": "dog",
+      "durationMs": 940,
+      "holdMs": 1000
+     },
+     {
+      "type": "line",
+      "id": "relay-dog-can-run",
+      "en": "Puppy can run.",
+      "zh": "小狗会跑。",
+      "words": [
+       "run"
+      ],
+      "speaker": "narrator",
+      "emphasis": "dog",
+      "celebrate": false
+     },
+     {
+      "type": "shot",
+      "target": "overview",
+      "durationMs": 900,
+      "holdMs": 960
+     },
+     {
+      "type": "scene",
+      "name": "relay-dog-practice",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1400
+       },
+       {
+        "type": "line",
+        "id": "relay-dog-runs",
+        "en": "Puppy runs fast.",
+        "zh": "小狗跑得真快。",
+        "words": [
+         "run"
+        ],
+        "speaker": "narrator",
+        "emphasis": "dog",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "pair",
+      "durationMs": 900,
+      "holdMs": 960
+     },
+     {
+      "type": "line",
+      "id": "relay-practice-question",
+      "en": "Can you tell Puppy to run?",
+      "zh": "你能叫小狗跑起来吗？",
+      "words": [],
+      "speaker": "narrator",
+      "celebrate": false
+     },
+     {
+      "type": "wait",
+      "ms": 520
+     },
+     {
+      "type": "line",
+      "id": "relay-practice-run",
+      "en": "Run!",
+      "zh": "Run!",
+      "words": [
+       "run"
+      ],
+      "speaker": "luna",
+      "celebrate": false,
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "speak",
+      "target": "relay-run-practice",
+      "attempt": 1,
+      "model": {
+       "type": "line",
+       "id": "relay-practice-run",
+       "en": "Run!",
+       "zh": "Run!",
+       "words": [
+        "run"
+       ],
+       "speaker": "luna",
+       "celebrate": false,
+       "voiceLanguage": "en"
+      },
+      "modelPresented": true,
+      "art": "day-puppy-run",
+      "voiceTarget": "dog",
+      "prompt": {
+       "type": "line",
+       "id": "relay-practice-question",
+       "en": "Can you tell Puppy to run?",
+       "zh": "你能叫小狗跑起来吗？",
+       "words": [],
+       "speaker": "narrator",
+       "celebrate": false
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "relay-dog-rehearsal",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 350
+       },
+       {
+        "type": "line",
+        "id": "relay-practice-result",
+        "en": "Run, Puppy, run!",
+        "zh": "跑呀，小狗，跑呀！",
+        "words": [
+         "run"
+        ],
+        "speaker": "luna",
+        "emphasis": "dog",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "bear",
+      "durationMs": 930,
+      "holdMs": 990
+     },
+     {
+      "type": "line",
+      "id": "relay-bear-shows",
+      "en": "Can you help Bear?",
+      "zh": "能帮帮小熊吗？",
+      "words": [],
+      "speaker": "narrator",
+      "emphasis": "bear",
+      "celebrate": false
+     },
+     {
+      "type": "click",
+      "target": "bear",
+      "focus": "bear",
+      "guideId": "relay-bear-shows",
+      "hintEn": "Can you help Bear?",
+      "hintZh": "能帮帮小熊吗？",
+      "words": [],
+      "prompt": {
+       "type": "line",
+       "id": "relay-bear-shows",
+       "en": "Can you help Bear?",
+       "zh": "能帮帮小熊吗？",
+       "words": [],
+       "speaker": "narrator",
+       "emphasis": "bear",
+       "celebrate": false
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "shot",
+      "target": "overview",
+      "durationMs": 900,
+      "holdMs": 960
+     },
+     {
+      "type": "scene",
+      "name": "relay-bear-practice",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1060
+       },
+       {
+        "type": "line",
+        "id": "relay-bear-can-stop",
+        "en": "I can stop the ball!",
+        "zh": "我能让小球停下来！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "bear",
+        "emphasis": "bear",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 800
+       },
+       {
+        "type": "line",
+        "id": "relay-bear-stops",
+        "en": "Bear stops the ball.",
+        "zh": "小熊让球停下来了。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "emphasis": "bear",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 860
+       },
+       {
+        "type": "line",
+        "id": "relay-roll-back",
+        "en": "The ball rolls back.",
+        "zh": "小球滚回来啦。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "emphasis": "ball",
+        "celebrate": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "relay-act-3",
+    "phase": "awake",
+    "stateAfter": {
+     "lunaJoined": true
+    },
+    "steps": [
+     {
+      "type": "shot",
+      "target": "pair",
+      "durationMs": 970,
+      "holdMs": 1010
+     },
+     {
+      "type": "scene",
+      "name": "relay-lead",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 800
+       },
+       {
+        "type": "line",
+        "id": "relay-come-here",
+        "en": "Come here, everyone!",
+        "zh": "大家过来呀！",
+        "words": [],
+        "speaker": "luna",
+        "emphasis": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 660
+       },
+       {
+        "type": "line",
+        "id": "relay-play",
+        "en": "Let’s play together!",
+        "zh": "我们一起玩吧！",
+        "words": [],
+        "speaker": "luna",
+        "emphasis": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 670
+       },
+       {
+        "type": "line",
+        "id": "relay-play-goal",
+        "en": "Let’s get the ball to Bear!",
+        "zh": "我们一起把球送给小熊吧！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 620
+       },
+       {
+        "type": "line",
+        "id": "relay-toy-ready",
+        "en": "Toy, you go first!",
+        "zh": "发条小人，你先来！",
+        "words": [],
+        "speaker": "luna",
+        "emphasis": "toy",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 410
+     },
+     {
+      "type": "line",
+      "id": "relay-help-luna",
+      "en": "Can you tell Toy to walk?",
+      "zh": "你能叫发条小人走起来吗？",
+      "words": [],
+      "speaker": "narrator",
+      "celebrate": false
+     },
+     {
+      "type": "wait",
+      "ms": 540
+     },
+     {
+      "type": "line",
+      "id": "relay-walk",
+      "en": "Walk!",
+      "zh": "Walk!",
+      "words": [
+       "walk"
+      ],
+      "speaker": "luna",
+      "emphasis": "toy",
+      "celebrate": false,
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "speak",
+      "target": "relay-walk",
+      "attempt": 1,
+      "model": {
+       "type": "line",
+       "id": "relay-walk",
+       "en": "Walk!",
+       "zh": "Walk!",
+       "words": [
+        "walk"
+       ],
+       "speaker": "luna",
+       "emphasis": "toy",
+       "celebrate": false,
+       "voiceLanguage": "en"
+      },
+      "modelPresented": true,
+      "art": "walk",
+      "voiceTarget": "toy",
+      "prompt": {
+       "type": "line",
+       "id": "relay-help-luna",
+       "en": "Can you tell Toy to walk?",
+       "zh": "你能叫发条小人走起来吗？",
+       "words": [],
+       "speaker": "narrator",
+       "celebrate": false
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "shot",
+      "target": "pair",
+      "durationMs": 870,
+      "holdMs": 920
+     },
+     {
+      "type": "scene",
+      "name": "relay-pass",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 620
+       },
+       {
+        "type": "line",
+        "id": "relay-walk-command",
+        "en": "Walk to the ball.",
+        "zh": "走到小球旁边。",
+        "words": [
+         "walk",
+         "ball"
+        ],
+        "speaker": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 1060
+       },
+       {
+        "type": "line",
+        "id": "relay-stop-by-ball",
+        "en": "He stops by the ball.",
+        "zh": "他在小球旁边停住了。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 1010
+       },
+       {
+        "type": "line",
+        "id": "relay-kick-ball",
+        "en": "The ball rolls to Puppy.",
+        "zh": "小球滚向小狗。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "ball",
+      "durationMs": 900,
+      "holdMs": 960
+     },
+     {
+      "type": "scene",
+      "name": "relay-player-turn",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 250
+       },
+       {
+        "type": "line",
+        "id": "relay-ball-stopped",
+        "en": "The ball is by Puppy.",
+        "zh": "球停在小狗旁边。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "emphasis": "ball",
+        "celebrate": false
+       },
+       {
+        "type": "shot",
+        "target": "dog",
+        "durationMs": 850,
+        "holdMs": 900
+       },
+       {
+        "type": "line",
+        "id": "relay-dog-ready",
+        "en": "Puppy, your turn!",
+        "zh": "小狗，轮到你啦！",
+        "words": [],
+        "speaker": "luna",
+        "emphasis": "dog",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "shot",
+        "target": "pair",
+        "durationMs": 900,
+        "holdMs": 960
+       },
+       {
+        "type": "line",
+        "id": "relay-your-turn",
+        "en": "Puppy is ready.",
+        "zh": "小狗准备好了。",
+        "words": [],
+        "speaker": "narrator",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "speak",
+      "target": "relay-run",
+      "attempt": 1,
+      "model": {
+       "type": "line",
+       "id": "relay-run",
+       "en": "Run!",
+       "zh": "Run!",
+       "words": [
+        "run"
+       ],
+       "speaker": "narrator",
+       "celebrate": false,
+       "voiceLanguage": "en"
+      },
+      "mode": "picture-to-speech",
+      "art": "day-puppy-run",
+      "prompt": {
+       "type": "line",
+       "id": "relay-run-prompt",
+       "en": "Look at the picture. What should you say to Puppy?",
+       "zh": "看图。你该对小狗说什么？",
+       "words": [],
+       "speaker": "narrator",
+       "celebrate": false
+      },
+      "voiceTarget": "dog"
+     },
+     {
+      "type": "scene",
+      "name": "relay-deliver",
+      "lines": [
+       {
+        "type": "shot",
+        "target": "overview",
+        "durationMs": 760,
+        "holdMs": 0
+       },
+       {
+        "type": "wait",
+        "ms": 690
+       },
+       {
+        "type": "line",
+        "id": "relay-go-dog",
+        "en": "Puppy is running!",
+        "zh": "小狗跑起来啦！",
+        "words": [
+         "run"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       },
+       {
+        "type": "wait",
+        "ms": 920
+       },
+       {
+        "type": "line",
+        "id": "relay-roll-to-bear",
+        "en": "The ball rolls to Bear.",
+        "zh": "小球滚到小熊那里。",
+        "words": [
+         "ball"
+        ],
+        "speaker": "narrator",
+        "celebrate": false
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "bear",
+      "durationMs": 910,
+      "holdMs": 1050
+     },
+     {
+      "type": "line",
+      "id": "relay-bear-gets",
+      "en": "I have the ball!",
+      "zh": "我拿到球啦！",
+      "words": [
+       "ball"
+      ],
+      "speaker": "bear",
+      "emphasis": "bear",
+      "celebrate": false,
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "shot",
+      "target": "overview",
+      "durationMs": 810,
+      "holdMs": 900
+     },
+     {
+      "type": "scene",
+      "name": "relay-bear-return",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 500
+       },
+       {
+        "type": "line",
+        "id": "relay-back-to-luna",
+        "en": "Here comes the ball, Luna!",
+        "zh": "Luna，球飞来啦！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "bear",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 2300
+       },
+       {
+        "type": "line",
+        "id": "relay-luna-catches",
+        "en": "I have the ball!",
+        "zh": "我接到球啦！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "luna",
+        "emphasis": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "pair",
+      "durationMs": 850,
+      "holdMs": 910
+     },
+     {
+      "type": "scene",
+      "name": "relay-luna-play",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 610
+       },
+       {
+        "type": "line",
+        "id": "relay-tease-puppy",
+        "en": "Look at the ball, Puppy!",
+        "zh": "小狗，看看这个球！",
+        "words": [
+         "ball"
+        ],
+        "speaker": "luna",
+        "celebrate": false,
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 1650
+       },
+       {
+        "type": "line",
+        "id": "relay-played",
+        "en": "We did it!",
+        "zh": "我们做到啦！",
+        "words": [],
+        "speaker": "luna",
+        "celebrate": true,
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 960
+     }
+    ]
+   }
+  ]
+ },
+ "CW": {
+  "id": "story3",
+  "title": {
+   "en": "Good night, Luna!",
+   "zh": "晚安，Luna！"
+  },
+  "words": [
+   "moon",
+   "open",
+   "close",
+   "good-night"
+  ],
+  "nodes": [
+   {
+    "id": "bedtime-act-1",
+    "titleEn": "Time to Sleep",
+    "titleZh": "该睡觉了",
+    "wordIds": [
+     "close",
+     "sleep"
+    ],
+    "phase": "awake",
+    "steps": [
+     {
+      "type": "shot",
+      "target": "curtains",
+      "durationMs": 1020,
+      "holdMs": 1050
+     },
+     {
+      "type": "line",
+      "id": "bedtime-moon",
+      "en": "Look at the moon.",
+      "zh": "看，月亮出来啦。",
+      "words": [],
+      "speaker": "narrator",
+      "focus": "curtains"
+     },
+     {
+      "type": "wait",
+      "ms": 480
+     },
+     {
+      "type": "line",
+      "id": "bedtime-night",
+      "en": "It is late.",
+      "zh": "夜深啦。",
+      "words": [],
+      "speaker": "narrator",
+      "focus": "curtains"
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "line",
+      "id": "bedtime-can-close",
+      "en": "We can close them now.",
+      "zh": "现在可以关上了。",
+      "words": [
+       "close"
+      ],
+      "speaker": "narrator",
+      "focus": "curtains",
+      "emphasis": "curtains"
+     },
+     {
+      "type": "wait",
+      "ms": 690
+     },
+     {
+      "type": "line",
+      "id": "bedtime-close-help",
+      "en": "Can you close them?",
+      "zh": "你能关上它们吗？",
+      "words": [
+       "close"
+      ],
+      "speaker": "narrator",
+      "focus": "curtains",
+      "emphasis": "curtains"
+     },
+     {
+      "type": "click",
+      "target": "curtain",
+      "guideId": "bedtime-close-help",
+      "hintEn": "Can you close them?",
+      "hintZh": "你能关上它们吗？",
+      "words": [
+       "close"
+      ],
+      "focus": "curtains",
+      "prompt": {
+       "type": "line",
+       "id": "bedtime-close-help",
+       "en": "Can you close them?",
+       "zh": "你能关上它们吗？",
+       "words": [
+        "close"
+       ],
+       "speaker": "narrator",
+       "focus": "curtains",
+       "emphasis": "curtains"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-close-curtain",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 450
+       },
+       {
+        "type": "line",
+        "id": "bedtime-close",
+        "en": "Close them gently.",
+        "zh": "轻轻关上。",
+        "words": [
+         "close"
+        ],
+        "speaker": "narrator",
+        "voiceLanguage": "en",
+        "focus": "curtains"
+       },
+       {
+        "type": "wait",
+        "ms": 760
+       },
+       {
+        "type": "line",
+        "id": "bedtime-closed",
+        "en": "They are closed.",
+        "zh": "关上啦。",
+        "words": [
+         "close"
+        ],
+        "speaker": "narrator",
+        "focus": "curtains",
+        "emphasis": "curtains"
+       },
+       {
+        "type": "wait",
+        "ms": 780
+       }
+      ]
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-evening",
+      "lines": [
+       {
+        "type": "shot",
+        "target": "pair",
+        "durationMs": 960,
+        "holdMs": 990
+       },
+       {
+        "type": "line",
+        "id": "bedtime-time",
+        "en": "It is time to sleep.",
+        "zh": "该睡觉啦。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "focus": "pair"
+       },
+       {
+        "type": "wait",
+        "ms": 640
+       },
+       {
+        "type": "line",
+        "id": "bedtime-still-play",
+        "en": "I don’t want to sleep!",
+        "zh": "我不想睡！",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "luna",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 690
+       },
+       {
+        "type": "line",
+        "id": "bedtime-toy-goal",
+        "en": "Let’s help Luna sleep.",
+        "zh": "我们帮 Luna 睡觉吧。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "toy",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 640
+       },
+       {
+        "type": "line",
+        "id": "bedtime-bear-goal",
+        "en": "I’m here, Luna.",
+        "zh": "我在这儿，Luna。",
+        "words": [],
+        "speaker": "bear",
+        "voiceLanguage": "en"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bedtime-act-2",
+    "titleEn": "Luna Wants to Play",
+    "titleZh": "Luna 还想玩",
+    "wordIds": [
+     "close",
+     "sleep"
+    ],
+    "phase": "awake",
+    "steps": [
+     {
+      "type": "scene",
+      "name": "bedtime-toy-rest",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 420
+       },
+       {
+        "type": "line",
+        "id": "bedtime-toy-urge",
+        "en": "Time to sleep, Luna.",
+        "zh": "Luna，该睡觉了。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "toy",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 720
+       },
+       {
+        "type": "line",
+        "id": "bedtime-bear-urge",
+        "en": "Come and sleep, Luna.",
+        "zh": "Luna，来睡觉吧。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "bear",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 940
+       },
+       {
+        "type": "line",
+        "id": "bedtime-play-more",
+        "en": "I want to play more!",
+        "zh": "我还想再玩一会儿！",
+        "words": [],
+        "speaker": "luna",
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "bear",
+      "durationMs": 940,
+      "holdMs": 1000
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-show-sleep",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1010
+       },
+       {
+        "type": "line",
+        "id": "bedtime-bear-tired",
+        "en": "Bear wants to sleep.",
+        "zh": "小熊想睡觉了。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "voiceLanguage": "en",
+        "focus": "bear",
+        "emphasis": "bear"
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "bedtime-match-choice",
+      "mode": "match",
+      "model": {
+       "type": "line",
+       "id": "bedtime-match-model",
+       "en": "Can you match each word to its picture?",
+       "zh": "你能把每个单词和它对应的图配对吗？",
+       "words": [],
+       "speaker": "narrator",
+       "picturePrompt": {
+        "target": {
+         "en": "",
+         "zh": ""
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "bedtime-close-yes",
+       "en": "Close and sleep. Well done!",
+       "zh": "关上，睡觉。都配对啦！",
+       "words": [
+        "close",
+        "sleep"
+       ],
+       "speaker": "narrator"
+      },
+      "answer": "all-matched",
+      "choices": [],
+      "revealMs": 620,
+      "returnShot": {
+       "target": "overview",
+       "durationMs": 540
+      },
+      "pairs": [
+       {
+        "id": "close",
+        "art": "bedtime-closed",
+        "label": "Close",
+        "model": {
+         "type": "line",
+         "id": "bedtime-match-close",
+         "en": "Close.",
+         "zh": "Close.",
+         "words": [],
+         "speaker": "narrator",
+         "voiceLanguage": "en"
+        }
+       },
+       {
+        "id": "sleep",
+        "art": "bedtime-sleep",
+        "label": "Sleep",
+        "model": {
+         "type": "line",
+         "id": "bedtime-match-sleep",
+         "en": "Sleep.",
+         "zh": "Sleep.",
+         "words": [],
+         "speaker": "narrator",
+         "voiceLanguage": "en"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bedtime-act-3",
+    "titleEn": "One Last Good Night",
+    "titleZh": "最后一句晚安",
+    "wordIds": [
+     "good-night",
+     "sleep"
+    ],
+    "phase": "sleeping",
+    "steps": [
+     {
+      "type": "scene",
+      "name": "bedtime-bear-cushion",
+      "lines": [
+       {
+        "type": "shot",
+        "target": "overview",
+        "durationMs": 820,
+        "holdMs": 0
+       },
+       {
+        "type": "wait",
+        "ms": 880
+       },
+       {
+        "type": "line",
+        "id": "bedtime-stay",
+        "en": "I can stay here.",
+        "zh": "我可以在这儿陪你。",
+        "words": [],
+        "speaker": "bear",
+        "voiceLanguage": "en"
+       }
+      ]
+     },
+     {
+      "type": "shot",
+      "target": "bedside",
+      "durationMs": 960,
+      "holdMs": 1000
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-bear-invites",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 530
+       },
+       {
+        "type": "line",
+        "id": "bedtime-sleep-with-me",
+        "en": "Luna, sleep with me.",
+        "zh": "Luna，来陪我睡觉吧。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "bear",
+        "voiceLanguage": "en",
+        "focus": "bedside",
+        "emphasis": "bear"
+       },
+       {
+        "type": "wait",
+        "ms": 920
+       },
+       {
+        "type": "line",
+        "id": "bedtime-yes-bear",
+        "en": "Yes, Bear!",
+        "zh": "好呀，小熊！",
+        "words": [],
+        "speaker": "luna",
+        "voiceLanguage": "en",
+        "focus": "bedside",
+        "emphasis": "luna"
+       }
+      ]
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-luna-bed",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 340
+       },
+       {
+        "type": "line",
+        "id": "bedtime-luna-bed",
+        "en": "Luna goes to bed.",
+        "zh": "Luna 要上床啦。",
+        "words": [],
+        "speaker": "narrator",
+        "focus": "bedside"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "line",
+      "id": "bedtime-luna-seat",
+      "en": "Luna sits on the bed.",
+      "zh": "Luna 坐到了床上。",
+      "words": [],
+      "speaker": "narrator",
+      "focus": "bedside",
+      "emphasis": "luna"
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-goodnight-demo",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1740
+       },
+       {
+        "type": "line",
+        "id": "bedtime-night-to-toy",
+        "en": "Good night, Toy!",
+        "zh": "Good night, Toy!",
+        "words": [
+         "good-night"
+        ],
+        "speaker": "luna",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 520
+       },
+       {
+        "type": "line",
+        "id": "bedtime-night-to-luna",
+        "en": "Good night, Luna!",
+        "zh": "Good night, Luna!",
+        "words": [
+         "good-night"
+        ],
+        "speaker": "toy",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 1140
+       }
+      ]
+     },
+     {
+      "type": "choose",
+      "target": "bedtime-night-choice",
+      "model": {
+       "type": "line",
+       "id": "bedtime-night-model",
+       "en": "Which picture shows them saying good night?",
+       "zh": "哪张图里，他们在互道晚安？",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "picturePrompt": {
+        "target": {
+         "en": "Good night!",
+         "zh": "晚安！"
+        }
+       }
+      },
+      "correct": {
+       "type": "line",
+       "id": "bedtime-night-yes",
+       "en": "They say good night.",
+       "zh": "他们在互道晚安。",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "focus": "bedside"
+      },
+      "answer": "good-night",
+      "choices": [
+       {
+        "id": "wake-up",
+        "art": "bedtime-luna-wakes-up",
+        "labelEn": "Luna gets up in the morning",
+        "labelZh": "Luna 在早晨自己起床"
+       },
+       {
+        "id": "good-night",
+        "art": "bedtime-toy-good-night",
+        "labelEn": "Toy and Luna say good night under the moon",
+        "labelZh": "月亮下，小人和 Luna 互道晚安"
+       }
+      ],
+      "revealMs": 620,
+      "returnShot": {
+       "target": "bedside",
+       "durationMs": 540
+      }
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-your-turn",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 960
+       },
+       {
+        "type": "line",
+        "id": "bedtime-ask-help",
+        "en": "I’m ready.",
+        "zh": "我准备好了。",
+        "words": [],
+        "speaker": "toy",
+        "voiceLanguage": "en"
+       },
+       {
+        "type": "wait",
+        "ms": 720
+       },
+       {
+        "type": "line",
+        "id": "bedtime-your-turn",
+        "en": "It is your turn.",
+        "zh": "轮到你啦。",
+        "words": [],
+        "speaker": "narrator",
+        "focus": "bedside"
+       },
+       {
+        "type": "wait",
+        "ms": 610
+       },
+       {
+        "type": "line",
+        "id": "bedtime-magic-words",
+        "en": "Good night is magic. Say it softly.",
+        "zh": "晚安是魔法。轻轻地说吧。",
+        "words": [],
+        "speaker": "narrator",
+        "focus": "bedside"
+       },
+       {
+        "type": "wait",
+        "ms": 920
+       },
+       {
+        "type": "line",
+        "id": "bedtime-say-to-toy",
+        "en": "Can you say good night to Toy?",
+        "zh": "你能对发条小人说晚安吗？",
+        "words": [
+         "good-night"
+        ],
+        "speaker": "narrator",
+        "focus": "bedside",
+        "emphasis": "toy"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "line",
+      "id": "bedtime-good-night-model",
+      "en": "Good night!",
+      "zh": "Good night!",
+      "words": [
+       "good-night"
+      ],
+      "speaker": "narrator",
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "speak",
+      "target": "good-night",
+      "attempt": 1,
+      "voiceTarget": "toy",
+      "focus": "bedside",
+      "art": "bedtime-toy-good-night",
+      "model": {
+       "type": "line",
+       "id": "bedtime-good-night-model",
+       "en": "Good night!",
+       "zh": "Good night!",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "voiceLanguage": "en"
+      },
+      "modelPresented": true,
+      "prompt": {
+       "type": "line",
+       "id": "bedtime-say-to-toy",
+       "en": "Can you say good night to Toy?",
+       "zh": "你能对发条小人说晚安吗？",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "focus": "bedside",
+       "emphasis": "toy"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-goodnight-toy",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1490
+       },
+       {
+        "type": "line",
+        "id": "bedtime-toy-asleep",
+        "en": "Toy is sleeping.",
+        "zh": "发条小人睡着啦。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "focus": "bedside"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 830
+     },
+     {
+      "type": "line",
+      "id": "bedtime-say-to-bear",
+      "en": "Can you say good night to Bear?",
+      "zh": "你能对小熊说晚安吗？",
+      "words": [
+       "good-night"
+      ],
+      "speaker": "narrator",
+      "focus": "bedside",
+      "emphasis": "bear"
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "line",
+      "id": "bedtime-good-night-model",
+      "en": "Good night!",
+      "zh": "Good night!",
+      "words": [
+       "good-night"
+      ],
+      "speaker": "narrator",
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "speak",
+      "target": "good-night",
+      "attempt": 2,
+      "voiceTarget": "bear",
+      "focus": "bedside",
+      "art": "bedtime-toy-good-night",
+      "model": {
+       "type": "line",
+       "id": "bedtime-good-night-model",
+       "en": "Good night!",
+       "zh": "Good night!",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "voiceLanguage": "en"
+      },
+      "modelPresented": true,
+      "prompt": {
+       "type": "line",
+       "id": "bedtime-say-to-bear",
+       "en": "Can you say good night to Bear?",
+       "zh": "你能对小熊说晚安吗？",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "focus": "bedside",
+       "emphasis": "bear"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-goodnight-bear",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 2430
+       },
+       {
+        "type": "line",
+        "id": "bedtime-bear-asleep",
+        "en": "Bear is sleeping, too.",
+        "zh": "小熊也睡着啦。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "focus": "bedside"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 820
+     },
+     {
+      "type": "line",
+      "id": "bedtime-night-luna",
+      "en": "Can you say good night to Luna?",
+      "zh": "你能对 Luna 说晚安吗？",
+      "words": [
+       "good-night"
+      ],
+      "speaker": "narrator",
+      "focus": "bedside",
+      "emphasis": "luna"
+     },
+     {
+      "type": "wait",
+      "ms": 620
+     },
+     {
+      "type": "line",
+      "id": "bedtime-good-night-model",
+      "en": "Good night!",
+      "zh": "Good night!",
+      "words": [
+       "good-night"
+      ],
+      "speaker": "narrator",
+      "voiceLanguage": "en"
+     },
+     {
+      "type": "speak",
+      "target": "good-night",
+      "attempt": 3,
+      "voiceTarget": "luna",
+      "focus": "bedside",
+      "art": "bedtime-toy-good-night",
+      "model": {
+       "type": "line",
+       "id": "bedtime-good-night-model",
+       "en": "Good night!",
+       "zh": "Good night!",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "voiceLanguage": "en"
+      },
+      "modelPresented": true,
+      "prompt": {
+       "type": "line",
+       "id": "bedtime-night-luna",
+       "en": "Can you say good night to Luna?",
+       "zh": "你能对 Luna 说晚安吗？",
+       "words": [
+        "good-night"
+       ],
+       "speaker": "narrator",
+       "focus": "bedside",
+       "emphasis": "luna"
+      },
+      "questionPresented": true
+     },
+     {
+      "type": "scene",
+      "name": "bedtime-goodnight",
+      "lines": [
+       {
+        "type": "wait",
+        "ms": 1010
+       },
+       {
+        "type": "line",
+        "id": "bedtime-luna-whisper",
+        "en": "Good night, Bear!",
+        "zh": "Good night, Bear!",
+        "words": [
+         "good-night"
+        ],
+        "speaker": "luna",
+        "voiceLanguage": "en",
+        "focus": "bedside"
+       },
+       {
+        "type": "wait",
+        "ms": 3700
+       },
+       {
+        "type": "line",
+        "id": "bedtime-asleep",
+        "en": "Luna is sleeping now.",
+        "zh": "Luna 现在睡着了。",
+        "words": [
+         "sleep"
+        ],
+        "speaker": "narrator",
+        "focus": "bedside"
+       }
+      ]
+     },
+     {
+      "type": "wait",
+      "ms": 1620
+     }
+    ]
+   }
+  ],
+  "lines": [
+   {
+    "type": "line",
+    "id": "bedtime-moon",
+    "en": "Look at the moon.",
+    "zh": "看，月亮出来啦。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night",
+    "en": "It is late.",
+    "zh": "夜深啦。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-time",
+    "en": "It is time to sleep.",
+    "zh": "该睡觉啦。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "focus": "pair"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-still-play",
+    "en": "I don’t want to sleep!",
+    "zh": "我不想睡！",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "luna",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-toy-goal",
+    "en": "Let’s help Luna sleep.",
+    "zh": "我们帮 Luna 睡觉吧。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "toy",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-bear-goal",
+    "en": "I’m here, Luna.",
+    "zh": "我在这儿，Luna。",
+    "words": [],
+    "speaker": "bear",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-toy-urge",
+    "en": "Time to sleep, Luna.",
+    "zh": "Luna，该睡觉了。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "toy",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-bear-urge",
+    "en": "Come and sleep, Luna.",
+    "zh": "Luna，来睡觉吧。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "bear",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-play-more",
+    "en": "I want to play more!",
+    "zh": "我还想再玩一会儿！",
+    "words": [],
+    "speaker": "luna",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-can-close",
+    "en": "We can close them now.",
+    "zh": "现在可以关上了。",
+    "words": [
+     "close"
+    ],
+    "speaker": "narrator",
+    "focus": "curtains",
+    "emphasis": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-close-help",
+    "en": "Can you close them?",
+    "zh": "你能关上它们吗？",
+    "words": [
+     "close"
+    ],
+    "speaker": "narrator",
+    "focus": "curtains",
+    "emphasis": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-close",
+    "en": "Close them gently.",
+    "zh": "轻轻关上。",
+    "words": [
+     "close"
+    ],
+    "speaker": "narrator",
+    "voiceLanguage": "en",
+    "focus": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-closed",
+    "en": "They are closed.",
+    "zh": "关上啦。",
+    "words": [
+     "close"
+    ],
+    "speaker": "narrator",
+    "focus": "curtains",
+    "emphasis": "curtains"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-bear-tired",
+    "en": "Bear wants to sleep.",
+    "zh": "小熊想睡觉了。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "voiceLanguage": "en",
+    "focus": "bear",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-match-model",
+    "en": "Can you match each word to its picture?",
+    "zh": "你能把每个单词和它对应的图配对吗？",
+    "words": [],
+    "speaker": "narrator",
+    "picturePrompt": {
+     "target": {
+      "en": "",
+      "zh": ""
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "bedtime-match-close",
+    "en": "Close.",
+    "zh": "Close.",
+    "words": [],
+    "speaker": "narrator",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-match-sleep",
+    "en": "Sleep.",
+    "zh": "Sleep.",
+    "words": [],
+    "speaker": "narrator",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-close-yes",
+    "en": "Close and sleep. Well done!",
+    "zh": "关上，睡觉。都配对啦！",
+    "words": [
+     "close",
+     "sleep"
+    ],
+    "speaker": "narrator"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-stay",
+    "en": "I can stay here.",
+    "zh": "我可以在这儿陪你。",
+    "words": [],
+    "speaker": "bear",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-sleep-with-me",
+    "en": "Luna, sleep with me.",
+    "zh": "Luna，来陪我睡觉吧。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "bear",
+    "voiceLanguage": "en",
+    "focus": "bedside",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-yes-bear",
+    "en": "Yes, Bear!",
+    "zh": "好呀，小熊！",
+    "words": [],
+    "speaker": "luna",
+    "voiceLanguage": "en",
+    "focus": "bedside",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-luna-bed",
+    "en": "Luna goes to bed.",
+    "zh": "Luna 要上床啦。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-luna-seat",
+    "en": "Luna sits on the bed.",
+    "zh": "Luna 坐到了床上。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "bedside",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night-to-toy",
+    "en": "Good night, Toy!",
+    "zh": "Good night, Toy!",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "luna",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night-to-luna",
+    "en": "Good night, Luna!",
+    "zh": "Good night, Luna!",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "toy",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night-model",
+    "en": "Which picture shows them saying good night?",
+    "zh": "哪张图里，他们在互道晚安？",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "picturePrompt": {
+     "target": {
+      "en": "Good night!",
+      "zh": "晚安！"
+     }
+    }
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night-yes",
+    "en": "They say good night.",
+    "zh": "他们在互道晚安。",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-your-turn",
+    "en": "It is your turn.",
+    "zh": "轮到你啦。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-magic-words",
+    "en": "Good night is magic. Say it softly.",
+    "zh": "晚安是魔法。轻轻地说吧。",
+    "words": [],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-ask-help",
+    "en": "I’m ready.",
+    "zh": "我准备好了。",
+    "words": [],
+    "speaker": "toy",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-say-to-toy",
+    "en": "Can you say good night to Toy?",
+    "zh": "你能对发条小人说晚安吗？",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside",
+    "emphasis": "toy"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-say-to-bear",
+    "en": "Can you say good night to Bear?",
+    "zh": "你能对小熊说晚安吗？",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside",
+    "emphasis": "bear"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-night-luna",
+    "en": "Can you say good night to Luna?",
+    "zh": "你能对 Luna 说晚安吗？",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside",
+    "emphasis": "luna"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-good-night-model",
+    "en": "Good night!",
+    "zh": "Good night!",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "narrator",
+    "voiceLanguage": "en"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-toy-asleep",
+    "en": "Toy is sleeping.",
+    "zh": "发条小人睡着啦。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-bear-asleep",
+    "en": "Bear is sleeping, too.",
+    "zh": "小熊也睡着啦。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-luna-whisper",
+    "en": "Good night, Bear!",
+    "zh": "Good night, Bear!",
+    "words": [
+     "good-night"
+    ],
+    "speaker": "luna",
+    "voiceLanguage": "en",
+    "focus": "bedside"
+   },
+   {
+    "type": "line",
+    "id": "bedtime-asleep",
+    "en": "Luna is sleeping now.",
+    "zh": "Luna 现在睡着了。",
+    "words": [
+     "sleep"
+    ],
+    "speaker": "narrator",
+    "focus": "bedside"
+   }
+  ]
+ }
+}

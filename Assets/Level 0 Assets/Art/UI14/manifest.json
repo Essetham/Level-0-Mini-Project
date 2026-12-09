@@ -1,0 +1,393 @@
+{
+  "entries": [
+    {
+      "name": "panel_narration",
+      "file": "panel_narration.png",
+      "w": 1608,
+      "h": 200,
+      "pad": 34,
+      "border": [
+        82,
+        74,
+        82,
+        74
+      ]
+    },
+    {
+      "name": "panel_strip",
+      "file": "panel_strip.png",
+      "w": 1260,
+      "h": 152,
+      "pad": 30,
+      "border": [
+        78,
+        70,
+        78,
+        70
+      ]
+    },
+    {
+      "name": "badge_count",
+      "file": "badge_count.png",
+      "w": 100,
+      "h": 100,
+      "pad": 28
+    },
+    {
+      "name": "item_strip_active",
+      "file": "item_strip_active.png",
+      "w": 328,
+      "h": 128,
+      "pad": 28
+    },
+    {
+      "name": "btn_toolbar",
+      "file": "btn_toolbar.png",
+      "w": 140,
+      "h": 140,
+      "pad": 28
+    },
+    {
+      "name": "btn_pill_language",
+      "file": "btn_pill_language.png",
+      "w": 228,
+      "h": 136,
+      "pad": 28
+    },
+    {
+      "name": "btn_pill_music",
+      "file": "btn_pill_music.png",
+      "w": 240,
+      "h": 136,
+      "pad": 28
+    },
+    {
+      "name": "btn_pill_zoom",
+      "file": "btn_pill_zoom.png",
+      "w": 328,
+      "h": 136,
+      "pad": 28
+    },
+    {
+      "name": "btn_primary",
+      "file": "btn_primary.png",
+      "w": 628,
+      "h": 152,
+      "pad": 28
+    },
+    {
+      "name": "btn_secondary",
+      "file": "btn_secondary.png",
+      "w": 376,
+      "h": 160,
+      "pad": 28
+    },
+    {
+      "name": "btn_green_go",
+      "file": "btn_green_go.png",
+      "w": 628,
+      "h": 152,
+      "pad": 28
+    },
+    {
+      "name": "btn_close_red",
+      "file": "btn_close_red.png",
+      "w": 136,
+      "h": 136,
+      "pad": 28
+    },
+    {
+      "name": "btn_speech_replay",
+      "file": "btn_speech_replay.png",
+      "w": 164,
+      "h": 164,
+      "pad": 28
+    },
+    {
+      "name": "btn_speech_mic",
+      "file": "btn_speech_mic.png",
+      "w": 208,
+      "h": 208,
+      "pad": 36
+    },
+    {
+      "name": "badge_correct_check",
+      "file": "badge_correct_check.png",
+      "w": 144,
+      "h": 144,
+      "pad": 28
+    },
+    {
+      "name": "btn_mic_pass",
+      "file": "btn_mic_pass.png",
+      "w": 208,
+      "h": 208,
+      "pad": 36
+    },
+    {
+      "name": "btn_resume",
+      "file": "btn_resume.png",
+      "w": 240,
+      "h": 240,
+      "pad": 28
+    },
+    {
+      "name": "panel_speech",
+      "file": "panel_speech.png",
+      "w": 940,
+      "h": 864,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "panel_choice",
+      "file": "panel_choice.png",
+      "w": 1092,
+      "h": 784,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "panel_ending",
+      "file": "panel_ending.png",
+      "w": 972,
+      "h": 804,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "panel_gloss",
+      "file": "panel_gloss.png",
+      "w": 852,
+      "h": 1152,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "card_speech_inner",
+      "file": "card_speech_inner.png",
+      "w": 748,
+      "h": 432,
+      "pad": 24
+    },
+    {
+      "name": "card_choice_header",
+      "file": "card_choice_header.png",
+      "w": 900,
+      "h": 188,
+      "pad": 24
+    },
+    {
+      "name": "card_ending_art",
+      "file": "card_ending_art.png",
+      "w": 348,
+      "h": 256,
+      "pad": 28
+    },
+    {
+      "name": "card_choice",
+      "file": "card_choice.png",
+      "w": 470,
+      "h": 452,
+      "pad": 30
+    },
+    {
+      "name": "btn_ending_home",
+      "file": "btn_ending_home.png",
+      "w": 408,
+      "h": 208,
+      "pad": 28
+    },
+    {
+      "name": "btn_ending_replay",
+      "file": "btn_ending_replay.png",
+      "w": 392,
+      "h": 208,
+      "pad": 28
+    },
+    {
+      "name": "panel_interact_wide",
+      "file": "panel_interact_wide.png",
+      "w": 1132,
+      "h": 972,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "panel_word_pair",
+      "file": "panel_word_pair.png",
+      "w": 1232,
+      "h": 1012,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "name": "card_pair_item",
+      "file": "card_pair_item.png",
+      "w": 480,
+      "h": 268,
+      "pad": 30
+    },
+    {
+      "name": "panel_template_body",
+      "file": "panel_template_body.png",
+      "w": 1016,
+      "h": 736,
+      "pad": 48,
+      "border": [
+        108,
+        116,
+        108,
+        108
+      ]
+    },
+    {
+      "name": "panel_template_header_wave",
+      "file": "panel_template_header_wave.png",
+      "w": 920,
+      "h": 112,
+      "pad": 0,
+      "border": [
+        56,
+        20,
+        56,
+        52
+      ]
+    },
+    {
+      "name": "panel_template_wave_tile",
+      "file": "panel_template_wave_tile.png",
+      "w": 112,
+      "h": 20,
+      "pad": 0
+    },
+    {
+      "name": "btn_voice_replay_pill",
+      "file": "btn_voice_replay_pill.png",
+      "w": 240,
+      "h": 180,
+      "pad": 28
+    },
+    {
+      "name": "label_hover",
+      "file": "label_hover.png",
+      "w": 332,
+      "h": 120,
+      "pad": 26
+    },
+    {
+      "file": "mw_room_bg.png",
+      "w": 2048,
+      "h": 1536,
+      "border": null
+    },
+    {
+      "file": "mw_meter_bg.png",
+      "w": 628,
+      "h": 184,
+      "pad": 34
+    },
+    {
+      "file": "mw_rail_bg.png",
+      "w": 1828,
+      "h": 252,
+      "pad": 34
+    },
+    {
+      "file": "mw_hint_bubble.png",
+      "w": 908,
+      "h": 252,
+      "pad": 34
+    },
+    {
+      "file": "mw_challenge_panel.png",
+      "w": 1352,
+      "h": 1092,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_card_panel.png",
+      "w": 992,
+      "h": 1192,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_milestone_panel.png",
+      "w": 1092,
+      "h": 892,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_album_panel.png",
+      "w": 1672,
+      "h": 1292,
+      "pad": 76,
+      "border": [
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    {
+      "file": "mw_hotspot_idle.png",
+      "w": 96,
+      "h": 96,
+      "border": null
+    },
+    {
+      "file": "mw_hotspot_done.png",
+      "w": 96,
+      "h": 96,
+      "border": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+    "name": "L0Demo.Editor",
+    "rootNamespace": "L0Demo.Editor",
+    "references": [
+        "L0Demo.Runtime",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "DOTween.Modules",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.VectorGraphics",
+        "Unity.VectorGraphics.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
