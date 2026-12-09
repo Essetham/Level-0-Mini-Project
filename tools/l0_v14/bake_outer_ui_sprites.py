@@ -1,6 +1,6 @@
 """Bake/extract outer Level 0 UI sprites from the HTML 1.4 reference.
 
-Outputs 2x transparent PNGs to Assets/Level 0 Assets/Art/HtmlSprites/outer
+Outputs 2x transparent PNGs to Assets/Level0Assets/Art/HtmlSprites/outer
 and replaces the three Unit 1 story posters with the exact images embedded in
 Vala L0 1.4.html.
 """
@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
-ASSETS = ROOT / "Assets" / "Level 0 Assets"
+ASSETS = ROOT / "Assets" / "Level0Assets"
 OUT = ASSETS / "Art" / "HtmlSprites" / "outer"
 POSTERS = ASSETS / "Art" / "Generated" / "Posters"
 V14 = ASSETS / "Art" / "FromV14"

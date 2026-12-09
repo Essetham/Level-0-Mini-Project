@@ -1,7 +1,7 @@
 """Split the v1.4 story text into per-story ScriptableObject assets.
 
 For every story (lesson1/lesson2/story3) two assets are written under
-`Assets/Level 0 Assets/Resources/L0V14/StoryConfigs`:
+`Assets/Level0Assets/Resources/L0V14/StoryConfigs`:
 
 * `<Story>Lines.asset`  - every beat line (en/zh/audio) + title/ending copy
 * `<Story>Popups.asset` - choice/speech popup copy (instructions, labels, feedback, prompts)
@@ -16,7 +16,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ASSETS = os.path.join(ROOT, "Assets", "Level 0 Assets")
+ASSETS = os.path.join(ROOT, "Assets", "Level0Assets")
 DATA = os.path.join(ASSETS, "Data", "FromV14", "stories.json")
 RES = os.path.join(ASSETS, "Resources", "L0V14", "stories.json")
 CONFIG_DIR = os.path.join(ASSETS, "Resources", "L0V14", "StoryConfigs")

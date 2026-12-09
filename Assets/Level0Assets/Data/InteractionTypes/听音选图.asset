@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc8f98819d1a81d4e91538b0b0cc3b5e, type: 3}
+  m_Name: "\u542C\u97F3\u9009\u56FE"
+  m_EditorClassIdentifier: 
+  templateConfig:
+    title: "\u4E92\u52A8\u7EC3\u4E60"
+    enablePassCondition: 1
+    passDismissDelay: 1
+    dismissSlideDuration: 0.42
+    enableEnterAnimation: 1
+    enterSlideDistance: 680
+  modules:
+  - modulePrefab: {fileID: 4266805513483914926, guid: 0fcb67082a2fb3341b1ec86eb7f9f28b, type: 3}
+    moduleConfig:
+      rid: 651444354957180933
+  - modulePrefab: {fileID: 6576689038538296692, guid: 59b27f5d9ac333642baad68cd4dc9a6f, type: 3}
+    moduleConfig:
+      rid: 651444354957180934
+  references:
+    version: 2
+    RefIds:
+    - rid: 651444354957180933
+      type: {class: L0ViewWordSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        word: bear
+        replayAudio: {fileID: 0}
+        showReplayButton: 1
+    - rid: 651444354957180934
+      type: {class: L0PickImageSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        leftOption:
+          sprite: {fileID: 21300000, guid: d675f28e7f569f349ad31ebff28958a3, type: 3}
+          useSpriteSheetAnimation: 1
+          columns: 2
+          rows: 2
+          fps: 4
+          customFrames: []
+        rightOption:
+          sprite: {fileID: 21300000, guid: 12f6fee0f5cab4b46b4662f74c6d44c7, type: 3}
+          useSpriteSheetAnimation: 1
+          columns: 2
+          rows: 2
+          fps: 4
+          customFrames: []
+        correctIndex: 0

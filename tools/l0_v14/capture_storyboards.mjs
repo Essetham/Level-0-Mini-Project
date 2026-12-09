@@ -8,7 +8,7 @@ import { join } from "node:path";
 const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const HTML = "file:///D:/Makee/vala_level_0/Logs/sb_runtime/ValaL014_capture.html";
 const PORT = 9871;
-const OUT = process.argv[2] || "D:/Makee/vala_level_0/Assets/Level 0 Assets/Art/FromV14/Storyboards";
+const OUT = process.argv[2] || "D:/Makee/vala_level_0/Assets/Level0Assets/Art/FromV14/Storyboards";
 const PROFILE = join(OUT, "_edge_profile");
 mkdirSync(OUT, { recursive: true });
 rmSync(PROFILE, { recursive: true, force: true });

@@ -1,0 +1,1788 @@
+{
+  "source": "C:\\Users\\wo4su\\Downloads\\L0 Demo HTML\\Vala L0 v1.3.1.html",
+  "sourceBytes": 144416480,
+  "images": {
+    "world_01": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_01.png",
+      "w": 1448,
+      "h": 1086,
+      "bytes": 1709820,
+      "sourceVar": "rT",
+      "sourceMime": "webp",
+      "sha1": "67acdd9ebddbd1c3f2c9a06592546222f47d2c50"
+    },
+    "world_02": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_02.png",
+      "w": 1448,
+      "h": 1086,
+      "bytes": 2011818,
+      "sourceVar": "bT",
+      "sourceMime": "webp",
+      "sha1": "32610d01e86da2a838b2d5a4f61152dabd3d5846"
+    },
+    "world_03": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_03.png",
+      "w": 1448,
+      "h": 1086,
+      "bytes": 1852921,
+      "sourceVar": "ri",
+      "sourceMime": "webp",
+      "sha1": "9798424866d4e1b1bb67bf02dca33b03b00ca4b1"
+    },
+    "world_04": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_04.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1112607,
+      "sourceVar": "H6",
+      "sourceMime": "webp",
+      "sha1": "e46ab1c3850fb3d836feea4e93004950aa8a9826"
+    },
+    "world_05": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_05.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1160765,
+      "sourceVar": "y6",
+      "sourceMime": "webp",
+      "sha1": "6d239b5106a2e754a56a9412016848ebecc10dcc"
+    },
+    "world_06": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_06.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1103610,
+      "sourceVar": "P6",
+      "sourceMime": "webp",
+      "sha1": "0c7dea8917391680feaa695b7f0c9db87dce6dbb"
+    },
+    "world_07": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_07.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1036162,
+      "sourceVar": "e6",
+      "sourceMime": "webp",
+      "sha1": "1864ddf28a5327e670f31a659bb8e715e8c908e9"
+    },
+    "world_08": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_08.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1137952,
+      "sourceVar": "v6",
+      "sourceMime": "webp",
+      "sha1": "2976415e633a27b4e2b2c27dddd90da8bed113e3"
+    },
+    "world_09": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_09.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1213182,
+      "sourceVar": "X6",
+      "sourceMime": "webp",
+      "sha1": "949c48cbba025d9a7a97e02f3f236b80ef16bd68"
+    },
+    "world_10": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_10.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1132199,
+      "sourceVar": "f6",
+      "sourceMime": "webp",
+      "sha1": "46bc610f107c0be9d279a37c55b85421bd25b894"
+    },
+    "world_11": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_11.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1263993,
+      "sourceVar": "_6",
+      "sourceMime": "webp",
+      "sha1": "2695161ee82b409d41c397695834741bc41d229b"
+    },
+    "world_12": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_12.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1194915,
+      "sourceVar": "$6",
+      "sourceMime": "webp",
+      "sha1": "aa7aae0aba76987b38eb66464895885b483f1fb0"
+    },
+    "world_13": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_13.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1191163,
+      "sourceVar": "An",
+      "sourceMime": "webp",
+      "sha1": "c5cf76492e62376de080a92f80b9ff2e91fdfa68"
+    },
+    "world_14": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_14.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1176938,
+      "sourceVar": "qn",
+      "sourceMime": "webp",
+      "sha1": "1b7759afe596b157b070efc385b8e6e319809372"
+    },
+    "world_15": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_15.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1184470,
+      "sourceVar": "Vn",
+      "sourceMime": "webp",
+      "sha1": "c570e83674e9fa9b25df65183e205257b528dab6"
+    },
+    "world_16": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_16.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1119039,
+      "sourceVar": "En",
+      "sourceMime": "webp",
+      "sha1": "2857e240bfec4f7a3066f80243b3106ccc79e84c"
+    },
+    "world_17": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_17.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 998339,
+      "sourceVar": "Qn",
+      "sourceMime": "webp",
+      "sha1": "070386c37eda58582f965e3ed0bcb4d5a102912a"
+    },
+    "world_18": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_18.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1111861,
+      "sourceVar": "Cn",
+      "sourceMime": "webp",
+      "sha1": "1f73422148c3e71ad7184aa92e6b4041e4433f70"
+    },
+    "world_19": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_19.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1093754,
+      "sourceVar": "In",
+      "sourceMime": "webp",
+      "sha1": "6fe40fdb40c2062c238eb3d8855fe1a2308c4f71"
+    },
+    "world_20": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\world_20.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1134605,
+      "sourceVar": "Bn",
+      "sourceMime": "webp",
+      "sha1": "0e5e7661b923c21ede535527837037e0decfa9d6"
+    },
+    "story_luna_01": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_luna_01.png",
+      "w": 480,
+      "h": 720,
+      "bytes": 402540,
+      "sourceVar": "uu",
+      "sourceMime": "webp",
+      "sha1": "1a9279e78efebb285bac6e9a10163f9fa05b46d7"
+    },
+    "story_luna_02": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_luna_02.png",
+      "w": 480,
+      "h": 720,
+      "bytes": 387611,
+      "sourceVar": "zu",
+      "sourceMime": "webp",
+      "sha1": "f30c9fccb8e13027e5013b380445fb393ae6ae47"
+    },
+    "story_luna_03": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_luna_03.png",
+      "w": 480,
+      "h": 720,
+      "bytes": 401358,
+      "sourceVar": "du",
+      "sourceMime": "webp",
+      "sha1": "a804d1acc3a081b6f48861f330ad1665fe11983c"
+    },
+    "story_nia_01": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_nia_01.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1341278,
+      "sourceVar": "OT",
+      "sourceMime": "png",
+      "sha1": "b8db509df4d5bdd64f4720585a059e976f150a34"
+    },
+    "story_nia_02": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_nia_02.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1323612,
+      "sourceVar": "nu",
+      "sourceMime": "png",
+      "sha1": "62ef5be23541e5bcece2f301c6fc2de5b0f95b66"
+    },
+    "story_nia_03": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_nia_03.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1498422,
+      "sourceVar": "Lu",
+      "sourceMime": "png",
+      "sha1": "95e5f80055b37777df618f1d6929b5a082d6cd55"
+    },
+    "story_milo_01": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_milo_01.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1484712,
+      "sourceVar": "jT",
+      "sourceMime": "webp",
+      "sha1": "8d016e2c8a9d577aa4eda54bcaa41d4827bd62e1"
+    },
+    "story_milo_02": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_milo_02.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1476820,
+      "sourceVar": "Hu",
+      "sourceMime": "webp",
+      "sha1": "44faff9c856140d64c0ed9fa4167e0aa86a11f75"
+    },
+    "story_milo_03": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\story_milo_03.png",
+      "w": 1024,
+      "h": 768,
+      "bytes": 1436256,
+      "sourceVar": "yu",
+      "sourceMime": "webp",
+      "sha1": "6ea7bad07ae75e556bbc1df6293009e9ebe3f76a"
+    },
+    "luna_portrait": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Posters\\luna_portrait.png",
+      "w": 480,
+      "h": 720,
+      "bytes": 461428,
+      "sourceVar": "cw",
+      "sourceMime": "jpeg",
+      "sha1": "8a4197a30268994396d7147b4959cc2c046595d4"
+    },
+    "pouch_empty": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\pouch_empty.png",
+      "w": 1024,
+      "h": 1024,
+      "bytes": 1053958,
+      "sourceVar": "o6",
+      "sourceMime": "png",
+      "sha1": "128b644e512909690d67131eaba36fa1923c253f"
+    },
+    "pouch_stars": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\pouch_stars.png",
+      "w": 512,
+      "h": 512,
+      "bytes": 212921,
+      "sourceVar": "i6",
+      "sourceMime": "png",
+      "sha1": "7301a56bd45c21576f054de77ccd226e7ee5f28c"
+    },
+    "parcel_box": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\parcel_box.png",
+      "w": 1024,
+      "h": 789,
+      "bytes": 1109252,
+      "sourceVar": "N6",
+      "sourceMime": "png",
+      "sha1": "5d8a85c23b9beb5480e689f82bee90119b9c62fc"
+    },
+    "card_stack": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\card_stack.png",
+      "w": 512,
+      "h": 512,
+      "bytes": 364959,
+      "sourceVar": "d6",
+      "sourceMime": "png",
+      "sha1": "a5f8a63ea6f0dd4bb3fb4b9e58324396a2c366ec"
+    },
+    "star": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\star.png",
+      "w": 512,
+      "h": 512,
+      "bytes": 175204,
+      "sourceVar": "No",
+      "sourceMime": "png",
+      "sha1": "cb676e35a0abf6478e446ac73581d5b5743fc9de"
+    },
+    "card_pocket": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\card_pocket.png",
+      "w": 1024,
+      "h": 683,
+      "bytes": 613255,
+      "sourceVar": "Np",
+      "sourceMime": "webp",
+      "sha1": "3c14a4bef3977a7a555cafe1ed7f4d5b427240fc"
+    },
+    "book_open": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\book_open.png",
+      "w": 1400,
+      "h": 876,
+      "bytes": 1406888,
+      "sourceVar": "xx",
+      "sourceMime": "webp",
+      "sha1": "b955b9e89bfe1f741625e0427ff283f14d045528"
+    },
+    "gift_luna": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\gift_luna.png",
+      "w": 1024,
+      "h": 1128,
+      "bytes": 1511445,
+      "sourceVar": "cu",
+      "sourceMime": "png",
+      "sha1": "1fe6299575640f3aad0fdad4ace7d2d213efcf4b"
+    },
+    "gift_nia": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Parcel\\gift_nia.png",
+      "w": 1024,
+      "h": 1100,
+      "bytes": 1632241,
+      "sourceVar": "xu",
+      "sourceMime": "png",
+      "sha1": "6e48b91c439b24f49559833d2ab2fb0a97c1d9e4"
+    },
+    "word_sleep": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_sleep.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 469926,
+      "sourceVar": "ic",
+      "sourceMime": "webp",
+      "sha1": "d02e186347f28c0bbe37c62f4abcd5738aa7e717"
+    },
+    "word_sun": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_sun.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 226789,
+      "sourceVar": "pc",
+      "sourceMime": "webp",
+      "sha1": "cf0f0c0c4812cabe97a142aa6830c0b27adcb2af"
+    },
+    "word_listen": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_listen.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 535287,
+      "sourceVar": "Uc",
+      "sourceMime": "webp",
+      "sha1": "1b88b487217d1f9ade1982fea2b296e6df305d93"
+    },
+    "word_bear": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_bear.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 521908,
+      "sourceVar": "Ac",
+      "sourceMime": "webp",
+      "sha1": "aaa111172b872cbcf9619bd508a1b519aecfa07e"
+    },
+    "word_walk": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_walk.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 463006,
+      "sourceVar": "zc",
+      "sourceMime": "webp",
+      "sha1": "740982973f9dc8100ac1cbd6881f68a28b61c038"
+    },
+    "word_run": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_run.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 418167,
+      "sourceVar": "dc",
+      "sourceMime": "webp",
+      "sha1": "bd133c6028e25ed84151e48030188cfc4ae8b02a"
+    },
+    "word_play": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_play.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 494875,
+      "sourceVar": "oc",
+      "sourceMime": "webp",
+      "sha1": "dc3dbbc74f0bede5047bea2f44ccb2a2ada4dd7d"
+    },
+    "word_happy": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_happy.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 418199,
+      "sourceVar": "Bc",
+      "sourceMime": "webp",
+      "sha1": "381e4a2df45da28e8a3ebd040d3c49b50c41b7ff"
+    },
+    "word_open": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_open.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 535490,
+      "sourceVar": "Rc",
+      "sourceMime": "webp",
+      "sha1": "e6ee36b491cd9a22e75f064a852c62fe7717b704"
+    },
+    "word_close": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_close.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 455905,
+      "sourceVar": "Cc",
+      "sourceMime": "webp",
+      "sha1": "65e8c1901207a87b44460de9a4b8c053872ad359"
+    },
+    "word_big": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_big.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 442898,
+      "sourceVar": "qc",
+      "sourceMime": "webp",
+      "sha1": "ad8acb86b9bc31632da466ff4b32793bab9757e5"
+    },
+    "word_small": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_small.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 509686,
+      "sourceVar": "Kc",
+      "sourceMime": "webp",
+      "sha1": "9ed2104d6f11b2b6d605893f8b1ab2041bcabf0d"
+    },
+    "word_round": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_round.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 675675,
+      "sourceVar": "xc",
+      "sourceMime": "webp",
+      "sha1": "26ba92d213801c44013e8ae7955560fe3fe1293a"
+    },
+    "word_up": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_up.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 393903,
+      "sourceVar": "Nc",
+      "sourceMime": "webp",
+      "sha1": "aee2ee21f4136a1f67867676eeb99da7a54b539f"
+    },
+    "word_down": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_down.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 363414,
+      "sourceVar": "Ic",
+      "sourceMime": "webp",
+      "sha1": "e0e0cace0e66b0126a661c39cc90a94d1e7d972e"
+    },
+    "word_in": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_in.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 530834,
+      "sourceVar": "gc",
+      "sourceMime": "webp",
+      "sha1": "876ea6dd1759473a08b21aa14e6e847421c73bbf"
+    },
+    "word_under": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_under.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 646001,
+      "sourceVar": "mc",
+      "sourceMime": "webp",
+      "sha1": "21d968a8d2a87bdc6a37c89b01905fb312b261a7"
+    },
+    "word_slow": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_slow.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 399214,
+      "sourceVar": "kc",
+      "sourceMime": "webp",
+      "sha1": "95a931c8a010caccde4413c13d55a3b392e11c71"
+    },
+    "word_fast": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_fast.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 399214,
+      "sourceVar": "kc",
+      "sourceMime": "webp",
+      "sha1": "95a931c8a010caccde4413c13d55a3b392e11c71"
+    },
+    "word_cat": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_cat.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 530338,
+      "sourceVar": "Qc",
+      "sourceMime": "webp",
+      "sha1": "2f667f85c4b1ad3d6956f262e83d72fb06581321"
+    },
+    "word_sit": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_sit.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 407916,
+      "sourceVar": "Gc",
+      "sourceMime": "webp",
+      "sha1": "c9606a7e03db340f1700146c243b37b135691c20"
+    },
+    "word_stand": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_stand.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 416011,
+      "sourceVar": "Jc",
+      "sourceMime": "webp",
+      "sha1": "c78b79cae922b2eb7259d151385cff71132f1c5b"
+    },
+    "word_bird": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_bird.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 425898,
+      "sourceVar": "Vc",
+      "sourceMime": "webp",
+      "sha1": "43cd635bbdaf97251fa6c5e8198ceaddb9a4a706"
+    },
+    "word_ball": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_ball.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 182507,
+      "sourceVar": "$j",
+      "sourceMime": "webp",
+      "sha1": "d9f4321a62eb553eec38f6803d3665777e4f0e40"
+    },
+    "word_book": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_book.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 390953,
+      "sourceVar": "Ec",
+      "sourceMime": "webp",
+      "sha1": "fff812d10cac46a1ccc63706b5694eded6c349b1"
+    },
+    "word_soft": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_soft.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 466377,
+      "sourceVar": "Yc",
+      "sourceMime": "webp",
+      "sha1": "d7bc128c505f9ac3db7a7b90f29e7430de09ddec"
+    },
+    "word_on": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_on.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 472553,
+      "sourceVar": "ac",
+      "sourceMime": "webp",
+      "sha1": "a26e7e560bc6f291ff56a630122f2be25b87ad86"
+    },
+    "word_out": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_out.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 415876,
+      "sourceVar": "Sc",
+      "sourceMime": "webp",
+      "sha1": "724578f5b36c923b833015c9f377ba4b9feb31b7"
+    },
+    "word_turn": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_turn.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 573464,
+      "sourceVar": "uc",
+      "sourceMime": "webp",
+      "sha1": "f78bd8f59ed7162dcd6c0bf2631b47d9d9490b48"
+    },
+    "word_stop": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Cards\\word_stop.png",
+      "w": 768,
+      "h": 768,
+      "bytes": 397341,
+      "sourceVar": "Mc",
+      "sourceMime": "webp",
+      "sha1": "fd1e0865623d5c1d392bf18450af6d9ac167c0bf"
+    },
+    "paper": {
+      "path": "client\\Assets\\Level0Assets\\Art\\Generated\\Backgrounds\\paper.png",
+      "w": 1536,
+      "h": 1024,
+      "bytes": 1889993
+    }
+  },
+  "fonts": [
+    {
+      "family": "Fredoka",
+      "weight": "500",
+      "path": "client\\Assets\\Level0Assets\\Fonts\\Fredoka-500.woff2",
+      "format": "woff2"
+    }
+  ],
+  "audio": [
+    {
+      "name": "l0_bgm",
+      "path": "client\\Assets\\Level0Assets\\Audio\\BGM\\l0_bgm.mp3",
+      "bytes": 3098053
+    },
+    {
+      "name": "sleep_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sleep_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "sun_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sun_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "listen_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\listen_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "bear_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\bear_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "walk_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\walk_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "run_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\run_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "play_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\play_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "happy_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\happy_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "open_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\open_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "close_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\close_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "big_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\big_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "small_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\small_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "round_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\round_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "up_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\up_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "down_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\down_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "in_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\in_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "under_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\under_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "slow_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\slow_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "fast_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\fast_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "cat_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\cat_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "sit_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sit_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "stand_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\stand_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "bird_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\bird_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "ball_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\ball_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "book_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\book_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "soft_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\soft_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "on_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\on_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "out_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\out_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "turn_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\turn_en.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "stop_en",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\stop_en.mp3",
+      "bytes": 22221
+    },
+    {
+      "name": "sleep_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sleep_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "sun_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sun_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "listen_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\listen_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "bear_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\bear_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "walk_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\walk_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "run_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\run_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "play_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\play_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "happy_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\happy_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "open_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\open_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "close_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\close_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "big_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\big_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "small_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\small_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "round_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\round_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "up_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\up_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "down_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\down_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "in_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\in_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "under_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\under_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "slow_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\slow_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "fast_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\fast_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "cat_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\cat_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "sit_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\sit_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "stand_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\stand_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "bird_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\bird_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "ball_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\ball_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "book_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\book_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "soft_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\soft_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "on_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\on_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "out_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\out_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "turn_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\turn_zh.mp3",
+      "bytes": 24813
+    },
+    {
+      "name": "stop_zh",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Words\\stop_zh.mp3",
+      "bytes": 22221
+    },
+    {
+      "name": "pouch_remaining_1",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_1.mp3",
+      "bytes": 35181
+    },
+    {
+      "name": "pouch_remaining_2",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_2.mp3",
+      "bytes": 35373
+    },
+    {
+      "name": "pouch_remaining_3",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_3.mp3",
+      "bytes": 35757
+    },
+    {
+      "name": "pouch_remaining_4",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_4.mp3",
+      "bytes": 35373
+    },
+    {
+      "name": "pouch_remaining_5",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_5.mp3",
+      "bytes": 34989
+    },
+    {
+      "name": "pouch_remaining_6",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_6.mp3",
+      "bytes": 35373
+    },
+    {
+      "name": "pouch_remaining_7",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_7.mp3",
+      "bytes": 35565
+    },
+    {
+      "name": "pouch_remaining_8",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\pouch_remaining_8.mp3",
+      "bytes": 35373
+    },
+    {
+      "name": "roadmap_lock_1",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_1.mp3",
+      "bytes": 36333
+    },
+    {
+      "name": "roadmap_lock_2",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_2.mp3",
+      "bytes": 37197
+    },
+    {
+      "name": "roadmap_lock_3",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_3.mp3",
+      "bytes": 37197
+    },
+    {
+      "name": "roadmap_lock_4",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_4.mp3",
+      "bytes": 37197
+    },
+    {
+      "name": "roadmap_lock_5",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_5.mp3",
+      "bytes": 36909
+    },
+    {
+      "name": "roadmap_lock_6",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_6.mp3",
+      "bytes": 36909
+    },
+    {
+      "name": "roadmap_lock_7",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_7.mp3",
+      "bytes": 37197
+    },
+    {
+      "name": "roadmap_lock_8",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_8.mp3",
+      "bytes": 36909
+    },
+    {
+      "name": "roadmap_lock_9",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_9.mp3",
+      "bytes": 37485
+    },
+    {
+      "name": "roadmap_lock_10",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_10.mp3",
+      "bytes": 37773
+    },
+    {
+      "name": "roadmap_lock_11",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_11.mp3",
+      "bytes": 38637
+    },
+    {
+      "name": "roadmap_lock_12",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_12.mp3",
+      "bytes": 38637
+    },
+    {
+      "name": "roadmap_lock_13",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_13.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_14",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_14.mp3",
+      "bytes": 39213
+    },
+    {
+      "name": "roadmap_lock_15",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_15.mp3",
+      "bytes": 38637
+    },
+    {
+      "name": "roadmap_lock_16",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_16.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_17",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_17.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_18",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_18.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_19",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_19.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_20",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_20.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_21",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_21.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_22",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_22.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_23",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_23.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_24",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_24.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_25",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_25.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_26",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_26.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_27",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_27.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_28",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_28.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_29",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_29.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_30",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_30.mp3",
+      "bytes": 39213
+    },
+    {
+      "name": "roadmap_lock_31",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_31.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_32",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_32.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_33",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_33.mp3",
+      "bytes": 42093
+    },
+    {
+      "name": "roadmap_lock_34",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_34.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_35",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_35.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_36",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_36.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_37",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_37.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_38",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_38.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_39",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_39.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_40",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_40.mp3",
+      "bytes": 39213
+    },
+    {
+      "name": "roadmap_lock_41",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_41.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_42",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_42.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_43",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_43.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_44",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_44.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_45",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_45.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_46",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_46.mp3",
+      "bytes": 41805
+    },
+    {
+      "name": "roadmap_lock_47",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_47.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_48",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_48.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_49",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_49.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_50",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_50.mp3",
+      "bytes": 38349
+    },
+    {
+      "name": "roadmap_lock_51",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_51.mp3",
+      "bytes": 39789
+    },
+    {
+      "name": "roadmap_lock_52",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_52.mp3",
+      "bytes": 39789
+    },
+    {
+      "name": "roadmap_lock_53",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_53.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_54",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_54.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_55",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_55.mp3",
+      "bytes": 39501
+    },
+    {
+      "name": "roadmap_lock_56",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_56.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_57",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_57.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_58",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_58.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_59",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_59.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_60",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_60.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_61",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_61.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_62",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_62.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_63",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_63.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_64",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_64.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_65",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_65.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_66",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_66.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_67",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_67.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_68",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_68.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_69",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_69.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_70",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_70.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_71",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_71.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_72",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_72.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_73",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_73.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_74",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_74.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_75",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_75.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_76",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_76.mp3",
+      "bytes": 41229
+    },
+    {
+      "name": "roadmap_lock_77",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_77.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_78",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_78.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_79",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_79.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_80",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_80.mp3",
+      "bytes": 38637
+    },
+    {
+      "name": "roadmap_lock_81",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_81.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_82",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_82.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_83",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_83.mp3",
+      "bytes": 41517
+    },
+    {
+      "name": "roadmap_lock_84",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_84.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_85",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_85.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_86",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_86.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_87",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_87.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_88",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_88.mp3",
+      "bytes": 40941
+    },
+    {
+      "name": "roadmap_lock_89",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_89.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_90",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_90.mp3",
+      "bytes": 38925
+    },
+    {
+      "name": "roadmap_lock_91",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_91.mp3",
+      "bytes": 39789
+    },
+    {
+      "name": "roadmap_lock_92",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_92.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_93",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_93.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_94",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_94.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_95",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_95.mp3",
+      "bytes": 40077
+    },
+    {
+      "name": "roadmap_lock_96",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_96.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_97",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_97.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_98",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_98.mp3",
+      "bytes": 40653
+    },
+    {
+      "name": "roadmap_lock_99",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_99.mp3",
+      "bytes": 40365
+    },
+    {
+      "name": "roadmap_lock_100",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_100.mp3",
+      "bytes": 38637
+    },
+    {
+      "name": "roadmap_lock_101",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_101.mp3",
+      "bytes": 42381
+    },
+    {
+      "name": "roadmap_lock_102",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_102.mp3",
+      "bytes": 42381
+    },
+    {
+      "name": "roadmap_lock_103",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_103.mp3",
+      "bytes": 42957
+    },
+    {
+      "name": "roadmap_lock_104",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_104.mp3",
+      "bytes": 42957
+    },
+    {
+      "name": "roadmap_lock_105",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_105.mp3",
+      "bytes": 42093
+    },
+    {
+      "name": "roadmap_lock_106",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_106.mp3",
+      "bytes": 43245
+    },
+    {
+      "name": "roadmap_lock_107",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_107.mp3",
+      "bytes": 42669
+    },
+    {
+      "name": "roadmap_lock_108",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_108.mp3",
+      "bytes": 42669
+    },
+    {
+      "name": "roadmap_lock_109",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_109.mp3",
+      "bytes": 42669
+    },
+    {
+      "name": "roadmap_lock_110",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_110.mp3",
+      "bytes": 42381
+    },
+    {
+      "name": "roadmap_lock_111",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_111.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_112",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_112.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_113",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_113.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_114",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_114.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_115",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_115.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_116",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_116.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_117",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_117.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_118",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_118.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_119",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_119.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_120",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_120.mp3",
+      "bytes": 42093
+    },
+    {
+      "name": "roadmap_lock_121",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_121.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_122",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_122.mp3",
+      "bytes": 44109
+    },
+    {
+      "name": "roadmap_lock_123",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_123.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_124",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_124.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_125",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_125.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_126",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_126.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_127",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_127.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_128",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_128.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_129",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_129.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_130",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_130.mp3",
+      "bytes": 42669
+    },
+    {
+      "name": "roadmap_lock_131",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_131.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_132",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_132.mp3",
+      "bytes": 44973
+    },
+    {
+      "name": "roadmap_lock_133",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_133.mp3",
+      "bytes": 45837
+    },
+    {
+      "name": "roadmap_lock_134",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_134.mp3",
+      "bytes": 45837
+    },
+    {
+      "name": "roadmap_lock_135",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_135.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_136",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_136.mp3",
+      "bytes": 45549
+    },
+    {
+      "name": "roadmap_lock_137",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_137.mp3",
+      "bytes": 45261
+    },
+    {
+      "name": "roadmap_lock_138",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_138.mp3",
+      "bytes": 45549
+    },
+    {
+      "name": "roadmap_lock_139",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_139.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_140",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_140.mp3",
+      "bytes": 42669
+    },
+    {
+      "name": "roadmap_lock_141",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_141.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_142",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_142.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_143",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_143.mp3",
+      "bytes": 45261
+    },
+    {
+      "name": "roadmap_lock_144",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_144.mp3",
+      "bytes": 45261
+    },
+    {
+      "name": "roadmap_lock_145",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_145.mp3",
+      "bytes": 44397
+    },
+    {
+      "name": "roadmap_lock_146",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_146.mp3",
+      "bytes": 45261
+    },
+    {
+      "name": "roadmap_lock_147",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_147.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_148",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_148.mp3",
+      "bytes": 45261
+    },
+    {
+      "name": "roadmap_lock_149",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_149.mp3",
+      "bytes": 44685
+    },
+    {
+      "name": "roadmap_lock_150",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_150.mp3",
+      "bytes": 42093
+    },
+    {
+      "name": "roadmap_lock_151",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_151.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_152",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_152.mp3",
+      "bytes": 43533
+    },
+    {
+      "name": "roadmap_lock_153",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_153.mp3",
+      "bytes": 44109
+    },
+    {
+      "name": "roadmap_lock_154",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_154.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_155",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_155.mp3",
+      "bytes": 43245
+    },
+    {
+      "name": "roadmap_lock_156",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_156.mp3",
+      "bytes": 44109
+    },
+    {
+      "name": "roadmap_lock_157",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_157.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_158",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_158.mp3",
+      "bytes": 44109
+    },
+    {
+      "name": "roadmap_lock_159",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_159.mp3",
+      "bytes": 43821
+    },
+    {
+      "name": "roadmap_lock_160",
+      "path": "client\\Assets\\Level0Assets\\Audio\\Narration\\roadmap_lock_160.mp3",
+      "bytes": 42381
+    }
+  ]
+}

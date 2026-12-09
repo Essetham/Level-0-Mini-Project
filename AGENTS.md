@@ -8,8 +8,8 @@ without loading the full Vala client (240k+ assets, HybridCLR, GameFramework).
 
 1. Unity **2022.3.62f3** (`C:\Program Files\Unity 2022.3.62f3\Editor\Unity.exe`).
 2. Open this folder as a project.
-3. Open `Assets/Level 0 Assets/Scenes/L0Demo.unity`, press **Play**.
-4. Scene Book demo: `Assets/Level 0 Assets/SceneBook/Scenes/L0SceneBookDemo.unity`.
+3. Open `Assets/Level0Assets/Scenes/L0Demo.unity`, press **Play**.
+4. Scene Book demo: `Assets/Level0Assets/SceneBook/Scenes/L0SceneBookDemo.unity`.
 
 No launcher, login, server, Config table or HybridCLR bootstrap is needed.
 
@@ -20,7 +20,7 @@ Park), SceneBook, L0 story popup prefabs, L0StoryVerticalSlice scene.
 
 Excluded: `Scenes/Unit 1/L0U1L1.unity` (real 3D level, depends on ValaStory,
 Astar, SceneTable, Spine runtime and the main project's 3D art) and everything
-outside `Level 0 Assets`.
+outside `Assets/Level0Assets`.
 
 ## Migrated dependencies
 
@@ -66,14 +66,14 @@ Smoke test through MCP: `manage_scene load` → `manage_editor play` →
 Extracted from `C:/Users/wo4su/Downloads/L0 Demo HTML/Vala L0 1.4.html`:
 
 - `tools/l0_v14/extract_v14.py` — pulls audio (1043 mp3/wav), images (71 png),
-  and the JS content blobs into `Assets/Level 0 Assets/{Audio,Art,Data}/FromV14`.
+  and the JS content blobs into `Assets/Level0Assets/{Audio,Art,Data}/FromV14`.
 - `tools/l0_v14/build_v14_stories.py` — emits `Data/FromV14/stories.json`
   (copied to `Resources/L0V14/stories.json`).
 - `Tools/Level 0/V14/1. Build Asset Libraries` — builds `L0V14Audio` / `L0V14Art`.
 - `Tools/Level 0/V14/2. Build Scenes` — builds the five scenes + build settings + config wiring.
 - `Tools/Level 0/V14/3. Build Everything`.
 
-Scenes (`Assets/Level 0 Assets/Scenes/V14/`):
+Scenes (`Assets/Level0Assets/Scenes/V14/`):
 
 | Scene | Controller | Save key |
 |---|---|---|
@@ -81,8 +81,9 @@ Scenes (`Assets/Level 0 Assets/Scenes/V14/`):
 | L0MiniWorld | `L0V14MiniWorldPlayer` | `l0v14.miniworld` |
 | L0SmallTheater | `L0V14TheaterPlayer` | — |
 
-Runtime lives in `Scripts/Runtime/V14/`. Progress writes back to `L0DemoState`
-(stars, `storyDone`, `collectedWords`) through `L0V14Link`.
+Runtime lives in `Assets/Deer/Scripts/Hotfix/L0Scripts/Runtime/V14/`. Progress
+writes back to `L0DemoState` (stars, `storyDone`, `collectedWords`) through
+`L0V14Link`.
 
 Note: Unity 2022.3 cannot import `.webp`; the extractor output is converted to PNG.
 
@@ -111,43 +112,48 @@ the existing Fredoka + ChillRoundGothic (accepted visual deviation).
 本工程是 `vala_unity_stable/client` 的**并行分支**，不是镜像。回灌前必须先 diff，
 禁止整目录覆盖式同步。
 
-### 1. 目录映射（standalone → client）
+### 1. 目录映射（已与 client 完全一致，1:1 可对应）
 
-| standalone | client |
-|---|---|
-| `Assets/Level 0 Assets/Scripts/Runtime/**` | `Assets/Deer/Scripts/Hotfix/L0Scripts/Runtime/**` |
-| `Assets/Level 0 Assets/Scripts/Editor/**` | `Assets/Deer/Scripts/Hotfix/L0Scripts/Editor/**` |
-| `Assets/Level 0 Assets/SceneBook/**` | `Assets/Level0Assets/SceneBook/**`（asmdef 同名，可 1:1） |
-| `Assets/Level 0 Assets/{Art,Audio,Data,Prefabs,Scenes,Shaders,Animations,Fonts,Resources}` | `Assets/Level0Assets/{...}` |
-| `tools/l0_v14/*` | 留在本仓库（或仓库根 `tools/`），**不要放进 `client/Assets`** |
+| 内容 | standalone | client |
+|---|---|---|
+| L0 脚本 | `Assets/Deer/Scripts/Hotfix/L0Scripts/{Runtime,Editor}/**` | 同左 |
+| L0 资产 | `Assets/Level0Assets/{Art,Audio,Data,Prefabs,Scenes,Shaders,Animations,Fonts,Resources}/**` | 同左 |
+| SceneBook | `Assets/Level0Assets/SceneBook/**` | 同左 |
+| `tools/l0_v14/*` | 留在本仓库（或仓库根 `tools/`） | **不要放进 `client/Assets`** |
 
-### 2. asmdef 差异（必须遵守）
+### 2. 程序集（已与 client 一致）
 
-- standalone：`L0Demo.Runtime` / `L0Demo.Editor`
-- client：`L0Scripts.Runtime` / `L0Scripts.Editor`（`rootNamespace` 同为 `L0Demo`）
-- 复制 `.cs` 时**不要**复制 `L0Demo.asmdef` / `L0Demo.Editor.asmdef`；client 的程序集文件不要覆盖。
-- 新代码若需要新程序集引用，改 client 的 `L0Scripts.*.asmdef`，不要引入 `L0Demo.*` 程序集名。
-- `L0Demo.SceneBook.Runtime/Editor` 两边同名，可连同 asmdef 一起复制。
+- 两边都是 `L0Scripts.Runtime` / `L0Scripts.Editor`（`rootNamespace` 为
+  `L0Demo` / `L0Demo.Editor`）。
+- `L0Demo.SceneBook.Runtime` / `L0Demo.SceneBook.Editor` 两边同名。
+- asmdef 文件可 1:1 复制；若 client 侧新增了引用（例如新的包），以 client 的
+  asmdef 为准合并，不要覆盖回退。
 
-### 3. 路径常量重写（最容易踩的坑）
+### 3. 路径常量
 
-standalone 用 `"Assets/Level 0 Assets"`，client 用 `"Assets/Level0Assets"`。
-client 侧已全量改写（旧路径 0 处 / 新路径 43 处），**直接把 standalone 的编辑器脚本拷过去会让
-所有构建菜单找不到资产**。
+- 两边统一使用 `"Assets/Level0Assets"`，**不再需要路径替换**。
+- 守卫检查（回灌后必须为 0，防止把旧版本文件带回去）：
 
-复制编辑器脚本后必须执行：
+  ```bash
+  grep -rn "Assets/Level 0 Assets" client/Assets/Deer/Scripts/Hotfix/L0Scripts
+  ```
 
-```bash
-grep -rl 'Assets/Level 0 Assets' <目标目录> | xargs sed -i 's|Assets/Level 0 Assets|Assets/Level0Assets|g'
-```
+- 历史注意：2026-12-09 之前本工程用的是 `Assets/Level 0 Assets`（带空格）与
+  `L0Demo.Runtime/Editor` 程序集。若从旧分支/旧提交取文件，必须替换路径与程序集名，
+  否则菜单工具找不到资产、序列化类型解析失败。
 
-受影响文件（当前共 15 个、45 处）：`L0SceneBuilder`(5)、`L0StoryPopupPrefabBuilder`(6)、
-`L0V14MiniWorldSceneBuilder`(5)、`L0StoryVerticalSliceBuilder`(5)、`L0PopupTemplateBuilder`(4)、
-`L0V14UIFactory`(2)、`L0V14LessonSceneBuilder`(2)、`L0V14MiniWorldPopupBuilder`(2)、
-`L0PrefabBaker`(2)、`L0AssetSetup`(2)、`L0InteractionTypeExporter`(2)、`L0V14Builder`(1)、
-`L0V14PopupBuilder`(1)、`L0VectorImport`(1)、`Runtime/Screens/L0BookScreen`(2)。
+### 3.1 布局迁移记录（2026-12-09）
 
-长期建议：把根路径抽成 `L0Paths.Root` 常量，两边只在常量处不同。
+为与 client 对齐，做过以下一次性重构（GUID 全部保留）：
+
+1. `Assets/Level 0 Assets` → `Assets/Level0Assets`
+2. `Assets/Level0Assets/Scripts/{Runtime,Editor}` → `Assets/Deer/Scripts/Hotfix/L0Scripts/{Runtime,Editor}`
+3. `L0Demo.asmdef` → `L0Scripts.Runtime.asmdef`；`L0Demo.Editor.asmdef` → `L0Scripts.Editor.asmdef`
+4. 全部 `"Assets/Level 0 Assets"` 字符串（.cs/.asset/.json/EditorBuildSettings/工具脚本）已改为新路径
+5. **程序集改名后的隐藏坑**：序列化资产里的 `SerializeReference` 类型标签
+   `type: {class: ..., ns: ..., asm: L0Demo.Runtime}` 和 UnityEvent 的
+   `m_TargetAssemblyTypeName: ..., L0Demo.Runtime` 都必须改成 `L0Scripts.Runtime`，
+   否则运行时报 `Unknown managed type referenced`。已批量修复 8 个 asset + 1 个场景。
 
 ### 4. GUID / `.meta` 规则
 
@@ -181,8 +187,8 @@ client 侧重建顺序（`Tools/Level 0/V14/`）：
 
 重建后必须同步：
 
-- `ProjectSettings/EditorBuildSettings.asset`（新增 `Assets/Level0Assets/Scenes/V14/*.unity`）
-- `Assets/Level0Assets/Data/L0DemoConfig.asset` 的 `scenePath`（client 前缀是 `Assets/Level0Assets`）
+- `ProjectSettings/EditorBuildSettings.asset`（登记 `Assets/Level0Assets/Scenes/V14/*.unity`）
+- `Assets/Level0Assets/Data/L0DemoConfig.asset` 的 `scenePath`（两边路径前缀相同）
 
 ### 6. 数据与资源再生成
 
@@ -217,8 +223,8 @@ client 侧重建顺序（`Tools/Level 0/V14/`）：
 
 | 目录 | 差异 |
 |---|---|
-| `Scripts/Runtime/V14` | `> L0V14KeywordCounterStrip.cs`、`> L0V14NarrationPopup.cs` |
-| `Scripts/Editor` | `< L0InteractionTypeExporter.cs` |
+| `L0Scripts/Runtime/V14` | `> L0V14KeywordCounterStrip.cs`、`> L0V14NarrationPopup.cs` |
+| `L0Scripts/Editor` | `< L0InteractionTypeExporter.cs` |
 | `Prefabs/Story` | `> L0StoryKeywordCounter.prefab`、`> L0StoryNarrationPopup.prefab`、`> L0StoryOpeningCeremony.prefab` |
 | `Scenes/V14` | `< L0Story1.unity` |
 | `Resources/L0V14` | 完全一致 |
@@ -237,12 +243,14 @@ client 侧重建顺序（`Tools/Level 0/V14/`）：
 ### 9. 回灌 checklist
 
 1. standalone 侧先跑通：编译 0 error + Play 冒烟（三故事 / MiniWorld / Theater）。
-2. 生成差异清单：`diff -rq <standalone目录> <client目录>`。
-3. 复制 `.cs` + `.meta` 到 client 的 `L0Scripts` 对应子目录，编辑器脚本做路径替换（第 3 节）。
+2. 生成差异清单：`diff -rq <standalone目录> <client目录>`（布局一致，可直接对比）。
+3. 复制 `.cs` + `.meta` 到 client 的 `Assets/Deer/Scripts/Hotfix/L0Scripts/` 对应子目录
+   （路径已一致，无需替换）。
 4. 复制资产时成对带 `.meta`，跳过 client 独有文件。
 5. 在 client 里依次跑 `0 → 1 → 4 → 5` 菜单重建。
 6. 校验：编译 0 error；缺失脚本 / 坏 shader / 坏字体 / 配置缺失引用 = 0；
-   `grep -rn "Assets/Level 0 Assets" client/.../L0Scripts` 必须为 0。
+   `grep -rn "Assets/Level 0 Assets" client/.../L0Scripts` 必须为 0；
+   `grep -rn "asm: L0Demo.Runtime" client/Assets` 必须为 0。
 7. 更新 `EditorBuildSettings` 与 `L0DemoConfig.scenePath`。
 8. 不提交 `Library/`、`Logs/`、`Screenshots/`。
 

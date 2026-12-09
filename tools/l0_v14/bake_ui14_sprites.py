@@ -3,7 +3,7 @@ import json, math, os
 from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, "Assets", "Level 0 Assets", "Art", "UI14")
+OUT = os.path.join(ROOT, "Assets", "Level0Assets", "Art", "UI14")
 S = 2
 
 IVORY=(255,253,247,255); WELL=(245,241,230,255); WELL_EDGE=(230,222,201,255)

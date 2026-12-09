@@ -2,12 +2,12 @@ import json, os, math
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 from bake_ui14_sprites import wave_panel, panel_plain, PURPLE_EDGE, GOLD_EDGE
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ART=os.path.join(ROOT,'Assets','Level 0 Assets','Art','UI14'); os.makedirs(ART,exist_ok=True)
+ART=os.path.join(ROOT,'Assets','Level0Assets','Art','UI14'); os.makedirs(ART,exist_ok=True)
 entries=[]
 def save(img,name,border=None):
     img.save(os.path.join(ART,name)); entries.append({'file':name,'w':img.width,'h':img.height,'border':border})
 # warm storybook room backdrop
-src_path=os.path.join(ROOT,'Assets','Level 0 Assets','Art','FromV14','Storyboards','sb_lesson1_2_sun.png')
+src_path=os.path.join(ROOT,'Assets','Level0Assets','Art','FromV14','Storyboards','sb_lesson1_2_sun.png')
 if os.path.exists(src_path):
     src=Image.open(src_path).convert('RGB'); ratio=4/3; sw,sh=src.size
     if sw/sh>ratio:

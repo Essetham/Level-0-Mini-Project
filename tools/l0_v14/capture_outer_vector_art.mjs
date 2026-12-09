@@ -6,7 +6,7 @@ import { writeFileSync } from "node:fs";
 const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const HTML = "file:///C:/Users/wo4su/Downloads/L0%20Demo%20HTML/Vala%20L0%201.4.html";
 const PORT = 9449;
-const OUT = "D:/Makee/vala_level_0/Assets/Level 0 Assets/Art/HtmlSprites/outer";
+const OUT = "D:/Makee/vala_level_0/Assets/Level0Assets/Art/HtmlSprites/outer";
 const PROFILE = "C:/Users/wo4su/AppData/Local/Temp/l0_outer_svg_profile";
 
 const proc = spawn(EDGE, [

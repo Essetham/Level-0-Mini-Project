@@ -1,9 +1,9 @@
 """Extract Level 0 v1.4 content (audio, images, story text) from the single-file HTML build.
 
 Outputs:
-  Assets/Level 0 Assets/Audio/FromV14/*.mp3|wav
-  Assets/Level 0 Assets/Art/FromV14/*.webp|png|jpg|mp4
-  Assets/Level 0 Assets/Data/FromV14/*.json
+  Assets/Level0Assets/Audio/FromV14/*.mp3|wav
+  Assets/Level0Assets/Art/FromV14/*.webp|png|jpg|mp4
+  Assets/Level0Assets/Data/FromV14/*.json
 """
 import base64
 import json
@@ -12,7 +12,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ASSETS = os.path.join(ROOT, "Assets", "Level 0 Assets")
+ASSETS = os.path.join(ROOT, "Assets", "Level0Assets")
 AUDIO_DIR = os.path.join(ASSETS, "Audio", "FromV14")
 ART_DIR = os.path.join(ASSETS, "Art", "FromV14")
 DATA_DIR = os.path.join(ASSETS, "Data", "FromV14")

@@ -1,6 +1,6 @@
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, 'Assets', 'Level 0 Assets', 'Resources', 'L0V14', 'miniworld_config.json')
+OUT = os.path.join(ROOT, 'Assets', 'Level0Assets', 'Resources', 'L0V14', 'miniworld_config.json')
 
 # L0Data.Words entries plus puppy (HTML HU word list)
 ZH = {

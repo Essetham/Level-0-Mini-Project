@@ -14,7 +14,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ASSETS = os.path.join(ROOT, "Assets", "Level 0 Assets")
+ASSETS = os.path.join(ROOT, "Assets", "Level0Assets")
 DATA = os.path.join(ASSETS, "Data", "FromV14")
 RES = os.path.join(ASSETS, "Resources", "L0V14")
 AUDIO_DIR = os.path.join(ASSETS, "Audio", "FromV14")

@@ -5,7 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const htmlPath = process.argv[2] || 'C:/Users/wo4su/Downloads/L0 Demo HTML/Vala L0 1.4.html';
-const outPath = process.argv[3] || 'D:/Makee/vala_level_0/Assets/Level 0 Assets/Data/FromV14/story_graphs_raw.json';
+const outPath = process.argv[3] || 'D:/Makee/vala_level_0/Assets/Level0Assets/Data/FromV14/story_graphs_raw.json';
 const src = fs.readFileSync(htmlPath, 'utf8');
 
 const startMarker = 'const pB=';
