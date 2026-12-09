@@ -1,0 +1,22 @@
+using System;
+using UnityEngine;
+
+namespace L0Demo.V14
+{
+    [Serializable]
+    public class L0InteractionModuleEntry
+    {
+        public L0PopupModuleBase modulePrefab;
+        [SerializeReference] public L0PopupModuleSettings moduleConfig;
+    }
+
+    [CreateAssetMenu(fileName = "L0InteractionType", menuName = "Level 0/Interaction Type")]
+    public class L0InteractionType : ScriptableObject
+    {
+        [Header("Template Config")]
+        public L0PopupTemplateSettings templateConfig = new L0PopupTemplateSettings();
+
+        [Header("Modules")]
+        public L0InteractionModuleEntry[] modules = Array.Empty<L0InteractionModuleEntry>();
+    }
+}

@@ -39,6 +39,25 @@ namespace L0Demo.V14.EditorTools
                 ctrl.SyncModulesAndLayout();
                 EditorUtility.SetDirty(ctrl);
             }
+
+            if (GUILayout.Button("一键生成组件数据", GUILayout.Height(28)))
+            {
+                string path = EditorUtility.SaveFilePanelInProject(
+                    "生成 L0InteractionType",
+                    ctrl.gameObject.name,
+                    "asset",
+                    "选择 L0InteractionType 资产保存位置",
+                    L0InteractionTypeExporter.DefaultDir);
+                if (!string.IsNullOrEmpty(path))
+                {
+                    var asset = L0InteractionTypeExporter.ExportFromController(ctrl, path);
+                    if (asset != null)
+                    {
+                        Selection.activeObject = asset;
+                        EditorGUIUtility.PingObject(asset);
+                    }
+                }
+            }
         }
     }
 }

@@ -23,6 +23,7 @@ namespace L0Demo.V14
     [Serializable]
     public class L0PopupModuleSettings
     {
+        public virtual L0PopupModuleSettings Clone() => new L0PopupModuleSettings();
     }
 
     [Serializable]
@@ -49,6 +50,8 @@ namespace L0Demo.V14
         public float dismissSlideDuration = 0.42f;
         public bool enableEnterAnimation = true;
         public float enterSlideDistance = 680f;
+
+        public L0PopupTemplateSettings Clone() => (L0PopupTemplateSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -60,6 +63,13 @@ namespace L0Demo.V14
         [Min(1)] public int rows = 2;
         [Min(0.5f)] public float fps = 4f;
         public Sprite[] customFrames = Array.Empty<Sprite>();
+
+        public L0ImageOptionConfig Clone()
+        {
+            var c = (L0ImageOptionConfig)MemberwiseClone();
+            c.customFrames = customFrames != null ? (Sprite[])customFrames.Clone() : null;
+            return c;
+        }
     }
 
     [Serializable]
@@ -68,6 +78,14 @@ namespace L0Demo.V14
         public L0ImageOptionConfig leftOption = new L0ImageOptionConfig();
         public L0ImageOptionConfig rightOption = new L0ImageOptionConfig();
         [Range(0, 1)] public int correctIndex;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0PickImageSettings)MemberwiseClone();
+            c.leftOption = leftOption?.Clone();
+            c.rightOption = rightOption?.Clone();
+            return c;
+        }
     }
 
     [Serializable]
@@ -76,6 +94,8 @@ namespace L0Demo.V14
         public string leftWord = "bear";
         public string rightWord = "sun";
         [Range(0, 1)] public int correctIndex;
+
+        public override L0PopupModuleSettings Clone() => (L0PickWordSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -84,6 +104,8 @@ namespace L0Demo.V14
         public string word = "bear";
         public AudioClip replayAudio;
         public bool showReplayButton = true;
+
+        public override L0PopupModuleSettings Clone() => (L0ViewWordSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -97,12 +119,21 @@ namespace L0Demo.V14
         public Sprite[] customFrames = Array.Empty<Sprite>();
         public AudioClip replayAudio;
         public bool showReplayButton = true;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0ViewImageSettings)MemberwiseClone();
+            c.customFrames = customFrames != null ? (Sprite[])customFrames.Clone() : null;
+            return c;
+        }
     }
 
     [Serializable]
     public class L0HelpContinueSettings : L0PopupModuleSettings
     {
         public string helpLabel = "帮我一下";
+
+        public override L0PopupModuleSettings Clone() => (L0HelpContinueSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -115,6 +146,8 @@ namespace L0Demo.V14
         [Min(0.5f)] public float maxRecordSeconds = 2f;
         [Min(8000)] public int sampleRate = 16000;
         [Min(3f)] public float requestTimeoutSeconds = 15f;
+
+        public override L0PopupModuleSettings Clone() => (L0VoiceInputSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -127,5 +160,17 @@ namespace L0Demo.V14
         [Min(1)] public int columns = 2;
         [Min(1)] public int rows = 2;
         [Min(0.5f)] public float fps = 4f;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0PairingSettings)MemberwiseClone();
+            c.sprites = sprites != null ? (Sprite[])sprites.Clone() : null;
+            c.words = words != null ? (string[])words.Clone() : null;
+            c.pairs = new SpriteStringSerializedDictionary();
+            if (pairs != null)
+                foreach (var e in pairs.Entries)
+                    c.pairs.Set(e.key, e.value);
+            return c;
+        }
     }
 }
