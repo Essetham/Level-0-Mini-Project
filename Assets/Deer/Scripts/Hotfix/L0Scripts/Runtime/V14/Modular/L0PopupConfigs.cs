@@ -26,6 +26,78 @@ namespace L0Demo.V14
         public virtual L0PopupModuleSettings Clone() => new L0PopupModuleSettings();
     }
 
+    public enum L0ControllerTargetMode
+    {
+        [InspectorName("上方看图模组")] AboveViewImage = 0,
+        [InspectorName("同模板所有看图模组")] AllViewImagesInTemplate = 1,
+    }
+
+    public enum L0ButtonAudioTiming
+    {
+        [InspectorName("按下时")] OnPressDown = 0,
+        [InspectorName("点击松开时")] OnQuickTap = 1,
+        [InspectorName("开始长按时")] OnHoldStart = 2,
+        [InspectorName("长按满时长时")] OnHoldComplete = 3,
+        [InspectorName("长按后松开时")] OnLongPressRelease = 4,
+    }
+
+    public enum L0ButtonPassTrigger
+    {
+        [InspectorName("不作为通过条件")] None = 0,
+        [InspectorName("点击后通过")] OnQuickTap = 1,
+        [InspectorName("长按满时长通过")] OnHoldComplete = 2,
+        [InspectorName("长按后松开通过")] OnLongPressRelease = 3,
+    }
+
+    [Serializable]
+    public abstract class L0PopupControllerSettingsBase : L0PopupModuleSettings
+    {
+        public L0ControllerTargetMode targetMode = L0ControllerTargetMode.AboveViewImage;
+        public bool playAnimation = true;
+        public bool playAudio = true;
+        public AudioClip audioOverride;
+    }
+
+    [Serializable]
+    public class L0SliderControllerSettings : L0PopupControllerSettingsBase
+    {
+        [Min(0f)] public float slideDamping = 0.1f;
+        [Range(0.85f, 1f)] public float lockThreshold = 0.985f;
+        [Range(0.01f, 0.3f)] public float unlockDragThreshold = 0.06f;
+        [Min(0f)] public float passHoldSeconds = 1f;
+
+        public override L0PopupModuleSettings Clone() => (L0SliderControllerSettings)MemberwiseClone();
+    }
+
+    [Serializable]
+    public class L0AudioControllerSettings : L0PopupControllerSettingsBase
+    {
+        public Vector2 attachBottomRightOffset = new Vector2(-32f, 32f);
+
+        public override L0PopupModuleSettings Clone() => (L0AudioControllerSettings)MemberwiseClone();
+    }
+
+    [Serializable]
+    public class L0ButtonControllerSettings : L0PopupControllerSettingsBase
+    {
+        public string buttonLabel = "按住试试";
+        [Min(0.05f)] public float quickTapMaxSeconds = 0.25f;
+        [Min(0)] public int tapStartFrame = 0;
+        [Min(0)] public int tapEndFrame = 3;
+        [Min(0.01f)] public float tapPlayDuration = 0.4f;
+        [Min(0.05f)] public float holdDurationSeconds = 1.5f;
+        [Min(0)] public int holdStartFrame = 0;
+        [Min(0)] public int holdEndFrame = 3;
+        [Min(0f)] public float releaseAfterHoldSeconds = 1.5f;
+        [Min(0)] public int releaseStartFrame = 3;
+        [Min(0)] public int releaseEndFrame = 0;
+        [Min(0.01f)] public float releasePlayDuration = 0.4f;
+        public L0ButtonAudioTiming audioTiming = L0ButtonAudioTiming.OnQuickTap;
+        public L0ButtonPassTrigger passTrigger = L0ButtonPassTrigger.None;
+
+        public override L0PopupModuleSettings Clone() => (L0ButtonControllerSettings)MemberwiseClone();
+    }
+
     [Serializable]
     public class L0PopupTemplateLayout
     {
@@ -41,6 +113,44 @@ namespace L0Demo.V14
         public float maxWidth = 760f;
     }
 
+
+    [Serializable]
+    public class L0ModuleTransformLayout
+    {
+        public bool useCustomLayout;
+        public Vector2 anchorMin = new Vector2(0.5f, 0.5f);
+        public Vector2 anchorMax = new Vector2(0.5f, 0.5f);
+        public Vector2 pivot = new Vector2(0.5f, 0.5f);
+        public Vector2 anchoredPosition = Vector2.zero;
+        public Vector2 sizeDelta = new Vector2(360f, 156f);
+        public Vector3 localScale = Vector3.one;
+
+        public L0ModuleTransformLayout Clone() => (L0ModuleTransformLayout)MemberwiseClone();
+
+        public void CaptureFrom(RectTransform rt, bool markCustom = true)
+        {
+            if (rt == null) return;
+            anchorMin = rt.anchorMin;
+            anchorMax = rt.anchorMax;
+            pivot = rt.pivot;
+            anchoredPosition = rt.anchoredPosition;
+            sizeDelta = rt.sizeDelta;
+            localScale = rt.localScale;
+            useCustomLayout = markCustom;
+        }
+
+        public void ApplyTo(RectTransform rt)
+        {
+            if (rt == null || !useCustomLayout) return;
+            rt.anchorMin = anchorMin;
+            rt.anchorMax = anchorMax;
+            rt.pivot = pivot;
+            rt.anchoredPosition = anchoredPosition;
+            rt.sizeDelta = sizeDelta;
+            rt.localScale = localScale;
+        }
+    }
+
     [Serializable]
     public class L0PopupTemplateSettings
     {
@@ -50,6 +160,10 @@ namespace L0Demo.V14
         public float dismissSlideDuration = 0.42f;
         public bool enableEnterAnimation = true;
         public float enterSlideDistance = 680f;
+        public bool useCustomLayout;
+        public Vector2 customPanelSize = new Vector2(416f, 340f);
+        public Vector2 customContentSize = new Vector2(360f, 228f);
+        public Vector2 customContentAnchoredPosition = new Vector2(0f, -85f);
 
         public L0PopupTemplateSettings Clone() => (L0PopupTemplateSettings)MemberwiseClone();
     }
@@ -118,7 +232,6 @@ namespace L0Demo.V14
         [Min(0.5f)] public float fps = 4f;
         public Sprite[] customFrames = Array.Empty<Sprite>();
         public AudioClip replayAudio;
-        public bool showReplayButton = true;
 
         public override L0PopupModuleSettings Clone()
         {
@@ -126,6 +239,76 @@ namespace L0Demo.V14
             c.customFrames = customFrames != null ? (Sprite[])customFrames.Clone() : null;
             return c;
         }
+    }
+
+    [Serializable]
+    public class L0SliderAnimSettings : L0PopupModuleSettings
+    {
+        public Sprite sprite;
+        public bool useSpriteSheetAnimation = true;
+        [Min(1)] public int columns = 2;
+        [Min(1)] public int rows = 2;
+        public Sprite[] customFrames = Array.Empty<Sprite>();
+        [Min(0f)] public float slideDamping = 0.1f;
+        [Range(0.85f, 1f)] public float lockThreshold = 0.985f;
+        [Range(0.01f, 0.3f)] public float unlockDragThreshold = 0.06f;
+        public AudioClip completeAudio;
+        [Min(0f)] public float passHoldSeconds = 1f;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0SliderAnimSettings)MemberwiseClone();
+            c.customFrames = customFrames != null ? (Sprite[])customFrames.Clone() : null;
+            return c;
+        }
+    }
+
+
+
+    [Serializable]
+    public class L0AnimatorModuleSettings : L0PopupModuleSettings
+    {
+        public RuntimeAnimatorController animatorController;
+        public string stateName = "";
+        [Min(0)] public int layerIndex = 0;
+        [Min(1)] public int totalFrames = 30;
+        [Min(0.1f)] public float playbackSpeed = 1f;
+        public AudioClip replayAudio;
+
+        public override L0PopupModuleSettings Clone() => (L0AnimatorModuleSettings)MemberwiseClone();
+    }
+
+
+    [Serializable]
+    public class L0DragControllerSettings : L0PopupControllerSettingsBase
+    {
+        public L0DragControllerSettings()
+        {
+            targetMode = L0ControllerTargetMode.AllViewImagesInTemplate;
+        }
+
+        public L0ImageOptionConfig leftOption = new L0ImageOptionConfig();
+        public L0ImageOptionConfig rightOption = new L0ImageOptionConfig();
+        [Range(0, 1)] public int correctIndex;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0DragControllerSettings)MemberwiseClone();
+            c.leftOption = leftOption?.Clone();
+            c.rightOption = rightOption?.Clone();
+            return c;
+        }
+    }
+
+    [Serializable]
+    public class L0WindowModuleSettings : L0PopupModuleSettings
+    {
+        [Min(0f)] public float cornerRadius = 24f;
+        [Min(0.5f)] public float borderThickness = 6f;
+        public Color borderColor = new Color(0.45f, 0.74f, 0.52f, 1f);
+        public bool allowClicksThroughWindow = true;
+
+        public override L0PopupModuleSettings Clone() => (L0WindowModuleSettings)MemberwiseClone();
     }
 
     [Serializable]

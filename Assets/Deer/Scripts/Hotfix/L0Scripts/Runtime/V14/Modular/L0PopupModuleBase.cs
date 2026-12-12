@@ -8,6 +8,24 @@ namespace L0Demo.V14
 
         protected L0PopupTemplateController Host;
 
+        private readonly System.Collections.Generic.Dictionary<object, float> _lastClickTimes = new System.Collections.Generic.Dictionary<object, float>();
+
+        protected bool ConsumeClick(object key, float cooldown = 0.22f)
+        {
+            if (!Application.isPlaying) return false;
+            key ??= this;
+            float now = Time.unscaledTime;
+            if (_lastClickTimes.TryGetValue(key, out float last) && now - last < cooldown)
+                return false;
+            _lastClickTimes[key] = now;
+            return true;
+        }
+
+        protected void ClearClickCooldowns()
+        {
+            _lastClickTimes.Clear();
+        }
+
         public abstract L0PopupModuleSettings Settings { get; }
         public abstract L0PopupModuleLayout Layout { get; }
         public abstract float PreferredWidth { get; }
@@ -16,10 +34,14 @@ namespace L0Demo.V14
         public virtual void BindHost(L0PopupTemplateController host)
         {
             Host = host;
-            ApplyInspectorToView();
+            if (Application.isPlaying) ApplyInspectorToView();
         }
 
         public virtual void ApplyInspectorToView()
+        {
+        }
+
+        public virtual void ApplySettings(L0PopupModuleSettings settings)
         {
         }
 
@@ -45,10 +67,8 @@ namespace L0Demo.V14
         protected virtual void OnValidate()
         {
             ClampSettings();
-            ApplyInspectorToView();
-            if (Host == null) Host = GetComponentInParent<L0PopupTemplateController>();
-            if (Host != null) Host.ScheduleLayoutRefresh();
         }
+
 
         protected void ClampSettings()
         {

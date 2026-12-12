@@ -6,13 +6,21 @@ using UnityEngine.UI;
 
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupPickImageModule : L0PopupModuleBase
     {
         [Header("Config")]
         public L0PickImageSettings config = new L0PickImageSettings();
 
         public override L0PopupModuleSettings Settings => config;
+
+        public override void ApplySettings(L0PopupModuleSettings settings)
+        {
+            if (settings is L0PickImageSettings s)
+            {
+                config = (L0PickImageSettings)s.Clone();
+                if (Application.isPlaying) ApplyInspectorToView();
+            }
+        }
 
         [Header("Layout")]
         public L0PopupModuleLayout layout = new L0PopupModuleLayout();
@@ -34,15 +42,23 @@ namespace L0Demo.V14
 
         public override bool IsPassed => _solved;
 
-        private void Awake()
+        private void Reset()
         {
             layout.preferredWidth = 430f;
             layout.preferredHeight = 190f;
-            BindButtons();
-            ApplyInspectorToView();
         }
 
-        private void OnEnable() => ApplyInspectorToView();
+        private void Awake()
+        {
+
+            BindButtons();
+            if (Application.isPlaying) ApplyInspectorToView();
+        }
+
+        private void OnEnable()
+        {
+            if (Application.isPlaying) ApplyInspectorToView();
+        }
 
         private void BindButtons()
         {
@@ -71,6 +87,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            ClearClickCooldowns();
             _solved = false;
             StopAllCoroutines();
             for (int i = 0; i < 2; i++)
@@ -116,6 +133,7 @@ namespace L0Demo.V14
 
         private void OnPick(int idx)
         {
+            if (!ConsumeClick(idx)) return;
             if (_solved || !Application.isPlaying) return;
             bool correct = idx == CorrectIndex;
             Host?.NotifyChoiceAnswered(correct);

@@ -5,13 +5,21 @@ using Unity.VectorGraphics;
 
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupVoiceInputModule : L0PopupModuleBase
     {
         [Header("Config")]
         public L0VoiceInputSettings config = new L0VoiceInputSettings();
 
         public override L0PopupModuleSettings Settings => config;
+
+        public override void ApplySettings(L0PopupModuleSettings settings)
+        {
+            if (settings is L0VoiceInputSettings s)
+            {
+                config = (L0VoiceInputSettings)s.Clone();
+                if (Application.isPlaying) ApplyInspectorToView();
+            }
+        }
 
         [Header("Layout")]
         public L0PopupModuleLayout layout = new L0PopupModuleLayout();
@@ -42,10 +50,15 @@ namespace L0Demo.V14
 
         public override bool IsPassed => _passed;
 
-        private void Awake()
+        private void Reset()
         {
             layout.preferredWidth = 140f;
             layout.preferredHeight = 96f;
+        }
+
+        private void Awake()
+        {
+
             BindButtons();
             ResetVisuals();
         }
@@ -81,6 +94,7 @@ namespace L0Demo.V14
 
         private void OnMicClicked()
         {
+            if (!ConsumeClick(micButton)) return;
             if (!Application.isPlaying || _passed || _evaluating) return;
             if (!config.enableAsrEvaluation)
             {
@@ -332,6 +346,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            ClearClickCooldowns();
             _passed = false;
             _pressing = false;
             _evaluating = false;

@@ -35,34 +35,31 @@ namespace L0Demo.V14.EditorTools
             if (isNew) asset = ScriptableObject.CreateInstance<L0InteractionType>();
 
             asset.templateConfig = ctrl.config != null ? ctrl.config.Clone() : new L0PopupTemplateSettings();
+            if (ctrl.panelRoot != null)
+                asset.templateConfig.customPanelSize = ctrl.panelRoot.sizeDelta;
+            if (ctrl.contentRoot != null)
+            {
+                asset.templateConfig.customContentSize = ctrl.contentRoot.sizeDelta;
+                asset.templateConfig.customContentAnchoredPosition = ctrl.contentRoot.anchoredPosition;
+            }
 
             var entries = new List<L0InteractionModuleEntry>();
-            if (ctrl.modules != null)
+            if (ctrl.contentRoot != null)
             {
-                var spawned = ctrl.SpawnedModules;
-                for (int i = 0; i < ctrl.modules.Count; i++)
+                for (int i = 0; i < ctrl.contentRoot.childCount; i++)
                 {
-                    var spec = ctrl.modules[i];
-                    if (spec == null) continue;
-                    L0PopupModuleSettings settingsClone = null;
-                    if (spawned != null)
-                    {
-                        for (int k = 0; k < spawned.Count; k++)
-                        {
-                            var inst = spawned[k];
-                            if (inst == null) continue;
-                            if (inst.name == spec.name)
-                            {
-                                settingsClone = inst.Settings?.Clone();
-                                break;
-                            }
-                        }
-                    }
-                    if (settingsClone == null) settingsClone = spec.Settings?.Clone();
+                    var inst = ctrl.contentRoot.GetChild(i).GetComponent<L0PopupModuleBase>();
+                    if (inst == null) continue;
+
+                    var source = PrefabUtility.GetCorrespondingObjectFromOriginalSource(inst);
+                    var modulePrefab = source != null ? source : inst;
+                    var modLayout = new L0ModuleTransformLayout();
+                    modLayout.CaptureFrom(inst.transform as RectTransform, ctrl.config != null && ctrl.config.useCustomLayout);
                     entries.Add(new L0InteractionModuleEntry
                     {
-                        modulePrefab = spec,
-                        moduleConfig = settingsClone,
+                        modulePrefab = modulePrefab,
+                        moduleConfig = inst.Settings?.Clone(),
+                        moduleLayout = modLayout,
                     });
                 }
             }

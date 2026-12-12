@@ -11,13 +11,22 @@ using UnityEditor.SceneManagement;
 
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupPairingModule : L0PopupModuleBase
     {
         [Header("Config")]
         public L0PairingSettings config = new L0PairingSettings();
 
         public override L0PopupModuleSettings Settings => config;
+
+        public override void ApplySettings(L0PopupModuleSettings settings)
+        {
+            if (settings is L0PairingSettings s)
+            {
+                config = (L0PairingSettings)s.Clone();
+                SyncArrayLengths();
+                if (Application.isPlaying) ApplyInspectorToView();
+            }
+        }
 
         [Header("Layout")]
         public L0PairingLayout layout = new L0PairingLayout();
@@ -56,19 +65,47 @@ namespace L0Demo.V14
         public override bool IsPassed => _allMatched;
         private int Count => Mathf.Min(config.sprites != null ? config.sprites.Length : 0, config.words != null ? config.words.Length : 0);
 
-        private void Awake()
+        private static Type _buttonComponentType;
+        private static Type ButtonComponentType
+        {
+            get
+            {
+                if (_buttonComponentType == null)
+                {
+                    _buttonComponentType = typeof(Button);
+                    var assemblies = AppDomain.CurrentDomain.GetAssemblies();
+                    for (int i = 0; i < assemblies.Length; i++)
+                    {
+                        var candidate = assemblies[i].GetType("UIButtonSuper");
+                        if (candidate != null && typeof(Button).IsAssignableFrom(candidate))
+                        {
+                            _buttonComponentType = candidate;
+                            break;
+                        }
+                    }
+                }
+                return _buttonComponentType;
+            }
+        }
+
+        private void Reset()
         {
             layout.preferredWidth = 365f;
             SyncArrayLengths();
             UpdatePreferredHeight();
+        }
+
+        private void Awake()
+        {
+            SyncArrayLengths();
             BindButtons();
-            ApplyInspectorToView();
+            if (Application.isPlaying) ApplyInspectorToView();
         }
 
         private void OnEnable()
         {
             BindButtons();
-            ApplyInspectorToView();
+            if (Application.isPlaying) ApplyInspectorToView();
         }
 
         protected override void OnValidate()
@@ -76,10 +113,9 @@ namespace L0Demo.V14
             layout.preferredWidth = Mathf.Max(320f, layout.preferredWidth);
             layout.rowHeight = Mathf.Max(40f, layout.rowHeight);
             layout.rowSpacing = Mathf.Max(0f, layout.rowSpacing);
-            SyncArrayLengths();
-            UpdatePreferredHeight();
-            base.OnValidate();
+            ClampSettings();
         }
+
 
         private void SyncArrayLengths()
         {
@@ -222,7 +258,7 @@ namespace L0Demo.V14
 
         private void CreateLeftRow(int i)
         {
-            var go = new GameObject("Left" + i, typeof(RectTransform), typeof(Image), typeof(Button));
+            var go = new GameObject("Left" + i, typeof(RectTransform), typeof(Image), ButtonComponentType);
             var rt = (RectTransform)go.transform;
             rt.SetParent(leftColumn, false);
             rt.anchorMin = rt.anchorMax = new Vector2(0f, 1f);
@@ -248,7 +284,7 @@ namespace L0Demo.V14
 
         private void CreateRightRow(int i)
         {
-            var go = new GameObject("Right" + i, typeof(RectTransform), typeof(Image), typeof(Button));
+            var go = new GameObject("Right" + i, typeof(RectTransform), typeof(Image), ButtonComponentType);
             var rt = (RectTransform)go.transform;
             rt.SetParent(rightColumn, false);
             rt.anchorMin = rt.anchorMax = new Vector2(0f, 1f);
@@ -301,6 +337,7 @@ namespace L0Demo.V14
 
         private void OnLeftClicked(int idx)
         {
+            if (!ConsumeClick(leftButtons != null && idx >= 0 && idx < leftButtons.Length ? leftButtons[idx] : null)) return;
             if (!Application.isPlaying || !ValidIndex(idx)) return;
             StartLeftSequence(idx);
             if (IsMatchedLeft(idx)) return;
@@ -331,6 +368,7 @@ namespace L0Demo.V14
 
         private void OnRightClicked(int idx)
         {
+            if (!ConsumeClick(rightButtons != null && idx >= 0 && idx < rightButtons.Length ? rightButtons[idx] : null)) return;
             if (!Application.isPlaying || !ValidIndex(idx) || IsMatchedRight(idx)) return;
             if (_selectedLeft >= 0)
             {
@@ -588,6 +626,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            ClearClickCooldowns();
             StopAllCoroutines();
             _shakeRoutines.Clear();
             _selectedLeft = -1;

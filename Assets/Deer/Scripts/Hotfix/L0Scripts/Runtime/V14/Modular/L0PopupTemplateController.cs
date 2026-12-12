@@ -4,14 +4,8 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-#if UNITY_EDITOR
-using UnityEditor;
-using UnityEditor.SceneManagement;
-#endif
-
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupTemplateController : L0V14PopupBase
     {
         [Header("Config")]
@@ -19,9 +13,6 @@ namespace L0Demo.V14
 
         [Header("Layout")]
         public L0PopupTemplateLayout layout = new L0PopupTemplateLayout();
-
-        [Header("Modules")]
-        public List<L0PopupModuleBase> modules = new List<L0PopupModuleBase>();
 
         [Header("Bindings")]
         public RectTransform panelRoot;
@@ -31,6 +22,8 @@ namespace L0Demo.V14
         public TMP_Text titleText;
         public RectTransform contentRoot;
         public VerticalLayoutGroup contentLayout;
+
+        [SerializeField] public bool autoResizeAtRuntime = true;
 
         [SerializeField, HideInInspector]
         private List<L0PopupModuleBase> _spawnedModules = new List<L0PopupModuleBase>();
@@ -48,22 +41,25 @@ namespace L0Demo.V14
         public bool EnableEnterAnimation => config.enableEnterAnimation;
 
         private int _helpLevel;
-        private bool _refreshQueued;
         private bool _passSequenceRunning;
         private Coroutine _passRoutine;
         private Coroutine _enterRoutine;
+        private Vector2 _passStartPanelPosition;
+        private float _passStartGroupAlpha = 1f;
 
         private void Awake()
         {
+            if (!Application.isPlaying) return;
             SyncModulesAndLayout();
         }
 
         private void OnEnable()
         {
+            if (!Application.isPlaying) return;
             _helpLevel = 0;
             ResetPassSequenceVisuals();
             SyncModulesAndLayout();
-            if (Application.isPlaying) ResetAllModules();
+            ResetAllModules();
             PlayEnterAnimation();
         }
 
@@ -81,7 +77,6 @@ namespace L0Demo.V14
             layout.headerHeight = Mathf.Max(44f, layout.headerHeight);
             layout.minWidth = Mathf.Max(220f, layout.minWidth);
             layout.maxWidth = Mathf.Max(layout.minWidth, layout.maxWidth);
-            ScheduleLayoutRefresh();
         }
 
         public void Open(string customTitle = null)
@@ -157,37 +152,62 @@ namespace L0Demo.V14
             }
         }
 
-        public void ScheduleLayoutRefresh()
-        {
-#if UNITY_EDITOR
-            if (!Application.isPlaying)
-            {
-                if (_refreshQueued) return;
-                _refreshQueued = true;
-                EditorApplication.delayCall += () =>
-                {
-                    _refreshQueued = false;
-                    if (this == null) return;
-                    SyncModulesAndLayout();
-                };
-                return;
-            }
-#endif
-            SyncModulesAndLayout();
-        }
-
         public void SyncModulesAndLayout()
         {
             if (titleText != null) titleText.text = config.title ?? string.Empty;
             if (contentRoot == null || panelRoot == null) return;
 
-            bool canMutateChildren = CanMutateHierarchy();
-            if (canMutateChildren)
-                SyncModuleInstances();
-            else
-                CollectExistingChildModules();
+            CollectExistingChildModules();
+            if (!Application.isPlaying) return;
+            if (config != null && config.useCustomLayout)
+                ApplyCustomTemplateLayout();
+            else if (autoResizeAtRuntime)
+                RebuildAdaptiveLayout();
+        }
 
-            RebuildAdaptiveLayout();
+        public void ApplyConfigData(L0PopupTemplateSettings templateCfg, L0InteractionModuleEntry[] entries)
+        {
+            if (templateCfg != null) config = templateCfg.Clone();
+
+            if (Application.isPlaying && contentRoot != null && entries != null && contentRoot.childCount == 0)
+            {
+                for (int i = 0; i < entries.Length; i++)
+                {
+                    var entry = entries[i];
+                    if (entry == null || entry.modulePrefab == null) continue;
+                    Instantiate(entry.modulePrefab, contentRoot);
+                }
+            }
+
+            CollectExistingChildModules();
+            if (config != null && config.useCustomLayout)
+                ApplyCustomTemplateLayout();
+
+            if (entries != null)
+            {
+                int index = 0;
+                for (int i = 0; i < entries.Length; i++)
+                {
+                    var entry = entries[i];
+                    if (entry == null || entry.modulePrefab == null) continue;
+                    while (index < _spawnedModules.Count && (_spawnedModules[index] == null || !_spawnedModules[index].gameObject.activeSelf))
+                        index++;
+                    if (index >= _spawnedModules.Count) break;
+                    var mod = _spawnedModules[index];
+                    index++;
+                    if (mod == null) continue;
+                    mod.ApplySettings(entry.moduleConfig);
+                    if ((config != null && config.useCustomLayout) || (entry.moduleLayout != null && entry.moduleLayout.useCustomLayout))
+                    {
+                        if (contentLayout != null) contentLayout.enabled = false;
+                        entry.moduleLayout?.ApplyTo(mod.transform as RectTransform);
+                    }
+                }
+            }
+
+            if (autoResizeAtRuntime && (config == null || !config.useCustomLayout))
+                RebuildAdaptiveLayout();
+            ResetAllModules();
         }
 
         public void TriggerHelp()
@@ -219,11 +239,30 @@ namespace L0Demo.V14
 
         public void EvaluatePassCondition()
         {
-            if (!Application.isPlaying || !config.enablePassCondition || _passSequenceRunning) return;
-            if (!AreAllModulesPassed()) return;
+            if (!Application.isPlaying || !config.enablePassCondition) return;
+            if (!AreAllModulesPassed())
+            {
+                if (_passSequenceRunning) CancelPassSequence();
+                return;
+            }
+            if (_passSequenceRunning) return;
             StopEnterAnimation();
+            _passStartPanelPosition = panelRoot != null ? panelRoot.anchoredPosition : Vector2.zero;
+            _passStartGroupAlpha = group != null ? group.alpha : 1f;
             _passSequenceRunning = true;
             _passRoutine = StartCoroutine(PassAndDismissRoutine());
+        }
+
+        private void CancelPassSequence()
+        {
+            if (_passRoutine != null)
+            {
+                StopCoroutine(_passRoutine);
+                _passRoutine = null;
+            }
+            _passSequenceRunning = false;
+            if (panelRoot != null) panelRoot.anchoredPosition = _passStartPanelPosition;
+            if (group != null) group.alpha = _passStartGroupAlpha;
         }
 
         private IEnumerator PassAndDismissRoutine()
@@ -279,15 +318,6 @@ namespace L0Demo.V14
             VoiceCompleted?.Invoke(word);
         }
 
-        private bool CanMutateHierarchy()
-        {
-#if UNITY_EDITOR
-            if (PrefabUtility.IsPartOfPrefabAsset(gameObject) && PrefabStageUtility.GetPrefabStage(gameObject) == null)
-                return false;
-#endif
-            return true;
-        }
-
         private void CollectExistingChildModules()
         {
             _spawnedModules.Clear();
@@ -303,138 +333,84 @@ namespace L0Demo.V14
             }
         }
 
-        private void SyncModuleInstances()
+        public void CaptureCustomTemplateLayout()
         {
-            var existing = new List<L0PopupModuleBase>();
-            for (int i = 0; i < contentRoot.childCount; i++)
+            if (config == null) config = new L0PopupTemplateSettings();
+            if (panelRoot != null) config.customPanelSize = panelRoot.sizeDelta;
+            if (contentRoot != null)
             {
-                var child = contentRoot.GetChild(i).GetComponent<L0PopupModuleBase>();
-                if (child != null) existing.Add(child);
+                config.customContentSize = contentRoot.sizeDelta;
+                config.customContentAnchoredPosition = contentRoot.anchoredPosition;
             }
-
-            var nextSpawned = new List<L0PopupModuleBase>();
-            var used = new HashSet<L0PopupModuleBase>();
-
-            if (modules != null)
-            {
-                for (int i = 0; i < modules.Count; i++)
-                {
-                    L0PopupModuleBase spec = modules[i];
-                    if (spec == null) continue;
-
-                    string targetKey = ResolveSourceKey(spec);
-                    L0PopupModuleBase match = FindReusableInstance(existing, used, spec, targetKey);
-                    if (match == null)
-                        match = InstantiateModule(spec, targetKey);
-
-                    if (match != null)
-                    {
-                        used.Add(match);
-                        match.sourcePrefabGuid = targetKey;
-                        match.transform.SetParent(contentRoot, false);
-                        match.transform.SetSiblingIndex(nextSpawned.Count);
-                        match.BindHost(this);
-                        nextSpawned.Add(match);
-                    }
-                }
-            }
-
-            for (int i = 0; i < existing.Count; i++)
-            {
-                var old = existing[i];
-                if (old == null || used.Contains(old)) continue;
-                if (Application.isPlaying) Destroy(old.gameObject);
-                else DestroyImmediate(old.gameObject);
-            }
-
-            _spawnedModules = nextSpawned;
         }
 
-        private L0PopupModuleBase FindReusableInstance(List<L0PopupModuleBase> existing, HashSet<L0PopupModuleBase> used, L0PopupModuleBase spec, string targetKey)
+        public void SetCustomLayoutEnabled(bool enabled)
         {
-            for (int i = 0; i < existing.Count; i++)
+            if (config == null) return;
+            if (enabled)
             {
-                var candidate = existing[i];
-                if (candidate == null || used.Contains(candidate)) continue;
-                if (candidate == spec) return candidate;
-                if (!string.IsNullOrEmpty(targetKey) && string.Equals(candidate.sourcePrefabGuid, targetKey, StringComparison.Ordinal))
-                    return candidate;
-#if UNITY_EDITOR
-                var src = PrefabUtility.GetCorrespondingObjectFromSource(candidate);
-                if (src != null && src == spec) return candidate;
-#endif
-                if (string.IsNullOrEmpty(targetKey) && candidate.GetType() == spec.GetType())
-                    return candidate;
+                if (contentLayout != null && contentLayout.enabled && contentRoot != null)
+                    LayoutRebuilder.ForceRebuildLayoutImmediate(contentRoot);
+                config.useCustomLayout = true;
+                if (contentLayout != null) contentLayout.enabled = false;
+                CaptureCustomTemplateLayout();
             }
-            return null;
+            else
+            {
+                config.useCustomLayout = false;
+                if (contentLayout != null) contentLayout.enabled = true;
+                RebuildAdaptiveLayout();
+            }
         }
 
-        private L0PopupModuleBase InstantiateModule(L0PopupModuleBase spec, string sourceKey)
+        public void ApplyCustomTemplateLayout()
         {
-            L0PopupModuleBase instance = null;
-#if UNITY_EDITOR
-            if (!Application.isPlaying && PrefabUtility.IsPartOfPrefabAsset(spec.gameObject))
+            if (config == null || !config.useCustomLayout) return;
+            if (contentLayout != null) contentLayout.enabled = false;
+            if (panelRoot != null && config.customPanelSize.x > 10f && config.customPanelSize.y > 10f)
+                panelRoot.sizeDelta = config.customPanelSize;
+            if (contentRoot != null)
             {
-                var go = PrefabUtility.InstantiatePrefab(spec.gameObject, contentRoot) as GameObject;
-                if (go != null) instance = go.GetComponent<L0PopupModuleBase>();
+                if (config.customContentSize.x > 10f && config.customContentSize.y > 10f)
+                    contentRoot.sizeDelta = config.customContentSize;
+                contentRoot.anchoredPosition = config.customContentAnchoredPosition;
             }
-#endif
-            if (instance == null)
-                instance = Instantiate(spec, contentRoot, false);
-
-            if (instance != null)
-            {
-                instance.name = spec.name;
-                instance.sourcePrefabGuid = sourceKey;
-            }
-            return instance;
         }
 
-        private static string ResolveSourceKey(L0PopupModuleBase spec)
+        public void RebuildAdaptiveLayout()
         {
-            if (spec == null) return string.Empty;
-#if UNITY_EDITOR
-            string path = AssetDatabase.GetAssetPath(spec.gameObject);
-            if (!string.IsNullOrEmpty(path))
+            if (config != null && config.useCustomLayout)
             {
-                string guid = AssetDatabase.AssetPathToGUID(path);
-                if (!string.IsNullOrEmpty(guid)) return guid;
+                ApplyCustomTemplateLayout();
+                return;
             }
-#endif
-            return !string.IsNullOrEmpty(spec.sourcePrefabGuid) ? spec.sourcePrefabGuid : spec.GetType().FullName;
-        }
 
-        private void RebuildAdaptiveLayout()
-        {
-            float maxModW = 0f;
-            float totalModH = 0f;
+            float maxChildW = 0f;
+            float totalChildH = 0f;
             int activeCount = 0;
 
-            for (int i = 0; i < _spawnedModules.Count; i++)
+            if (contentRoot != null)
             {
-                var mod = _spawnedModules[i];
-                if (mod == null || !mod.gameObject.activeSelf) continue;
-                maxModW = Mathf.Max(maxModW, mod.PreferredWidth);
-                totalModH += mod.PreferredHeight;
-                activeCount++;
-            }
-
-            if (activeCount == 0 && modules != null)
-            {
-                for (int i = 0; i < modules.Count; i++)
+                for (int i = 0; i < contentRoot.childCount; i++)
                 {
-                    var spec = modules[i];
-                    if (spec == null) continue;
-                    maxModW = Mathf.Max(maxModW, spec.PreferredWidth);
-                    totalModH += spec.PreferredHeight;
+                    var childRt = contentRoot.GetChild(i) as RectTransform;
+                    if (childRt == null || !childRt.gameObject.activeSelf) continue;
+                    var layoutElement = childRt.GetComponent<LayoutElement>();
+                    if (layoutElement != null && layoutElement.ignoreLayout) continue;
+                    var controllerModule = childRt.GetComponent<L0PopupControllerModuleBase>();
+                    if (controllerModule != null && !controllerModule.ContributesToLayout) continue;
+
+                    Vector2 childSize = MeasureChildSize(childRt);
+                    maxChildW = Mathf.Max(maxChildW, childSize.x);
+                    totalChildH += childSize.y;
                     activeCount++;
                 }
             }
 
             float minContentW = Mathf.Max(160f, layout.minWidth - layout.horizontalPadding * 2f);
             float maxContentW = Mathf.Max(minContentW, layout.maxWidth - layout.horizontalPadding * 2f);
-            float contentW = activeCount > 0 ? Mathf.Clamp(maxModW, minContentW, maxContentW) : minContentW;
-            float contentH = activeCount > 0 ? totalModH + layout.moduleSpacing * Mathf.Max(0, activeCount - 1) : 110f;
+            float contentW = activeCount > 0 ? Mathf.Clamp(maxChildW, minContentW, maxContentW) : minContentW;
+            float contentH = activeCount > 0 ? totalChildH + layout.moduleSpacing * Mathf.Max(0, activeCount - 1) : 110f;
 
             float popupW = contentW + layout.horizontalPadding * 2f;
             float headerTotalH = layout.headerInset + layout.headerHeight + layout.waveHeight;
@@ -475,10 +451,11 @@ namespace L0Demo.V14
 
             if (contentLayout != null)
             {
+                contentLayout.enabled = true;
                 contentLayout.spacing = layout.moduleSpacing;
                 contentLayout.childAlignment = TextAnchor.UpperCenter;
-                contentLayout.childControlWidth = true;
-                contentLayout.childControlHeight = true;
+                contentLayout.childControlWidth = false;
+                contentLayout.childControlHeight = false;
                 contentLayout.childForceExpandWidth = false;
                 contentLayout.childForceExpandHeight = false;
             }
@@ -489,20 +466,32 @@ namespace L0Demo.V14
             contentRoot.anchoredPosition = new Vector2(0f, -(headerTotalH + layout.topContentPadding));
             contentRoot.sizeDelta = new Vector2(contentW, contentH);
 
-            for (int i = 0; i < _spawnedModules.Count; i++)
-            {
-                var mod = _spawnedModules[i];
-                if (mod == null) continue;
-                var le = mod.GetComponent<LayoutElement>();
-                if (le == null) le = mod.gameObject.AddComponent<LayoutElement>();
-                le.preferredWidth = Mathf.Min(contentW, mod.PreferredWidth);
-                le.preferredHeight = mod.PreferredHeight;
-                le.minWidth = le.preferredWidth;
-                le.minHeight = le.preferredHeight;
-            }
-
             LayoutRebuilder.ForceRebuildLayoutImmediate(contentRoot);
             LayoutRebuilder.ForceRebuildLayoutImmediate(panelRoot);
+        }
+
+        private Vector2 MeasureChildSize(RectTransform childRt)
+        {
+            float fallbackW = 0f;
+            float fallbackH = 0f;
+            var layoutElement = childRt.GetComponent<LayoutElement>();
+            if (layoutElement != null)
+            {
+                fallbackW = Mathf.Max(layoutElement.preferredWidth, layoutElement.minWidth);
+                fallbackH = Mathf.Max(layoutElement.preferredHeight, layoutElement.minHeight);
+            }
+            var module = childRt.GetComponent<L0PopupModuleBase>();
+            if (module != null)
+            {
+                if (fallbackW <= 0.01f) fallbackW = module.PreferredWidth;
+                if (fallbackH <= 0.01f) fallbackH = module.PreferredHeight;
+            }
+            if (fallbackW <= 0.01f) fallbackW = 120f;
+            if (fallbackH <= 0.01f) fallbackH = 40f;
+
+            float w = childRt.rect.width > 0.01f ? childRt.rect.width : (childRt.sizeDelta.x > 0.01f ? childRt.sizeDelta.x : fallbackW);
+            float h = childRt.rect.height > 0.01f ? childRt.rect.height : (childRt.sizeDelta.y > 0.01f ? childRt.sizeDelta.y : fallbackH);
+            return new Vector2(w * Mathf.Abs(childRt.localScale.x), h * Mathf.Abs(childRt.localScale.y));
         }
     }
 }

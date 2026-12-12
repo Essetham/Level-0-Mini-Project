@@ -6,13 +6,21 @@ using Unity.VectorGraphics;
 
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupHelpContinueModule : L0PopupModuleBase
     {
         [Header("Config")]
         public L0HelpContinueSettings config = new L0HelpContinueSettings();
 
         public override L0PopupModuleSettings Settings => config;
+
+        public override void ApplySettings(L0PopupModuleSettings settings)
+        {
+            if (settings is L0HelpContinueSettings s)
+            {
+                config = (L0HelpContinueSettings)s.Clone();
+                if (Application.isPlaying) ApplyInspectorToView();
+            }
+        }
 
         [Header("Layout")]
         public L0PopupModuleLayout layout = new L0PopupModuleLayout();
@@ -33,22 +41,30 @@ namespace L0Demo.V14
 
         public override bool IsPassed => _continuePassed;
 
-        private void Awake()
+        private void Reset()
         {
             layout.preferredWidth = 360f;
             layout.preferredHeight = 58f;
-            BindButtons();
-            ApplyInspectorToView();
         }
 
-        private void OnEnable() => ApplyInspectorToView();
+        private void Awake()
+        {
+
+            BindButtons();
+            if (Application.isPlaying) ApplyInspectorToView();
+        }
+
+        private void OnEnable()
+        {
+            if (Application.isPlaying) ApplyInspectorToView();
+        }
 
         private void BindButtons()
         {
             if (helpButton != null)
             {
                 helpButton.onClick.RemoveAllListeners();
-                helpButton.onClick.AddListener(() => Host?.TriggerHelp());
+                helpButton.onClick.AddListener(() => { if (!ConsumeClick(helpButton)) return; Host?.TriggerHelp(); });
             }
             if (continueButton != null)
             {
@@ -74,6 +90,7 @@ namespace L0Demo.V14
 
         private void OnContinueClicked()
         {
+            if (!ConsumeClick(continueButton)) return;
             if (!Application.isPlaying) return;
             if (Host != null && !Host.EnablePassCondition)
             {
@@ -107,6 +124,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            ClearClickCooldowns();
             if (_continueRoutine != null)
             {
                 StopCoroutine(_continueRoutine);

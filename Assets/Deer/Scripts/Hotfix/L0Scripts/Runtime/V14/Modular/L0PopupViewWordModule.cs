@@ -5,13 +5,21 @@ using Unity.VectorGraphics;
 
 namespace L0Demo.V14
 {
-    [ExecuteAlways]
     public class L0PopupViewWordModule : L0PopupModuleBase
     {
         [Header("Config")]
         public L0ViewWordSettings config = new L0ViewWordSettings();
 
         public override L0PopupModuleSettings Settings => config;
+
+        public override void ApplySettings(L0PopupModuleSettings settings)
+        {
+            if (settings is L0ViewWordSettings s)
+            {
+                config = (L0ViewWordSettings)s.Clone();
+                if (Application.isPlaying) ApplyInspectorToView();
+            }
+        }
 
         [Header("Layout")]
         public L0PopupModuleLayout layout = new L0PopupModuleLayout();
@@ -25,18 +33,23 @@ namespace L0Demo.V14
         public SVGImage replayIcon;
         public AudioSource audioSource;
 
-        private void Awake()
+        private void Reset()
         {
             layout.preferredWidth = 360f;
             layout.preferredHeight = 76f;
+        }
+
+        private void Awake()
+        {
+
             BindButtons();
-            ApplyInspectorToView();
+            if (Application.isPlaying) ApplyInspectorToView();
         }
 
         private void OnEnable()
         {
             BindButtons();
-            ApplyInspectorToView();
+            if (Application.isPlaying) ApplyInspectorToView();
         }
 
         private void BindButtons()
@@ -50,6 +63,7 @@ namespace L0Demo.V14
 
         public void PlayReplayAudio()
         {
+            if (!ConsumeClick(replayButton)) return;
             if (!Application.isPlaying || config.replayAudio == null) return;
             if (audioSource == null) audioSource = GetComponent<AudioSource>();
             if (audioSource == null) audioSource = gameObject.AddComponent<AudioSource>();
@@ -60,6 +74,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            ClearClickCooldowns();
             if (audioSource != null) audioSource.Stop();
         }
 

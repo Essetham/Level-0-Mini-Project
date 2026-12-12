@@ -125,6 +125,128 @@ namespace L0Demo.V14
             }
         }
 
+        public void SetNormalizedProgress(float progress)
+        {
+            _isPlaying = false;
+            _playOnce = false;
+            if (targetImage == null) targetImage = GetComponent<Image>();
+            if (targetImage == null) return;
+
+            Sprite next = null;
+            if (HasValidCustomFrames())
+            {
+                next = FrameAtNormalizedIndex(customFrames, progress);
+            }
+            else if (useSpriteSheetAnimation)
+            {
+                EnsureSlicedFrames();
+                next = FrameAtNormalizedIndex(_runtimeFrames, progress);
+                if (next == null) next = sourceSprite;
+            }
+            else
+            {
+                next = sourceSprite;
+            }
+
+            targetImage.sprite = next;
+            targetImage.preserveAspect = true;
+            targetImage.enabled = next != null;
+        }
+
+        public int GetFrameCount()
+        {
+            if (HasValidCustomFrames()) return customFrames.Length;
+            if (useSpriteSheetAnimation && sourceSprite != null)
+                return Mathf.Max(1, columns) * Mathf.Max(1, rows);
+            return sourceSprite != null ? 1 : 0;
+        }
+
+        public void SetFrameIndex(int frameIndex)
+        {
+            _isPlaying = false;
+            _playOnce = false;
+            if (targetImage == null) targetImage = GetComponent<Image>();
+            if (targetImage == null) return;
+
+            int count = GetFrameCount();
+            if (count <= 0)
+            {
+                targetImage.sprite = null;
+                targetImage.enabled = false;
+                return;
+            }
+
+            frameIndex = Mathf.Clamp(frameIndex, 0, count - 1);
+            Sprite next = null;
+            if (HasValidCustomFrames())
+            {
+                next = FrameAtIndex(customFrames, frameIndex);
+            }
+            else if (useSpriteSheetAnimation && sourceSprite != null)
+            {
+                EnsureSlicedFrames();
+                next = FrameAtIndex(_runtimeFrames, frameIndex);
+                if (next == null) next = sourceSprite;
+            }
+            else
+            {
+                next = sourceSprite;
+            }
+
+            targetImage.sprite = next;
+            targetImage.preserveAspect = true;
+            targetImage.enabled = next != null;
+        }
+
+        public Vector2 GetReferenceFrameSize()
+        {
+            if (customFrames != null)
+            {
+                for (int i = 0; i < customFrames.Length; i++)
+                    if (customFrames[i] != null) return customFrames[i].rect.size;
+            }
+
+            if (sourceSprite == null) return Vector2.zero;
+            if (useSpriteSheetAnimation)
+            {
+                int safeColumns = Mathf.Max(1, columns);
+                int safeRows = Mathf.Max(1, rows);
+                return new Vector2(sourceSprite.rect.width / safeColumns, sourceSprite.rect.height / safeRows);
+            }
+            return sourceSprite.rect.size;
+        }
+
+        private static Sprite FrameAtIndex(Sprite[] frames, int index)
+        {
+            if (frames == null || frames.Length == 0) return null;
+            index = Mathf.Clamp(index, 0, frames.Length - 1);
+            if (frames[index] != null) return frames[index];
+            for (int offset = 1; offset < frames.Length; offset++)
+            {
+                int forward = index + offset;
+                if (forward < frames.Length && frames[forward] != null) return frames[forward];
+                int backward = index - offset;
+                if (backward >= 0 && frames[backward] != null) return frames[backward];
+            }
+            return null;
+        }
+
+        private static Sprite FrameAtNormalizedIndex(Sprite[] frames, float progress)
+        {
+            if (frames == null || frames.Length == 0) return null;
+            float t = Mathf.Clamp01(progress);
+            int index = Mathf.Clamp(Mathf.RoundToInt(t * (frames.Length - 1)), 0, frames.Length - 1);
+            if (frames[index] != null) return frames[index];
+            for (int offset = 1; offset < frames.Length; offset++)
+            {
+                int forward = index + offset;
+                if (forward < frames.Length && frames[forward] != null) return frames[forward];
+                int backward = index - offset;
+                if (backward >= 0 && frames[backward] != null) return frames[backward];
+            }
+            return null;
+        }
+
         private void Update()
         {
             if (!Application.isPlaying || !_isPlaying || !useSpriteSheetAnimation || targetImage == null) return;

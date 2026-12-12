@@ -59,8 +59,8 @@ MonoBehaviour:
   m_Spacing: 14
   m_ChildForceExpandWidth: 0
   m_ChildForceExpandHeight: 0
-  m_ChildControlWidth: 1
-  m_ChildControlHeight: 1
+  m_ChildControlWidth: 0
+  m_ChildControlHeight: 0
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
@@ -156,6 +156,7 @@ MonoBehaviour:
   titleText: {fileID: 9153874052554187909}
   contentRoot: {fileID: 3934649572663152529}
   contentLayout: {fileID: 7753176390350183156}
+  autoResizeAtRuntime: 1
   _spawnedModules:
   - {fileID: 855267077083907170}
   - {fileID: 1542226049335135152}
@@ -289,7 +290,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 5184864174802619244}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Script: {fileID: 11500000, guid: 49e037dc74c88ab41b8cb4d76317a558, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
@@ -300,16 +301,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  windowTarget: {fileID: 0}
+  syncFromBorder: {fileID: 0}
+  innerCornerRadius: 24
+  outerCornerRadius: 0
+  cornerSegments: 12
+  allowClicksThroughWindow: 1
+  sourceSprite: {fileID: 0}
+  pixelsPerUnitMultiplier: 1
+  autoFindWindowModuleInParent: 1
 --- !u!1 &6168701810151351178
 GameObject:
   m_ObjectHideFlags: 0
@@ -364,7 +364,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 6168701810151351178}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Script: {fileID: 11500000, guid: 49e037dc74c88ab41b8cb4d76317a558, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
@@ -375,16 +375,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f46416893d93dc4419b1da1c25941e37, type: 3}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  windowTarget: {fileID: 0}
+  syncFromBorder: {fileID: 0}
+  innerCornerRadius: 24
+  outerCornerRadius: 0
+  cornerSegments: 12
+  allowClicksThroughWindow: 1
+  sourceSprite: {fileID: 21300000, guid: f46416893d93dc4419b1da1c25941e37, type: 3}
+  pixelsPerUnitMultiplier: 2
+  autoFindWindowModuleInParent: 1
 --- !u!1 &6628019825563917768
 GameObject:
   m_ObjectHideFlags: 0

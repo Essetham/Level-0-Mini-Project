@@ -135,6 +135,17 @@ the existing Fredoka + ChillRoundGothic (accepted visual deviation).
 本工程是 `vala_unity_stable/client` 的**并行分支**，不是镜像。回灌前必须先 diff，
 禁止整目录覆盖式同步。
 
+**Edit Layout / `L0InteractionType` 回灌注意**：把本工程的 Edit Layout、模板自定义布局或
+`L0InteractionModuleEntry.moduleLayout` 变更导入 client 时，`client/Assets/Deer/Scripts/Hotfix/Game/Runtime/ValaStory/TimeAction/State/L0SectionState.cs`
+也必须同步更新：
+
+- `ApplyInteractionTypeTemplate` 及节点复制逻辑必须为每个 `L0InteractionModuleEntry`
+  复制 `moduleLayout = src.moduleLayout?.Clone()`（或直接调用 `src.Clone()`）。
+- `DrawTemplateConfig()` 必须暴露并保持 `useCustomLayout`、`customPanelSize`、
+  `customContentSize`、`customContentAnchoredPosition`。
+- `DrawModules()` 在自定义布局启用时必须暴露/保留 `entry.moduleLayout`
+  （`useCustomLayout`、`anchoredPosition`、`sizeDelta`、`localScale`、`anchorMin/Max`、`pivot`）。
+
 ### 1. 目录映射（已与 client 完全一致，1:1 可对应）
 
 | 内容 | standalone | client |
@@ -238,6 +249,7 @@ client 侧重建顺序（`Tools/Level 0/V14/`）：
 | `Assets/Resources/DOTweenSettings.asset` | 同上 |
 | `Assets/_Art/Font/ChillRoundGothic_Medium.ttf`、`Assets/Deer/AssetsHotfix/BaseAssets/Font/ChillRoundGothic_Medium SDF.asset` | client 已有同路径资产 |
 | `Packages/manifest.json` | 版本已一致（URP 14.0.12 / TMP 3.0.9 / VectorGraphics 2.0.0-preview.25 / uGUI 1.0.0） |
+| `Assets/Deer/Scripts/Main/**` | standalone 仅含最小化 `Main.Runtime` 与 `UIButtonSuper.cs`（GUID 与 client 相同：`e0a3aa0c9331dc641a6585dbabb1860d`，GameFramework 音效调用已打空桩）用于同步 L0 点击逻辑；禁止用 standalone 的最小实现覆盖 client 完整 `Main/Runtime` |
 | `.devin/`、`Logs/`、`Screenshots/`、`Library/`、`Temp/`、`UserSettings/`、`obj/` | 本地环境产物 |
 
 ### 8. 已知漂移与缺口（2026-12-09 核查）
