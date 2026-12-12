@@ -132,7 +132,13 @@ namespace L0Demo
 
         private static void EnsureEventSystem()
         {
-            L0InputModule.EnsureSingleEventSystem();
+            var es = EventSystem.current != null ? EventSystem.current : Object.FindObjectOfType<EventSystem>(true);
+            if (es == null)
+            {
+                var go = new GameObject("EventSystem", typeof(EventSystem), typeof(StandaloneInputModule));
+                es = go.GetComponent<EventSystem>();
+            }
+            DontDestroyOnLoad(es.gameObject);
         }
 
         private Canvas CreateCanvas()

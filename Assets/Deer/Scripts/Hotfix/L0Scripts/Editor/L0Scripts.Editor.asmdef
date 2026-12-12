@@ -3,6 +3,7 @@
     "rootNamespace": "L0Demo.Editor",
     "references": [
         "L0Scripts.Runtime",
+        "Main.Runtime",
         "Unity.TextMeshPro",
         "UnityEngine.UI",
         "DOTween.Modules",

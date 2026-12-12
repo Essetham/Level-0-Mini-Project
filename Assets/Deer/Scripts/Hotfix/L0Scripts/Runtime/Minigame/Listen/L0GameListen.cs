@@ -372,7 +372,7 @@ namespace L0Demo
                 var hit = L0UI.LImg(body, "Hit", 0, 0, w, bodyHeight, new Color(1, 1, 1, 0));
                 var balloon = new Balloon { rt = rt, arrival = arrival, body = body, stringRect = stringRect, group = group, word = word };
                 hit.raycastTarget = true;
-                var button = hit.gameObject.GetOrAdd<Button>();
+                var button = hit.gameObject.GetOrAdd<UIButtonSuper>();
                 button.targetGraphic = hit;
                 button.transition = Selectable.Transition.None;
                 button.onClick.AddListener(() => OnBalloon(balloon));

@@ -30,7 +30,7 @@ namespace L0Demo.V14
 
             var label = L0UI.LTxt(card, "Label", ctx.Text("Tap to open", "点一下打开"), 0f, 300f, 300f, 40f, 20f, L0Colors.Ink, TextAlignmentOptions.Center, true);
 
-            var btn = overlay.gameObject.GetOrAdd<Button>();
+            var btn = overlay.gameObject.GetOrAdd<UIButtonSuper>();
             btn.transition = Selectable.Transition.None;
             var dim = overlay.Find("Dim") as RectTransform;
             if (dim != null) btn.targetGraphic = dim.GetComponent<Image>();

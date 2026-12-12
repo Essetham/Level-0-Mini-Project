@@ -38,7 +38,7 @@ namespace L0Demo
 
             L0Anim.Play(_pouch.gameObject, ctx.Config != null ? ctx.Config.animators?.pouchBreathe : null);
 
-            var hit = _pouch.gameObject.GetOrAdd<Button>();
+            var hit = _pouch.gameObject.GetOrAdd<UIButtonSuper>();
             hit.targetGraphic = pouchImg;
             hit.transition = Selectable.Transition.None;
             hit.onClick.AddListener(ShakePouch);

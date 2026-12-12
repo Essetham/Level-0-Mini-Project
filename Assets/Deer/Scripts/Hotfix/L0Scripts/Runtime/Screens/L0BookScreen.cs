@@ -171,7 +171,7 @@ namespace L0Demo
             L0UI.LSvg(_miniLock.transform, "Star", 24f, 7.5f, 14.8f, 14.8f, L0Colors.Hex("#dfb53b"), "ui.icon.star_filled", false, true);
             _miniLockText = L0UI.LTxt(_miniLock.transform, "Count", "5", 42f, 0f, 24f, 30f, 13.3f, L0Colors.Hex("#879b74"), TextAlignmentOptions.Left, true);
 
-            var btn = _mini.gameObject.GetOrAdd<Button>();
+            var btn = _mini.gameObject.GetOrAdd<UIButtonSuper>();
             btn.targetGraphic = bg;
             btn.transition = Selectable.Transition.None;
             btn.onClick.AddListener(() => OpenV14Scene("Assets/Level0Assets/Scenes/V14/L0MiniWorld.unity", "L0MiniWorld"));
@@ -201,7 +201,7 @@ namespace L0Demo
             L0UI.LSvg(_theaterLock.transform, "Star", 24f, 7.5f, 14.8f, 14.8f, L0Colors.Hex("#dfb53b"), "ui.icon.star_filled", false, true);
             _theaterLockText = L0UI.LTxt(_theaterLock.transform, "Count", "7", 42f, 0f, 24f, 30f, 13.3f, L0Colors.Hex("#879b74"), TextAlignmentOptions.Left, true);
 
-            var btn = _theater.gameObject.GetOrAdd<Button>();
+            var btn = _theater.gameObject.GetOrAdd<UIButtonSuper>();
             btn.targetGraphic = bg;
             btn.transition = Selectable.Transition.None;
             btn.onClick.AddListener(() => OpenV14Scene("Assets/Level0Assets/Scenes/V14/L0SmallTheater.unity", "L0SmallTheater"));

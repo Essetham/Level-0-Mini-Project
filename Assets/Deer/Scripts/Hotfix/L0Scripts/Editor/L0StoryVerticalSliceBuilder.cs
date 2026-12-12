@@ -434,7 +434,7 @@ namespace L0Demo.Editor
         private static Button MakeButton(GameObject go, Image target)
         {
             target.raycastTarget = true;
-            var button = go.AddComponent<Button>();
+            var button = go.AddComponent<UIButtonSuper>();
             button.targetGraphic = target;
             button.transition = Selectable.Transition.ColorTint;
             var colors = button.colors;

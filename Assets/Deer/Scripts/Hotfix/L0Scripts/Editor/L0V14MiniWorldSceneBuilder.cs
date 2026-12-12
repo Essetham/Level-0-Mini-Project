@@ -46,7 +46,7 @@ namespace L0Demo.V14.EditorTools
                 var w = cfg.words[i];
                 var rt = Local(content, "Hotspot_" + i + "_" + w.word, w.roomX * 2f - 42f, w.roomY * 2f - 42f, 84f, 84f);
                 var img = rt.gameObject.AddComponent<Image>(); img.sprite = L0V14UIFactory.Sprite("mw_hotspot_idle"); img.preserveAspect = true;
-                var btn = rt.gameObject.AddComponent<Button>(); btn.targetGraphic = img;
+                var btn = rt.gameObject.AddComponent<UIButtonSuper>(); btn.targetGraphic = img;
                 var h = rt.gameObject.AddComponent<L0V14MwHotspotView>();
                 h.button = btn; h.background = img; h.idleSprite = img.sprite; h.doneSprite = L0V14UIFactory.Sprite("mw_hotspot_done");
                 h.word = w.word; h.anchor = w.anchor; spots[i] = h;
@@ -103,7 +103,7 @@ namespace L0Demo.V14.EditorTools
             {
                 var rt = Local(railContent, "RailSlot" + i, i * 188f + 12f, 10f, 176f, 92f);
                 var bgImg = rt.gameObject.AddComponent<Image>(); bgImg.color = Color.white;
-                var btn = rt.gameObject.AddComponent<Button>(); btn.targetGraphic = bgImg;
+                var btn = rt.gameObject.AddComponent<UIButtonSuper>(); btn.targetGraphic = bgImg;
                 var artRt = Local(rt, "Art", 8f, 8f, 72f, 72f); var art = artRt.gameObject.AddComponent<Image>(); art.preserveAspect = true; art.raycastTarget = false;
                 var labelRt = Local(rt, "Label", 82f, 20f, 88f, 48f); var txt = labelRt.gameObject.AddComponent<TextMeshProUGUI>();
                 txt.font = L0V14UIFactory.Font; txt.fontSize = 22f; txt.alignment = TextAlignmentOptions.Center; txt.color = L0V14Spec.Ink; txt.raycastTarget = false;

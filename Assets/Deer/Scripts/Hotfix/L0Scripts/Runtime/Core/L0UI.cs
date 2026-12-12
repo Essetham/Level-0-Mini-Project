@@ -148,25 +148,12 @@ namespace L0Demo
         public static Button MakeButton(RectTransform rt, Image graphic, Action onClick)
         {
             graphic.raycastTarget = true;
-            var btn = rt.gameObject.GetOrAdd<Button>();
+            var btn = rt.gameObject.GetOrAdd<UIButtonSuper>();
             btn.onClick.RemoveAllListeners();
             btn.targetGraphic = graphic;
             btn.transition = Selectable.Transition.None;
             graphic.canvasRenderer.SetColor(Color.white);
-            if (onClick != null)
-            {
-                float lastClick = -1f;
-                btn.onClick.AddListener(() =>
-                {
-                    if (Time.unscaledTime - lastClick < 0.18f)
-                    {
-                        Debug.LogWarning("[L0] duplicate button click ignored on " + rt.name);
-                        return;
-                    }
-                    lastClick = Time.unscaledTime;
-                    onClick();
-                });
-            }
+            if (onClick != null) btn.onClick.AddListener(() => onClick());
             rt.gameObject.GetOrAdd<L0ButtonFeel>();
             return btn;
         }

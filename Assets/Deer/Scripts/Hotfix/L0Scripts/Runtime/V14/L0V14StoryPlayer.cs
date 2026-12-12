@@ -164,7 +164,7 @@ namespace L0Demo.V14
             if (replayButton != null) replayButton.onClick.AddListener(() => PlayBeat(_index, true));
             if (helpButton != null) helpButton.onClick.AddListener(OpenGloss);
 
-            var stageButton = stage.gameObject.GetOrAdd<Button>();
+            var stageButton = stage.gameObject.GetOrAdd<UIButtonSuper>();
             stageButton.transition = Selectable.Transition.None;
             stageButton.onClick.AddListener(OnStageTap);
 
@@ -1125,7 +1125,7 @@ namespace L0Demo.V14
             bg.type = Image.Type.Sliced;
             bg.color = new Color(1f, 0.965f, 0.875f, 0.96f);
             bg.raycastTarget = true;
-            _hotspotButton = root.gameObject.GetOrAdd<Button>();
+            _hotspotButton = root.gameObject.GetOrAdd<UIButtonSuper>();
             _hotspotButton.targetGraphic = bg;
             _hotspotButton.transition = Selectable.Transition.None;
             _hotspotButton.onClick.AddListener(OnHotspotClick);

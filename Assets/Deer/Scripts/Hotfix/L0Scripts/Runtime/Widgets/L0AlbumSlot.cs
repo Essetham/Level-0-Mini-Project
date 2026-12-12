@@ -48,7 +48,7 @@ namespace L0Demo
             slot._cardArt.raycastTarget = false;
             slot._cardLabel = L0UI.LTxt(slot._card, "Label", "", 8f, h - 36f, w - 24f, 28f, 13f, L0Colors.Ink, TextAlignmentOptions.Center, true, false);
 
-            var btn = rt.gameObject.GetOrAdd<Button>();
+            var btn = rt.gameObject.GetOrAdd<UIButtonSuper>();
             btn.targetGraphic = slot._dashed;
             btn.transition = Selectable.Transition.None;
             rt.gameObject.GetOrAdd<L0ButtonFeel>();

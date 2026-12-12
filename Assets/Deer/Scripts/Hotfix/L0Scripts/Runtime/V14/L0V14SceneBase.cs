@@ -88,7 +88,8 @@ namespace L0Demo.V14
 
         private static void EnsureEventSystem()
         {
-            L0InputModule.EnsureSingleEventSystem();
+            if (EventSystem.current == null && UnityEngine.Object.FindObjectOfType<EventSystem>(true) == null)
+                new GameObject("EventSystem", typeof(EventSystem), typeof(StandaloneInputModule));
         }
 
         private Canvas BuildCanvas()
