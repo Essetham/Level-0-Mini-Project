@@ -13,6 +13,84 @@ namespace L0Demo.V14.EditorTools
         public const string DefaultDir = "Assets/Level0Assets/Data/InteractionTypes";
         private const string TestScenePath = "Assets/Level0Assets/Scenes/L0InteractionTest.unity";
 
+        public static bool ApplyToControllerInEditor(L0PopupTemplateController ctrl, L0InteractionType asset)
+        {
+            if (ctrl == null || asset == null || ctrl.contentRoot == null) return false;
+            if (PrefabUtility.IsPartOfPrefabAsset(ctrl.gameObject) && PrefabStageUtility.GetPrefabStage(ctrl.gameObject) == null)
+                return false;
+
+            Undo.RegisterFullObjectHierarchyUndo(ctrl.gameObject, "Load L0InteractionType");
+            ctrl.interactionType = asset;
+            ctrl.config = asset.templateConfig != null ? asset.templateConfig.Clone() : new L0PopupTemplateSettings();
+            if (ctrl.titleText != null)
+                ctrl.titleText.text = ctrl.config.title ?? string.Empty;
+
+            for (int i = ctrl.contentRoot.childCount - 1; i >= 0; i--)
+            {
+                var childGo = ctrl.contentRoot.GetChild(i).gameObject;
+                Undo.DestroyObjectImmediate(childGo);
+            }
+
+            var spawned = new List<L0PopupModuleBase>();
+            if (asset.modules != null)
+            {
+                for (int i = 0; i < asset.modules.Length; i++)
+                {
+                    var entry = asset.modules[i];
+                    if (entry == null || entry.modulePrefab == null) continue;
+                    var instGo = PrefabUtility.InstantiatePrefab(entry.modulePrefab.gameObject, ctrl.contentRoot) as GameObject;
+                    if (instGo == null)
+                    {
+                        instGo = UnityEngine.Object.Instantiate(entry.modulePrefab.gameObject, ctrl.contentRoot);
+                        instGo.name = entry.modulePrefab.gameObject.name;
+                    }
+                    Undo.RegisterCreatedObjectUndo(instGo, "Load L0InteractionType Module");
+                    var mod = instGo.GetComponent<L0PopupModuleBase>();
+                    if (mod != null)
+                    {
+                        mod.BindHost(ctrl);
+                        if (entry.moduleConfig != null) mod.ApplySettings(entry.moduleConfig);
+                        mod.ApplyInspectorToView();
+                        if ((ctrl.config != null && ctrl.config.useCustomLayout) || (entry.moduleLayout != null && entry.moduleLayout.useCustomLayout))
+                        {
+                            if (ctrl.contentLayout != null) ctrl.contentLayout.enabled = false;
+                            entry.moduleLayout?.ApplyTo(mod.transform as RectTransform);
+                        }
+                        spawned.Add(mod);
+                    }
+                }
+            }
+
+            if (ctrl.config != null && ctrl.config.useCustomLayout)
+                ctrl.ApplyCustomTemplateLayout();
+            else
+                ctrl.RebuildAdaptiveLayout();
+
+            for (int i = 0; i < spawned.Count; i++)
+            {
+                if (spawned[i] is L0PopupAudioControllerModule audioCtrl)
+                    audioCtrl.AlignToAboveViewImage();
+            }
+
+            bool isPrefabInst = PrefabUtility.IsPartOfPrefabInstance(ctrl.gameObject);
+            foreach (var comp in ctrl.GetComponentsInChildren<Component>(true))
+            {
+                if (comp == null) continue;
+                EditorUtility.SetDirty(comp);
+                if (isPrefabInst && PrefabUtility.IsPartOfPrefabInstance(comp))
+                    PrefabUtility.RecordPrefabInstancePropertyModifications(comp);
+            }
+            EditorUtility.SetDirty(ctrl.gameObject);
+            if (PrefabStageUtility.GetPrefabStage(ctrl.gameObject) == null)
+            {
+                var scene = ctrl.gameObject.scene;
+                if (scene.IsValid() && scene.isLoaded)
+                    EditorSceneManager.MarkSceneDirty(scene);
+            }
+            SceneView.RepaintAll();
+            return true;
+        }
+
         public static L0InteractionType ExportFromController(L0PopupTemplateController ctrl, string assetPath)
         {
             if (ctrl == null || string.IsNullOrEmpty(assetPath)) return null;

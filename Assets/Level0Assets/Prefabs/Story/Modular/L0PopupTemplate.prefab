@@ -128,6 +128,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   group: {fileID: 3107412127013316506}
+  interactionType: {fileID: 0}
+  autoLoadInteractionType: 1
   config:
     title: "\u4E92\u52A8\u7EC3\u4E60"
     enablePassCondition: 1
@@ -135,6 +137,10 @@ MonoBehaviour:
     dismissSlideDuration: 0.42
     enableEnterAnimation: 1
     enterSlideDistance: 680
+    useCustomLayout: 0
+    customPanelSize: {x: 416, y: 340}
+    customContentSize: {x: 360, y: 228}
+    customContentAnchoredPosition: {x: 0, y: -85}
   layout:
     moduleSpacing: 14
     horizontalPadding: 28
@@ -146,9 +152,6 @@ MonoBehaviour:
     bodyShadowPad: 24
     minWidth: 320
     maxWidth: 760
-  modules:
-  - {fileID: 6072822848664408502, guid: 3a47ceff59ff56840a3052f79bba80e4, type: 3}
-  - {fileID: 5331970605528406075, guid: e6ae8aab7f7257c43ad67c8e538557be, type: 3}
   panelRoot: {fileID: 6555057068887866207}
   bodyBg: {fileID: 7849551598959073494}
   headerRoot: {fileID: 1938809608382670070}

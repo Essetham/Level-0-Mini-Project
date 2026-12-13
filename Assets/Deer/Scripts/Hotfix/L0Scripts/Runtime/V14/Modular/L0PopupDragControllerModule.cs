@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 namespace L0Demo.V14
 {
-    public class L0PopupDragControllerModule : L0PopupControllerModuleBase
+    public class L0PopupDragControllerModule : L0PopupControllerModuleBase, IL0OptionDragModule
     {
         [Header("Config")]
         public L0DragControllerSettings config = new L0DragControllerSettings();

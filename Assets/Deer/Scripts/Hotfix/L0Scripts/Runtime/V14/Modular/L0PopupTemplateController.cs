@@ -8,6 +8,10 @@ namespace L0Demo.V14
 {
     public class L0PopupTemplateController : L0V14PopupBase
     {
+        [Header("Interaction Type")]
+        public L0InteractionType interactionType;
+        public bool autoLoadInteractionType = true;
+
         [Header("Config")]
         public L0PopupTemplateSettings config = new L0PopupTemplateSettings();
 
@@ -46,16 +50,22 @@ namespace L0Demo.V14
         private Coroutine _enterRoutine;
         private Vector2 _passStartPanelPosition;
         private float _passStartGroupAlpha = 1f;
+        [NonSerialized] private L0InteractionType _loadedInteractionType;
 
         private void Awake()
         {
             if (!Application.isPlaying) return;
-            SyncModulesAndLayout();
+            if (autoLoadInteractionType && interactionType != null)
+                LoadInteractionType(interactionType);
+            else
+                SyncModulesAndLayout();
         }
 
         private void OnEnable()
         {
             if (!Application.isPlaying) return;
+            if (autoLoadInteractionType && interactionType != null && _loadedInteractionType != interactionType)
+                LoadInteractionType(interactionType);
             _helpLevel = 0;
             ResetPassSequenceVisuals();
             SyncModulesAndLayout();
@@ -79,8 +89,29 @@ namespace L0Demo.V14
             layout.maxWidth = Mathf.Max(layout.minWidth, layout.maxWidth);
         }
 
+        public void LoadInteractionType(L0InteractionType type, string customTitle = null)
+        {
+            interactionType = type;
+            _loadedInteractionType = type;
+            if (type == null) return;
+            ApplyConfigData(type.templateConfig, type.modules, true);
+            if (!string.IsNullOrEmpty(customTitle))
+            {
+                config.title = customTitle;
+                if (titleText != null) titleText.text = customTitle;
+            }
+        }
+
+        public void Open(L0InteractionType type, string customTitle = null)
+        {
+            LoadInteractionType(type, customTitle);
+            Open(customTitle);
+        }
+
         public void Open(string customTitle = null)
         {
+            if (Application.isPlaying && autoLoadInteractionType && interactionType != null && _loadedInteractionType != interactionType)
+                LoadInteractionType(interactionType, customTitle);
             if (!string.IsNullOrEmpty(customTitle)) config.title = customTitle;
             _helpLevel = 0;
             ResetPassSequenceVisuals();
@@ -167,15 +198,23 @@ namespace L0Demo.V14
 
         public void ApplyConfigData(L0PopupTemplateSettings templateCfg, L0InteractionModuleEntry[] entries)
         {
-            if (templateCfg != null) config = templateCfg.Clone();
+            ApplyConfigData(templateCfg, entries, false);
+        }
 
-            if (Application.isPlaying && contentRoot != null && entries != null && contentRoot.childCount == 0)
+        public void ApplyConfigData(L0PopupTemplateSettings templateCfg, L0InteractionModuleEntry[] entries, bool forceRebuildModules)
+        {
+            if (templateCfg != null) config = templateCfg.Clone();
+            if (titleText != null) titleText.text = config != null ? (config.title ?? string.Empty) : string.Empty;
+
+            if (Application.isPlaying && contentRoot != null && entries != null && (forceRebuildModules || NeedsRuntimeModuleRebuild(entries)))
             {
+                ClearRuntimeContentChildren();
                 for (int i = 0; i < entries.Length; i++)
                 {
                     var entry = entries[i];
                     if (entry == null || entry.modulePrefab == null) continue;
-                    Instantiate(entry.modulePrefab, contentRoot);
+                    var spawned = Instantiate(entry.modulePrefab, contentRoot);
+                    spawned.name = entry.modulePrefab.name;
                 }
             }
 
@@ -207,7 +246,53 @@ namespace L0Demo.V14
 
             if (autoResizeAtRuntime && (config == null || !config.useCustomLayout))
                 RebuildAdaptiveLayout();
+
+            for (int i = 0; i < _spawnedModules.Count; i++)
+            {
+                if (_spawnedModules[i] is L0PopupAudioControllerModule audioCtrl)
+                    audioCtrl.AlignToAboveViewImage();
+            }
+
             ResetAllModules();
+        }
+
+        private bool NeedsRuntimeModuleRebuild(L0InteractionModuleEntry[] entries)
+        {
+            if (contentRoot == null || entries == null) return false;
+            var validPrefabs = new List<L0PopupModuleBase>();
+            for (int i = 0; i < entries.Length; i++)
+                if (entries[i] != null && entries[i].modulePrefab != null)
+                    validPrefabs.Add(entries[i].modulePrefab);
+
+            var existing = new List<L0PopupModuleBase>();
+            for (int i = 0; i < contentRoot.childCount; i++)
+            {
+                var child = contentRoot.GetChild(i);
+                if (child == null || !child.gameObject.activeSelf) continue;
+                var mod = child.GetComponent<L0PopupModuleBase>();
+                if (mod != null) existing.Add(mod);
+            }
+
+            if (existing.Count != validPrefabs.Count) return true;
+            for (int i = 0; i < validPrefabs.Count; i++)
+            {
+                if (existing[i].GetType() != validPrefabs[i].GetType())
+                    return true;
+            }
+            return false;
+        }
+
+        private void ClearRuntimeContentChildren()
+        {
+            _spawnedModules.Clear();
+            if (contentRoot == null) return;
+            for (int i = contentRoot.childCount - 1; i >= 0; i--)
+            {
+                var childGo = contentRoot.GetChild(i).gameObject;
+                childGo.SetActive(false);
+                childGo.transform.SetParent(null, false);
+                Destroy(childGo);
+            }
         }
 
         public void TriggerHelp()

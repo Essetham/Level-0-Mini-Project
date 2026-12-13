@@ -94,8 +94,78 @@ namespace L0Demo.V14
         [Min(0.01f)] public float releasePlayDuration = 0.4f;
         public L0ButtonAudioTiming audioTiming = L0ButtonAudioTiming.OnQuickTap;
         public L0ButtonPassTrigger passTrigger = L0ButtonPassTrigger.None;
+        public bool toggleOnQuickTap;
 
         public override L0PopupModuleSettings Clone() => (L0ButtonControllerSettings)MemberwiseClone();
+    }
+
+    public enum L0ScratchMode
+    {
+        [InspectorName("色卡选择·擦除上色")] ColorWithSwatch = 0,
+        [InspectorName("直接擦除·改变状态")] WipeStateChange = 1,
+    }
+
+    [Serializable]
+    public class L0ScratchControllerSettings : L0PopupControllerSettingsBase
+    {
+        public L0ScratchMode mode = L0ScratchMode.ColorWithSwatch;
+        public string promptLabel = "选颜色涂一涂";
+        public Color[] swatchColors =
+        {
+            new Color(0.93f, 0.27f, 0.25f, 1f),
+            new Color(0.24f, 0.56f, 0.94f, 1f),
+            new Color(0.97f, 0.78f, 0.19f, 1f),
+        };
+        [Min(0)] public int correctSwatchIndex = 0;
+        [Range(0.2f, 0.95f)] public float clearThreshold = 0.5f;
+        [Range(8f, 64f)] public float brushRadius = 22f;
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0ScratchControllerSettings)MemberwiseClone();
+            c.swatchColors = swatchColors != null ? (Color[])swatchColors.Clone() : Array.Empty<Color>();
+            return c;
+        }
+    }
+
+    [Serializable]
+    public class L0CounterControllerSettings : L0PopupControllerSettingsBase
+    {
+        [Min(0)] public int initialCount = 0;
+        [Min(1)] public int targetCount = 1;
+        [Min(1)] public int maxCount = 6;
+        [Min(0f)] public float passHoldSeconds = 0.75f;
+
+        public override L0PopupModuleSettings Clone() => (L0CounterControllerSettings)MemberwiseClone();
+    }
+
+    [Serializable]
+    public class L0MultiDragControllerSettings : L0PopupControllerSettingsBase
+    {
+        public L0MultiDragControllerSettings()
+        {
+            targetMode = L0ControllerTargetMode.AllViewImagesInTemplate;
+        }
+
+        public L0ImageOptionConfig[] options =
+        {
+            new L0ImageOptionConfig(),
+            new L0ImageOptionConfig(),
+        };
+        public int[] targetIndices = { 0, 1 };
+
+        public override L0PopupModuleSettings Clone()
+        {
+            var c = (L0MultiDragControllerSettings)MemberwiseClone();
+            if (options != null)
+            {
+                c.options = new L0ImageOptionConfig[options.Length];
+                for (int i = 0; i < options.Length; i++)
+                    c.options[i] = options[i]?.Clone();
+            }
+            c.targetIndices = targetIndices != null ? (int[])targetIndices.Clone() : Array.Empty<int>();
+            return c;
+        }
     }
 
     [Serializable]

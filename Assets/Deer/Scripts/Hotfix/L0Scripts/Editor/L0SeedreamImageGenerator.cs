@@ -115,6 +115,34 @@ namespace L0Demo.V14.EditorTools
                 return slots;
             }
 
+            if (mod is L0PopupMultiDragControllerModule multiDrag)
+            {
+                int count = multiDrag.config != null && multiDrag.config.options != null ? multiDrag.config.options.Length : 0;
+                for (int i = 0; i < count; i++)
+                {
+                    int idx = i;
+                    var option = multiDrag.config.options[i];
+                    RectTransform rt = null;
+                    if (multiDrag.sequencePlayers != null && i < multiDrag.sequencePlayers.Length && multiDrag.sequencePlayers[i] != null && multiDrag.sequencePlayers[i].targetImage != null)
+                        rt = multiDrag.sequencePlayers[i].targetImage.rectTransform;
+                    if (rt == null && multiDrag.optionCards != null && i < multiDrag.optionCards.Length)
+                        rt = multiDrag.optionCards[i];
+                    slots.Add(new L0ImageSlotSpec
+                    {
+                        slotId = "opt_" + i,
+                        displayLabel = $"拖拽项 {i}",
+                        currentSprite = option != null ? option.sprite : null,
+                        slotRect = rt,
+                        useSpriteSheet = option != null && option.useSpriteSheetAnimation,
+                        columns = option != null ? option.columns : 1,
+                        rows = option != null ? option.rows : 1,
+                        fallbackSize = new Vector2(multiDrag.PreferredWidth * 0.5f, multiDrag.PreferredHeight),
+                        applyResult = s => SetMultiDragSprite(multiDrag, idx, s),
+                    });
+                }
+                return slots;
+            }
+
             if (mod is L0PopupPairingModule pairing)
             {
                 var cfg = pairing.config;
@@ -177,6 +205,12 @@ namespace L0Demo.V14.EditorTools
             if (mod == null || mod.config == null) return;
             if (idx == 0 && mod.config.leftOption != null) mod.config.leftOption.sprite = sprite;
             if (idx == 1 && mod.config.rightOption != null) mod.config.rightOption.sprite = sprite;
+        }
+
+        private static void SetMultiDragSprite(L0PopupMultiDragControllerModule mod, int idx, Sprite sprite)
+        {
+            if (mod == null || mod.config == null || mod.config.options == null || idx < 0 || idx >= mod.config.options.Length) return;
+            if (mod.config.options[idx] != null) mod.config.options[idx].sprite = sprite;
         }
 
         private static void SetPairingSprite(L0PopupPairingModule mod, int idx, Sprite sprite)

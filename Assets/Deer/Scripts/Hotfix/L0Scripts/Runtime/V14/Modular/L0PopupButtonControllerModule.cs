@@ -28,6 +28,7 @@ namespace L0Demo.V14
         private bool _isPressing;
         private bool _holdStarted;
         private bool _holdCompleted;
+        private bool _toggledForward;
         private bool _passed;
         private float _pressElapsed;
         private L0ButtonHoldSurface _holdSurface;
@@ -86,6 +87,7 @@ namespace L0Demo.V14
         {
             if (_holdSurface != null) _holdSurface.CancelActivePointer();
             CancelPress();
+            _toggledForward = false;
             _passed = false;
             StopTargetsAudio();
         }
@@ -116,11 +118,28 @@ namespace L0Demo.V14
             if (!wasHoldStarted)
             {
                 SetTargetsTriggered(true);
-                DriveTargetsFrameRange(config.tapStartFrame, config.tapEndFrame, config.tapPlayDuration);
-                if (config.audioTiming == L0ButtonAudioTiming.OnQuickTap)
-                    TriggerTargetsAudio();
-                if (config.passTrigger == L0ButtonPassTrigger.OnQuickTap)
-                    MarkPassed();
+                if (config.toggleOnQuickTap)
+                {
+                    _toggledForward = !_toggledForward;
+                    int fromFrame = _toggledForward ? config.tapStartFrame : config.tapEndFrame;
+                    int toFrame = _toggledForward ? config.tapEndFrame : config.tapStartFrame;
+                    DriveTargetsFrameRange(fromFrame, toFrame, config.tapPlayDuration);
+                    if (_toggledForward)
+                    {
+                        if (config.audioTiming == L0ButtonAudioTiming.OnQuickTap)
+                            TriggerTargetsAudio();
+                        if (config.passTrigger == L0ButtonPassTrigger.OnQuickTap)
+                            MarkPassed();
+                    }
+                }
+                else
+                {
+                    DriveTargetsFrameRange(config.tapStartFrame, config.tapEndFrame, config.tapPlayDuration);
+                    if (config.audioTiming == L0ButtonAudioTiming.OnQuickTap)
+                        TriggerTargetsAudio();
+                    if (config.passTrigger == L0ButtonPassTrigger.OnQuickTap)
+                        MarkPassed();
+                }
             }
             else if (elapsed >= config.releaseAfterHoldSeconds)
             {

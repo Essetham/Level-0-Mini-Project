@@ -14,12 +14,21 @@ namespace L0Demo.V14.EditorTools
         public override void OnInspectorGUI()
         {
             var ctrl = (L0PopupTemplateController)target;
+            bool unopenedPrefabAsset = PrefabUtility.IsPartOfPrefabAsset(ctrl.gameObject) &&
+                PrefabStageUtility.GetPrefabStage(ctrl.gameObject) == null;
+
+            var prevInteractionType = ctrl.interactionType;
             EditorGUI.BeginChangeCheck();
             DrawDefaultInspector();
             if (EditorGUI.EndChangeCheck())
             {
-                if (ctrl.titleText != null &&
-                    !(PrefabUtility.IsPartOfPrefabAsset(ctrl.gameObject) && UnityEditor.SceneManagement.PrefabStageUtility.GetPrefabStage(ctrl.gameObject) == null))
+                if (!Application.isPlaying && !unopenedPrefabAsset && ctrl.interactionType != prevInteractionType && ctrl.interactionType != null)
+                {
+                    L0InteractionTypeExporter.ApplyToControllerInEditor(ctrl, ctrl.interactionType);
+                    return;
+                }
+
+                if (ctrl.titleText != null && !unopenedPrefabAsset)
                 {
                     string nextTitle = ctrl.config != null ? (ctrl.config.title ?? string.Empty) : string.Empty;
                     if (ctrl.titleText.text != nextTitle)
@@ -34,8 +43,34 @@ namespace L0Demo.V14.EditorTools
                 }
             }
 
-            bool unopenedPrefabAsset = PrefabUtility.IsPartOfPrefabAsset(ctrl.gameObject) &&
-                PrefabStageUtility.GetPrefabStage(ctrl.gameObject) == null;
+            EditorGUILayout.Space(8);
+            EditorGUILayout.LabelField("InteractionType 读取 / 保存", EditorStyles.boldLabel);
+            using (new EditorGUILayout.HorizontalScope())
+            {
+                using (new EditorGUI.DisabledScope(unopenedPrefabAsset || ctrl.interactionType == null))
+                {
+                    if (GUILayout.Button("读取 InteractionType 到模板", GUILayout.Height(24)))
+                    {
+                        if (Application.isPlaying)
+                            ctrl.LoadInteractionType(ctrl.interactionType);
+                        else
+                            L0InteractionTypeExporter.ApplyToControllerInEditor(ctrl, ctrl.interactionType);
+                    }
+                }
+
+                using (new EditorGUI.DisabledScope(Application.isPlaying || ctrl.interactionType == null))
+                {
+                    if (GUILayout.Button("覆盖保存到当前资产", GUILayout.Height(24)))
+                    {
+                        string existingPath = AssetDatabase.GetAssetPath(ctrl.interactionType);
+                        if (!string.IsNullOrEmpty(existingPath))
+                        {
+                            var saved = L0InteractionTypeExporter.ExportFromController(ctrl, existingPath);
+                            if (saved != null) EditorGUIUtility.PingObject(saved);
+                        }
+                    }
+                }
+            }
 
             EditorGUILayout.Space(8);
             EditorGUILayout.LabelField("添加模块", EditorStyles.boldLabel);
