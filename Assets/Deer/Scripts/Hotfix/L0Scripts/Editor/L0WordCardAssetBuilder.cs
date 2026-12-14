@@ -50,6 +50,11 @@ namespace L0Demo.V14.EditorTools
         public int initialCount = 0;
         public int targetCount = 1;
         public int maxCount = 6;
+        public string counterItemImageAssetPath;
+        public string counterSequenceImageAssetPath;
+        public Vector4[] counterSlotRects = Array.Empty<Vector4>();
+        public string[] parallelImageAssetPaths = Array.Empty<string>();
+        public bool reverseParallelFrames;
         public Vector3 startScale = Vector3.one;
         public Vector3 endScale = Vector3.one;
     }
@@ -77,12 +82,11 @@ namespace L0Demo.V14.EditorTools
             var secondaryBtnSprite = AssetDatabase.LoadAssetAtPath<Sprite>(BtnSecondarySpritePath);
 
             BuildScratchControllerPrefab(font, innerSprite, circleSprite);
-            BuildCounterControllerPrefab(font, innerSprite, primaryBtnSprite, secondaryBtnSprite);
             BuildMultiDragControllerPrefab();
 
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
-            Debug.Log("[L0WordCard] Built L0ModScratchController, L0ModCounterController, L0ModMultiDragController prefabs.");
+            Debug.Log("[L0WordCard] Built L0ModScratchController, L0ModMultiDragController prefabs.");
         }
 
         private static void BuildScratchControllerPrefab(TMP_FontAsset font, Sprite innerSprite, Sprite circleSprite)
@@ -115,8 +119,8 @@ namespace L0Demo.V14.EditorTools
                 promptRt.SetParent(rootRt, false);
                 promptRt.anchorMin = new Vector2(0f, 0.5f);
                 promptRt.anchorMax = new Vector2(0.46f, 0.5f);
-                promptRt.offsetMin = new Vector2(14f, -14f);
-                promptRt.offsetMax = new Vector2(-4f, 18f);
+                promptRt.offsetMin = new Vector2(14f, -8f);
+                promptRt.offsetMax = new Vector2(-4f, 24f);
                 var promptTmp = promptGo.GetComponent<TextMeshProUGUI>();
                 if (font != null) promptTmp.font = font;
                 promptTmp.text = "选颜色涂一涂";
@@ -133,8 +137,8 @@ namespace L0Demo.V14.EditorTools
                 swatchRowRt.SetParent(rootRt, false);
                 swatchRowRt.anchorMin = new Vector2(0.46f, 0.5f);
                 swatchRowRt.anchorMax = new Vector2(1f, 0.5f);
-                swatchRowRt.offsetMin = new Vector2(4f, -16f);
-                swatchRowRt.offsetMax = new Vector2(-14f, 22f);
+                swatchRowRt.offsetMin = new Vector2(4f, -10f);
+                swatchRowRt.offsetMax = new Vector2(-14f, 28f);
                 var hlg = swatchRowGo.GetComponent<HorizontalLayoutGroup>();
                 hlg.spacing = 12f;
                 hlg.childAlignment = TextAnchor.MiddleRight;
@@ -205,8 +209,8 @@ namespace L0Demo.V14.EditorTools
                 trackRt.anchorMin = new Vector2(0f, 0f);
                 trackRt.anchorMax = new Vector2(1f, 0f);
                 trackRt.pivot = new Vector2(0.5f, 0f);
-                trackRt.offsetMin = new Vector2(14f, 7f);
-                trackRt.offsetMax = new Vector2(-14f, 15f);
+                trackRt.offsetMin = new Vector2(14f, 6f);
+                trackRt.offsetMax = new Vector2(-14f, 16f);
                 var trackImg = trackGo.GetComponent<Image>();
                 trackImg.sprite = circleSprite;
                 trackImg.type = Image.Type.Sliced;
@@ -237,104 +241,7 @@ namespace L0Demo.V14.EditorTools
             }
         }
 
-        private static void BuildCounterControllerPrefab(TMP_FontAsset font, Sprite innerSprite, Sprite primarySprite, Sprite secondarySprite)
-        {
-            string prefabPath = ModularPrefabDir + "/L0ModCounterController.prefab";
-            var root = new GameObject("L0ModCounterController", typeof(RectTransform), typeof(LayoutElement), typeof(L0PopupCounterControllerModule));
-            try
-            {
-                var rootRt = root.GetComponent<RectTransform>();
-                rootRt.sizeDelta = new Vector2(360f, 64f);
 
-                var le = root.GetComponent<LayoutElement>();
-                le.minWidth = 360f;
-                le.minHeight = 64f;
-                le.preferredWidth = 360f;
-                le.preferredHeight = 64f;
-
-                var mod = root.GetComponent<L0PopupCounterControllerModule>();
-                mod.layout.preferredWidth = 360f;
-                mod.layout.preferredHeight = 64f;
-
-                var minusBtn = CreateCounterStepButton(rootRt, "MinusButton", "-", new Vector2(-118f, 0f), secondarySprite, font, new Color(0.34f, 0.36f, 0.34f, 1f));
-                var plusBtn = CreateCounterStepButton(rootRt, "PlusButton", "+", new Vector2(118f, 0f), primarySprite, font, Color.white);
-
-                var badgeGo = new GameObject("CountBadge", typeof(RectTransform), typeof(Image));
-                var badgeRt = badgeGo.GetComponent<RectTransform>();
-                badgeRt.SetParent(rootRt, false);
-                badgeRt.anchorMin = badgeRt.anchorMax = badgeRt.pivot = new Vector2(0.5f, 0.5f);
-                badgeRt.anchoredPosition = Vector2.zero;
-                badgeRt.sizeDelta = new Vector2(138f, 54f);
-                var badgeImg = badgeGo.GetComponent<Image>();
-                badgeImg.sprite = innerSprite;
-                badgeImg.type = innerSprite != null ? Image.Type.Sliced : Image.Type.Simple;
-                badgeImg.color = mod.normalBadgeColor;
-                badgeImg.raycastTarget = false;
-
-                var countTxtGo = new GameObject("CountText", typeof(RectTransform), typeof(TextMeshProUGUI));
-                var countTxtRt = countTxtGo.GetComponent<RectTransform>();
-                countTxtRt.SetParent(badgeRt, false);
-                countTxtRt.anchorMin = Vector2.zero;
-                countTxtRt.anchorMax = Vector2.one;
-                countTxtRt.offsetMin = Vector2.zero;
-                countTxtRt.offsetMax = Vector2.zero;
-                var countTmp = countTxtGo.GetComponent<TextMeshProUGUI>();
-                if (font != null) countTmp.font = font;
-                countTmp.text = "0";
-                countTmp.fontSize = 30f;
-                countTmp.fontStyle = FontStyles.Bold;
-                countTmp.color = new Color(0.2f, 0.24f, 0.22f, 1f);
-                countTmp.alignment = TextAlignmentOptions.Center;
-                countTmp.raycastTarget = false;
-
-                mod.minusButton = minusBtn;
-                mod.plusButton = plusBtn;
-                mod.countBadgeBg = badgeImg;
-                mod.countText = countTmp;
-
-                PrefabUtility.SaveAsPrefabAsset(root, prefabPath);
-            }
-            finally
-            {
-                UnityEngine.Object.DestroyImmediate(root);
-            }
-        }
-
-        private static Button CreateCounterStepButton(RectTransform parent, string name, string symbol, Vector2 pos, Sprite bgSprite, TMP_FontAsset font, Color labelColor)
-        {
-            var go = new GameObject(name, typeof(RectTransform), typeof(Image), typeof(UIButtonSuper));
-            var rt = go.GetComponent<RectTransform>();
-            rt.SetParent(parent, false);
-            rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 0.5f);
-            rt.anchoredPosition = pos;
-            rt.sizeDelta = new Vector2(76f, 54f);
-
-            var img = go.GetComponent<Image>();
-            img.sprite = bgSprite;
-            img.type = bgSprite != null ? Image.Type.Sliced : Image.Type.Simple;
-            img.color = Color.white;
-            img.raycastTarget = true;
-
-            var labelGo = new GameObject("Label", typeof(RectTransform), typeof(TextMeshProUGUI));
-            var labelRt = labelGo.GetComponent<RectTransform>();
-            labelRt.SetParent(rt, false);
-            labelRt.anchorMin = Vector2.zero;
-            labelRt.anchorMax = Vector2.one;
-            labelRt.offsetMin = Vector2.zero;
-            labelRt.offsetMax = Vector2.zero;
-            var tmp = labelGo.GetComponent<TextMeshProUGUI>();
-            if (font != null) tmp.font = font;
-            tmp.text = symbol;
-            tmp.fontSize = 30f;
-            tmp.fontStyle = FontStyles.Bold;
-            tmp.color = labelColor;
-            tmp.alignment = TextAlignmentOptions.Center;
-            tmp.raycastTarget = false;
-
-            var btn = go.GetComponent<UIButtonSuper>();
-            btn.targetGraphic = img;
-            return btn;
-        }
 
         private static void BuildMultiDragControllerPrefab()
         {
@@ -397,6 +304,24 @@ namespace L0Demo.V14.EditorTools
         [MenuItem("Tools/Level 0/V14/10. Build 120 WordCard InteractionTypes", false, 211)]
         public static void ImportAndBuildWordCards()
         {
+            BuildWordCards(null, "120 WordCard InteractionTypes");
+        }
+
+        [MenuItem("Tools/Level 0/V14/14. Rebuild Counter Word Cards", false, 214)]
+        public static void RebuildCounterWordCards()
+        {
+            BuildWordCards(item => item.controllerKind == "Counter", "Counter WordCard InteractionTypes");
+        }
+
+        [MenuItem("Tools/Level 0/V14/15. Rebuild Parallel Animation Word Cards", false, 215)]
+        public static void RebuildParallelWordCards()
+        {
+            BuildWordCards(item => item.parallelImageAssetPaths != null && item.parallelImageAssetPaths.Length >= 2,
+                "Parallel Animation WordCard InteractionTypes");
+        }
+
+        private static void BuildWordCards(Func<L0WordCardSpecItem, bool> filter, string label)
+        {
             string projectRoot = Directory.GetParent(Application.dataPath)?.FullName ?? Directory.GetCurrentDirectory();
             string manifestSystemPath = Path.Combine(projectRoot, ManifestAssetPath.Replace('/', Path.DirectorySeparatorChar));
             if (!File.Exists(manifestSystemPath))
@@ -419,10 +344,16 @@ namespace L0Demo.V14.EditorTools
             var uniqueAudioPaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (var item in specList.items)
             {
+                if (filter != null && !filter(item)) continue;
                 if (!string.IsNullOrEmpty(item.mainImageAssetPath)) uniqueSpritePaths.Add(item.mainImageAssetPath);
                 if (!string.IsNullOrEmpty(item.secondMainImageAssetPath)) uniqueSpritePaths.Add(item.secondMainImageAssetPath);
                 if (!string.IsNullOrEmpty(item.leftOptionImageAssetPath)) uniqueSpritePaths.Add(item.leftOptionImageAssetPath);
                 if (!string.IsNullOrEmpty(item.rightOptionImageAssetPath)) uniqueSpritePaths.Add(item.rightOptionImageAssetPath);
+                if (!string.IsNullOrEmpty(item.counterItemImageAssetPath)) uniqueSpritePaths.Add(item.counterItemImageAssetPath);
+                if (!string.IsNullOrEmpty(item.counterSequenceImageAssetPath)) uniqueSpritePaths.Add(item.counterSequenceImageAssetPath);
+                if (item.parallelImageAssetPaths != null)
+                    foreach (string pp in item.parallelImageAssetPaths)
+                        if (!string.IsNullOrEmpty(pp)) uniqueSpritePaths.Add(pp);
                 if (!string.IsNullOrEmpty(item.audioAssetPath)) uniqueAudioPaths.Add(item.audioAssetPath);
             }
 
@@ -464,7 +395,6 @@ namespace L0Demo.V14.EditorTools
             var dragCtrlPrefab = LoadModulePrefab("L0ModDragController");
             var multiDragCtrlPrefab = LoadModulePrefab("L0ModMultiDragController");
             var scratchCtrlPrefab = LoadModulePrefab("L0ModScratchController");
-            var counterCtrlPrefab = LoadModulePrefab("L0ModCounterController");
 
             EnsureFolder("Assets/Level0Assets/Data/InteractionTypes");
             EnsureFolder(OutputWordCardsDir);
@@ -475,7 +405,8 @@ namespace L0Demo.V14.EditorTools
 
             foreach (var item in specList.items)
             {
-                string assetPath = OutputWordCardsDir + "/" + item.word + ".asset";
+                if (filter != null && !filter(item)) continue;
+                string assetPath = OutputWordCardsDir + "/" + L0InteractionTypeExporter.WordCardFileName(item.cardType, item.word) + ".asset";
                 var asset = AssetDatabase.LoadAssetAtPath<L0InteractionType>(assetPath);
                 bool isNew = asset == null;
                 if (isNew) asset = ScriptableObject.CreateInstance<L0InteractionType>();
@@ -484,6 +415,58 @@ namespace L0Demo.V14.EditorTools
                 var audioClip = LoadAudioChecked(item.audioAssetPath, ref missingAudios);
 
                 bool isMultiDrag = item.controllerKind == "MultiDrag";
+                bool hasParallelField = item.parallelImageAssetPaths != null && item.parallelImageAssetPaths.Length >= 1;
+                bool isParallel = item.parallelImageAssetPaths != null && item.parallelImageAssetPaths.Length >= 2;
+                if (hasParallelField && !isParallel)
+                {
+                    Debug.LogWarning("[L0WordCard] Skipping parallel word '" + item.word + "': parallelImageAssetPaths length must be 2 or 3 (got " + item.parallelImageAssetPaths.Length + ")");
+                    continue;
+                }
+                if (isParallel && item.controllerKind != "Hold" && item.controllerKind != "HoldRelease" && item.controllerKind != "Slider")
+                {
+                    Debug.LogWarning("[L0WordCard] Skipping parallel word '" + item.word + "': unsupported controllerKind '" + item.controllerKind + "' (Hold/HoldRelease/Slider only)");
+                    continue;
+                }
+                if (isParallel)
+                {
+                    int pcount = item.parallelImageAssetPaths.Length;
+                    bool valid = pcount == 2 || pcount == 3;
+                    if (valid)
+                    {
+                        for (int vi = 0; vi < pcount; vi++)
+                        {
+                            var pspr = LoadSpriteChecked(item.parallelImageAssetPaths[vi], ref missingSprites);
+                            if (pspr == null) valid = false;
+                        }
+                    }
+                    if (!valid)
+                    {
+                        Debug.LogWarning("[L0WordCard] Skipping parallel word '" + item.word + "': incomplete/invalid parallel sprites (count=" + pcount + ")");
+                        continue;
+                    }
+                }
+                Sprite counterSeqSprite = null;
+                int counterCapN = 0;
+                if (item.controllerKind == "Counter")
+                {
+                    counterCapN = item.targetCount >= 1 && item.targetCount <= 6 ? item.targetCount : Mathf.Clamp(item.maxCount, 1, 6);
+                    counterSeqSprite = string.IsNullOrEmpty(item.counterSequenceImageAssetPath)
+                        ? null : AssetDatabase.LoadAssetAtPath<Sprite>(item.counterSequenceImageAssetPath);
+                    if (counterSeqSprite == null)
+                    {
+                        Debug.LogWarning("[L0WordCard] Skipping counter word '" + item.word + "': missing counter sequence atlas at " + item.counterSequenceImageAssetPath);
+                        continue;
+                    }
+                    int ccols = counterCapN <= 3 ? counterCapN + 1 : 4;
+                    int crows = Mathf.CeilToInt((counterCapN + 1) / (float)ccols);
+                    if ((int)counterSeqSprite.rect.width % ccols != 0 || (int)counterSeqSprite.rect.height % crows != 0)
+                    {
+                        Debug.LogWarning("[L0WordCard] Skipping counter word '" + item.word + "': atlas dims " + counterSeqSprite.rect.width + "x" + counterSeqSprite.rect.height + " incompatible with grid " + ccols + "x" + crows);
+                        continue;
+                    }
+                }
+                var preservedTemplate = (!isNew && filter != null) ? asset.templateConfig : null;
+                var preservedEntries = (!isNew && filter != null && asset.modules != null) ? asset.modules : null;
                 asset.templateConfig = new L0PopupTemplateSettings
                 {
                     title = !string.IsNullOrEmpty(item.title) ? item.title : (item.word + " · " + item.zh),
@@ -492,15 +475,121 @@ namespace L0Demo.V14.EditorTools
                     dismissSlideDuration = 0.42f,
                     enableEnterAnimation = true,
                     enterSlideDistance = 680f,
-                    useCustomLayout = isMultiDrag,
-                    customPanelSize = isMultiDrag ? new Vector2(486f, 456f) : new Vector2(416f, 340f),
-                    customContentSize = isMultiDrag ? new Vector2(430f, 344f) : new Vector2(360f, 228f),
+                    useCustomLayout = isMultiDrag || isParallel,
+                    customPanelSize = isMultiDrag ? new Vector2(486f, 456f)
+                        : isParallel ? new Vector2(Mathf.Max(item.parallelImageAssetPaths.Length * 180f + (item.parallelImageAssetPaths.Length - 1) * 12f, 360f) + 56f, 340f)
+                        : new Vector2(416f, 340f),
+                    customContentSize = isMultiDrag ? new Vector2(430f, 344f)
+                        : isParallel ? new Vector2(Mathf.Max(item.parallelImageAssetPaths.Length * 180f + (item.parallelImageAssetPaths.Length - 1) * 12f, 360f), 228f)
+                        : new Vector2(360f, 228f),
                     customContentAnchoredPosition = new Vector2(0f, -85f),
                 };
 
                 var entries = new List<L0InteractionModuleEntry>();
 
-                if (isMultiDrag)
+                if (isParallel)
+                {
+                    int pcount = item.parallelImageAssetPaths.Length;
+                    for (int vi = 0; vi < pcount; vi++)
+                    {
+                        var psprite = AssetDatabase.LoadAssetAtPath<Sprite>(item.parallelImageAssetPaths[vi]);
+                        var vsettings = BuildViewImageSettings(psprite, audioClip);
+                        vsettings.reverseSequenceFrames = item.reverseParallelFrames;
+                        float px = (vi - (pcount - 1) / 2f) * 192f;
+                        entries.Add(new L0InteractionModuleEntry
+                        {
+                            modulePrefab = viewImagePrefab,
+                            moduleConfig = vsettings,
+                            moduleLayout = BuildCustomRectLayout(new Vector2(px, -74f), new Vector2(180f, 148f)),
+                        });
+                    }
+                    entries.Add(new L0InteractionModuleEntry
+                    {
+                        modulePrefab = audioCtrlPrefab,
+                        moduleConfig = new L0AudioControllerSettings
+                        {
+                            targetMode = L0ControllerTargetMode.AllViewImagesInTemplate,
+                            playAnimation = true,
+                            playAudio = true,
+                            attachBottomRightOffset = new Vector2(-26f, 26f),
+                        },
+                        moduleLayout = new L0ModuleTransformLayout { useCustomLayout = false },
+                    });
+                    Vector2 ctrlSize = new Vector2(220f, 56f);
+                    L0PopupModuleSettings ctrlSettings;
+                    L0PopupModuleBase ctrlPrefab = buttonCtrlPrefab;
+                    switch (item.controllerKind)
+                    {
+                        case "HoldRelease":
+                            ctrlSettings = new L0ButtonControllerSettings
+                            {
+                                targetMode = L0ControllerTargetMode.AllViewImagesInTemplate,
+                                playAnimation = true,
+                                playAudio = true,
+                                buttonLabel = string.IsNullOrEmpty(item.buttonLabel) ? ("按住蓄力松开 · " + item.word) : item.buttonLabel,
+                                quickTapMaxSeconds = 0.18f,
+                                tapStartFrame = 0,
+                                tapEndFrame = 1,
+                                tapPlayDuration = 0.2f,
+                                holdDurationSeconds = item.holdDurationSeconds > 0.1f ? item.holdDurationSeconds : 0.9f,
+                                holdStartFrame = 0,
+                                holdEndFrame = 1,
+                                releaseAfterHoldSeconds = item.releaseAfterHoldSeconds > 0.1f ? item.releaseAfterHoldSeconds : 0.8f,
+                                releaseStartFrame = 2,
+                                releaseEndFrame = 3,
+                                releasePlayDuration = 0.45f,
+                                audioTiming = L0ButtonAudioTiming.OnLongPressRelease,
+                                passTrigger = L0ButtonPassTrigger.OnLongPressRelease,
+                                toggleOnQuickTap = false,
+                            };
+                            break;
+                        case "Slider":
+                            ctrlPrefab = sliderCtrlPrefab;
+                            ctrlSettings = new L0SliderControllerSettings
+                            {
+                                targetMode = L0ControllerTargetMode.AllViewImagesInTemplate,
+                                playAnimation = true,
+                                playAudio = true,
+                                slideDamping = 0.08f,
+                                lockThreshold = 0.98f,
+                                unlockDragThreshold = 0.06f,
+                                passHoldSeconds = 1.0f,
+                            };
+                            var srt = sliderCtrlPrefab != null ? sliderCtrlPrefab.transform as RectTransform : null;
+                            if (srt != null && srt.sizeDelta.x > 1f) ctrlSize = srt.sizeDelta;
+                            break;
+                        default:
+                            ctrlSettings = new L0ButtonControllerSettings
+                            {
+                                targetMode = L0ControllerTargetMode.AllViewImagesInTemplate,
+                                playAnimation = true,
+                                playAudio = true,
+                                buttonLabel = string.IsNullOrEmpty(item.buttonLabel) ? ("按住不放 · " + item.word) : item.buttonLabel,
+                                quickTapMaxSeconds = 0.18f,
+                                tapStartFrame = 0,
+                                tapEndFrame = 1,
+                                tapPlayDuration = 0.25f,
+                                holdDurationSeconds = item.holdDurationSeconds > 0.1f ? item.holdDurationSeconds : 1.2f,
+                                holdStartFrame = 0,
+                                holdEndFrame = 3,
+                                releaseAfterHoldSeconds = 1.2f,
+                                releaseStartFrame = 3,
+                                releaseEndFrame = 3,
+                                releasePlayDuration = 0.2f,
+                                audioTiming = L0ButtonAudioTiming.OnHoldComplete,
+                                passTrigger = L0ButtonPassTrigger.OnHoldComplete,
+                                toggleOnQuickTap = false,
+                            };
+                            break;
+                    }
+                    entries.Add(new L0InteractionModuleEntry
+                    {
+                        modulePrefab = ctrlPrefab,
+                        moduleConfig = ctrlSettings,
+                        moduleLayout = BuildCustomRectLayout(new Vector2(0f, -186f), ctrlSize),
+                    });
+                }
+                else if (isMultiDrag)
                 {
                     var secondSprite = LoadSpriteChecked(item.secondMainImageAssetPath, ref missingSprites);
                     var leftOptSprite = LoadSpriteChecked(item.leftOptionImageAssetPath, ref missingSprites);
@@ -550,10 +639,22 @@ namespace L0Demo.V14.EditorTools
                 }
                 else
                 {
+                    bool isCounter = item.controllerKind == "Counter";
+                    int counterN = counterCapN;
+                    var mainViewSettings = BuildViewImageSettings(isCounter ? counterSeqSprite : mainSprite, audioClip);
+                    if (isCounter)
+                    {
+                        int cols = counterN <= 3 ? counterN + 1 : 4;
+                        int rows = Mathf.CeilToInt((counterN + 1) / (float)cols);
+                        mainViewSettings.useSpriteSheetAnimation = true;
+                        mainViewSettings.columns = cols;
+                        mainViewSettings.rows = rows;
+                        mainViewSettings.fps = 4f;
+                    }
                     entries.Add(new L0InteractionModuleEntry
                     {
                         modulePrefab = viewImagePrefab,
-                        moduleConfig = BuildViewImageSettings(mainSprite, audioClip),
+                        moduleConfig = mainViewSettings,
                         moduleLayout = new L0ModuleTransformLayout(),
                     });
                     entries.Add(new L0InteractionModuleEntry
@@ -562,7 +663,7 @@ namespace L0Demo.V14.EditorTools
                         moduleConfig = new L0AudioControllerSettings
                         {
                             targetMode = L0ControllerTargetMode.AboveViewImage,
-                            playAnimation = true,
+                            playAnimation = !isCounter && item.controllerKind != "ScratchColor" && item.controllerKind != "ScratchWipe",
                             playAudio = true,
                             attachBottomRightOffset = new Vector2(-32f, 32f),
                         },
@@ -749,25 +850,55 @@ namespace L0Demo.V14.EditorTools
                             break;
 
                         case "Counter":
+                        {
+                            int n = counterCapN;
                             entries.Add(new L0InteractionModuleEntry
                             {
-                                modulePrefab = counterCtrlPrefab,
-                                moduleConfig = new L0CounterControllerSettings
+                                modulePrefab = buttonCtrlPrefab,
+                                moduleConfig = new L0ButtonControllerSettings
                                 {
                                     targetMode = L0ControllerTargetMode.AboveViewImage,
                                     playAnimation = true,
                                     playAudio = true,
-                                    initialCount = Mathf.Max(0, item.initialCount),
-                                    targetCount = Mathf.Max(1, item.targetCount),
-                                    maxCount = Mathf.Max(item.targetCount, item.maxCount > 0 ? item.maxCount : 6),
-                                    passHoldSeconds = 0.75f,
+                                    buttonLabel = "+",
+                                    quickTapMaxSeconds = 0.35f,
+                                    tapStartFrame = 0,
+                                    tapEndFrame = n,
+                                    tapPlayDuration = 0.2f,
+                                    audioTiming = L0ButtonAudioTiming.OnQuickTap,
+                                    passTrigger = L0ButtonPassTrigger.OnQuickTap,
+                                    toggleOnQuickTap = false,
+                                    stepOneFramePerTap = true,
                                 },
                                 moduleLayout = new L0ModuleTransformLayout(),
                             });
                             break;
+                        }
                     }
                 }
 
+                bool structureMatch = preservedEntries != null && preservedEntries.Length == entries.Count;
+                if (structureMatch)
+                {
+                    for (int pi = 0; pi < entries.Count; pi++)
+                    {
+                        if (entries[pi] == null || preservedEntries[pi] == null || preservedEntries[pi].modulePrefab != entries[pi].modulePrefab)
+                        {
+                            structureMatch = false;
+                            break;
+                        }
+                    }
+                }
+                bool layoutModeMatch = preservedTemplate != null && preservedTemplate.useCustomLayout == asset.templateConfig.useCustomLayout;
+                if (structureMatch && layoutModeMatch) asset.templateConfig = preservedTemplate;
+                if (structureMatch && layoutModeMatch)
+                {
+                    for (int pi = 0; pi < entries.Count; pi++)
+                    {
+                        if (entries[pi] != null && preservedEntries[pi].moduleLayout != null)
+                            entries[pi].moduleLayout = preservedEntries[pi].moduleLayout;
+                    }
+                }
                 asset.modules = entries.ToArray();
                 if (isNew) AssetDatabase.CreateAsset(asset, assetPath);
                 EditorUtility.SetDirty(asset);
@@ -775,7 +906,7 @@ namespace L0Demo.V14.EditorTools
             }
 
             AssetDatabase.SaveAssets();
-            Debug.Log($"[L0WordCard] Built {builtCount} WordCard InteractionTypes in {OutputWordCardsDir} | missingSprites={missingSprites} | missingAudios={missingAudios}");
+            Debug.Log($"[L0WordCard] Built {builtCount} {label} in {OutputWordCardsDir} | missingSprites={missingSprites} | missingAudios={missingAudios}");
         }
 
         private static L0ViewImageSettings BuildViewImageSettings(Sprite sprite, AudioClip clip)

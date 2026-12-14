@@ -95,8 +95,8 @@ namespace L0Demo.V14
         public L0ButtonAudioTiming audioTiming = L0ButtonAudioTiming.OnQuickTap;
         public L0ButtonPassTrigger passTrigger = L0ButtonPassTrigger.None;
         public bool toggleOnQuickTap;
-
-        public override L0PopupModuleSettings Clone() => (L0ButtonControllerSettings)MemberwiseClone();
+        [Tooltip("每次点按前进一帧，到达末帧才播音/通过，长按不重复")]
+        public bool stepOneFramePerTap;
     }
 
     public enum L0ScratchMode
@@ -126,17 +126,6 @@ namespace L0Demo.V14
             c.swatchColors = swatchColors != null ? (Color[])swatchColors.Clone() : Array.Empty<Color>();
             return c;
         }
-    }
-
-    [Serializable]
-    public class L0CounterControllerSettings : L0PopupControllerSettingsBase
-    {
-        [Min(0)] public int initialCount = 0;
-        [Min(1)] public int targetCount = 1;
-        [Min(1)] public int maxCount = 6;
-        [Min(0f)] public float passHoldSeconds = 0.75f;
-
-        public override L0PopupModuleSettings Clone() => (L0CounterControllerSettings)MemberwiseClone();
     }
 
     [Serializable]
@@ -302,6 +291,8 @@ namespace L0Demo.V14
         [Min(0.5f)] public float fps = 4f;
         public Sprite[] customFrames = Array.Empty<Sprite>();
         public AudioClip replayAudio;
+        [Tooltip("物理倒放帧序列：逻辑 0..1 进度不变，初始停在末帧")]
+        public bool reverseSequenceFrames;
 
         public override L0PopupModuleSettings Clone()
         {

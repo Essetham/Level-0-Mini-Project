@@ -31,8 +31,7 @@ namespace L0Demo.V14
         private int _activeDragIndex = -1;
         private RectTransform _dragGhost;
         private Image _dragGhostImage;
-        private readonly Vector2?[] _basePositions = new Vector2?[2];
-        private readonly Coroutine[] _shakeRoutines = new Coroutine[2];
+        private readonly L0WrongFeedbackShake[] _wrongShakes = { new L0WrongFeedbackShake(), new L0WrongFeedbackShake() };
         private readonly List<IL0PopupAnimTarget> _dropTargetBuffer = new List<IL0PopupAnimTarget>();
 
         public override bool IsPassed => _allSolved;
@@ -58,6 +57,7 @@ namespace L0Demo.V14
         private void OnDisable()
         {
             CancelDrag(_activeDragIndex);
+            for (int i = 0; i < _wrongShakes.Length; i++) _wrongShakes[i].Stop();
         }
 
         protected override void OnValidate()
@@ -99,8 +99,7 @@ namespace L0Demo.V14
             for (int i = 0; i < 2; i++)
             {
                 _optionSolved[i] = false;
-                _shakeRoutines[i] = null;
-                RestoreCardVisual(i);
+                _wrongShakes[i].Stop();
                 SetOptionImageVisible(i, ResolveOptionSprite(i) != null);
                 if (cardBackgrounds != null && i < cardBackgrounds.Length && cardBackgrounds[i] != null)
                     cardBackgrounds[i].color = Color.white;
@@ -118,6 +117,7 @@ namespace L0Demo.V14
         public void HandleOptionPointerDown(int optionIndex, Vector2 screenPosition, Camera eventCamera)
         {
             if (!CanDragOption(optionIndex) || _activeDragIndex >= 0) return;
+            if (optionIndex < _wrongShakes.Length) _wrongShakes[optionIndex].Stop();
             _activeDragIndex = optionIndex;
             SetOptionImageVisible(optionIndex, false);
             ShowGhost(optionIndex, screenPosition, eventCamera);
@@ -185,6 +185,7 @@ namespace L0Demo.V14
                 return;
             }
 
+            if (optionIndex < _wrongShakes.Length) _wrongShakes[optionIndex].Stop();
             _optionSolved[optionIndex] = true;
             SetOptionImageVisible(optionIndex, false);
             if (cardBackgrounds != null && optionIndex < cardBackgrounds.Length && cardBackgrounds[optionIndex] != null)
@@ -251,6 +252,7 @@ namespace L0Demo.V14
             if (_dragGhost == null || _dragGhostImage == null) return;
             Sprite sprite = ResolveOptionSprite(optionIndex);
             _dragGhostImage.sprite = sprite;
+            L0UIFeatherEffect.Apply(_dragGhostImage);
             _dragGhostImage.enabled = sprite != null;
             var sourceImage = sequencePlayers != null && optionIndex < sequencePlayers.Length && sequencePlayers[optionIndex] != null
                 ? sequencePlayers[optionIndex].targetImage : null;
@@ -320,55 +322,16 @@ namespace L0Demo.V14
             return null;
         }
 
-        private Vector2 BasePos(int idx)
-        {
-            var rt = CardRt(idx);
-            if (rt == null) return Vector2.zero;
-            if (!_basePositions[idx].HasValue) _basePositions[idx] = rt.anchoredPosition;
-            return _basePositions[idx].Value;
-        }
 
         private void StartWrongShake(int idx)
         {
-            RestoreCardVisual(idx);
             if (!Application.isPlaying) return;
-            if (_shakeRoutines[idx] != null) StopCoroutine(_shakeRoutines[idx]);
-            _shakeRoutines[idx] = StartCoroutine(ShakeWrongRoutine(idx));
-        }
-
-        private IEnumerator ShakeWrongRoutine(int idx)
-        {
             var rt = CardRt(idx);
-            if (rt == null) yield break;
-            Vector2 bp = BasePos(idx);
-            if (cardBackgrounds != null && idx < cardBackgrounds.Length && cardBackgrounds[idx] != null)
-                cardBackgrounds[idx].color = L0V14Spec.ValaWrongBg;
-
-            float elapsed = 0f;
-            const float duration = 0.7f;
-            while (elapsed < duration)
-            {
-                elapsed += Time.unscaledDeltaTime;
-                float t = Mathf.Clamp01(elapsed / duration);
-                float x = Mathf.Sin(t * Mathf.PI * 6f) * (1f - t) * 14f;
-                rt.anchoredPosition = bp + new Vector2(x, 0f);
-                yield return null;
-            }
-
-            rt.anchoredPosition = bp;
-            rt.localScale = Vector3.one;
-            if (!_optionSolved[idx] && cardBackgrounds != null && idx < cardBackgrounds.Length && cardBackgrounds[idx] != null)
-                cardBackgrounds[idx].color = Color.white;
-            _shakeRoutines[idx] = null;
+            var bg = cardBackgrounds != null && idx < cardBackgrounds.Length ? cardBackgrounds[idx] : null;
+            _wrongShakes[idx].Play(this, rt, bg, L0V14Spec.ValaWrongBg);
         }
 
-        private void RestoreCardVisual(int idx)
-        {
-            var rt = CardRt(idx);
-            if (rt == null) return;
-            rt.anchoredPosition = BasePos(idx);
-            rt.localScale = Vector3.one;
-        }
+
 
         private void BindDragSurfaces()
         {

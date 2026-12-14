@@ -37,8 +37,10 @@ namespace L0Demo.V14
         public RectTransform[] checkBadges = new RectTransform[2];
 
         private bool _solved;
-        private readonly Vector2?[] _basePositions = new Vector2?[2];
-        private readonly Coroutine[] _shakeRoutines = new Coroutine[2];
+        private readonly L0WrongFeedbackShake[] _wrongShakes = { new L0WrongFeedbackShake(), new L0WrongFeedbackShake() };
+        private int _pressedIndex = -1;
+        private Vector2 _pressedOrigin;
+        private Vector3 _pressedScale = Vector3.one;
 
         public override bool IsPassed => _solved;
 
@@ -85,16 +87,34 @@ namespace L0Demo.V14
         }
 
 
+        private void OnDisable()
+        {
+            for (int i = 0; i < _wrongShakes.Length; i++) _wrongShakes[i].Stop();
+        }
+
         public override void ResetModule()
         {
             ClearClickCooldowns();
+            if (_pressedIndex >= 0)
+            {
+                var prt = Rt(_pressedIndex);
+                if (prt != null)
+                {
+                    // restore only while the pressed visual is still owned: a layout that has
+                    // repositioned the card anew must not be reverted
+                    Vector2 pressedPos = _pressedOrigin + new Vector2(0f, -5f);
+                    if ((prt.anchoredPosition - pressedPos).sqrMagnitude < 0.0001f)
+                        prt.anchoredPosition = _pressedOrigin;
+                    if ((prt.localScale - _pressedScale * 0.96f).sqrMagnitude < 0.0001f)
+                        prt.localScale = _pressedScale;
+                }
+                _pressedIndex = -1;
+            }
             _solved = false;
             StopAllCoroutines();
             for (int i = 0; i < 2; i++)
             {
-                _shakeRoutines[i] = null;
-                RestoreVisual(i);
-                _basePositions[i] = null;
+                _wrongShakes[i].Stop();
                 if (cardBackgrounds != null && i < cardBackgrounds.Length && cardBackgrounds[i] != null)
                     cardBackgrounds[i].color = Color.white;
                 if (optionButtons != null && i < optionButtons.Length && optionButtons[i] != null)
@@ -123,13 +143,6 @@ namespace L0Demo.V14
                 ? optionButtons[idx].transform as RectTransform : null;
         }
 
-        private Vector2 BasePos(int idx)
-        {
-            var rt = Rt(idx);
-            if (rt == null) return Vector2.zero;
-            if (!_basePositions[idx].HasValue) _basePositions[idx] = rt.anchoredPosition;
-            return _basePositions[idx].Value;
-        }
 
         private void OnPick(int idx)
         {
@@ -144,11 +157,16 @@ namespace L0Demo.V14
             }
 
             _solved = true;
+            for (int i = 0; i < _wrongShakes.Length; i++) _wrongShakes[i].Stop();
             var rt = Rt(idx);
             if (rt != null)
             {
-                rt.anchoredPosition = BasePos(idx) + new Vector2(0f, -5f);
-                rt.localScale = Vector3.one * 0.96f;
+                if (rt.parent is RectTransform parent) LayoutRebuilder.ForceRebuildLayoutImmediate(parent);
+                _pressedIndex = idx;
+                _pressedOrigin = rt.anchoredPosition;
+                _pressedScale = rt.localScale;
+                rt.anchoredPosition = _pressedOrigin + new Vector2(0f, -5f);
+                rt.localScale = _pressedScale * 0.96f;
             }
             if (cardBackgrounds != null && idx < cardBackgrounds.Length && cardBackgrounds[idx] != null)
                 cardBackgrounds[idx].color = L0V14Spec.ValaSelectedBg;
@@ -159,36 +177,11 @@ namespace L0Demo.V14
 
         private void StartWrongShake(int idx)
         {
-            RestoreVisual(idx);
-            if (_shakeRoutines[idx] != null) StopCoroutine(_shakeRoutines[idx]);
-            _shakeRoutines[idx] = StartCoroutine(ShakeWrongRoutine(idx));
-        }
-
-        private IEnumerator ShakeWrongRoutine(int idx)
-        {
             var rt = Rt(idx);
-            if (rt == null) yield break;
-            Vector2 bp = BasePos(idx);
-            if (cardBackgrounds != null && idx < cardBackgrounds.Length && cardBackgrounds[idx] != null)
-                cardBackgrounds[idx].color = L0V14Spec.ValaWrongBg;
-
-            float elapsed = 0f;
-            const float duration = 0.7f;
-            while (elapsed < duration)
-            {
-                elapsed += Time.unscaledDeltaTime;
-                float t = Mathf.Clamp01(elapsed / duration);
-                float x = Mathf.Sin(t * Mathf.PI * 6f) * (1f - t) * 14f;
-                rt.anchoredPosition = bp + new Vector2(x, 0f);
-                yield return null;
-            }
-
-            rt.anchoredPosition = bp;
-            rt.localScale = Vector3.one;
-            if (!_solved && cardBackgrounds != null && idx < cardBackgrounds.Length && cardBackgrounds[idx] != null)
-                cardBackgrounds[idx].color = Color.white;
-            _shakeRoutines[idx] = null;
+            var bg = cardBackgrounds != null && idx < cardBackgrounds.Length ? cardBackgrounds[idx] : null;
+            _wrongShakes[idx].Play(this, rt, bg, L0V14Spec.ValaWrongBg);
         }
+
 
         public override void PlayCorrectFeedback()
         {
@@ -216,12 +209,5 @@ namespace L0Demo.V14
             badge.localScale = Vector3.one;
         }
 
-        private void RestoreVisual(int idx)
-        {
-            var rt = Rt(idx);
-            if (rt == null) return;
-            rt.anchoredPosition = BasePos(idx);
-            rt.localScale = Vector3.one;
-        }
     }
 }

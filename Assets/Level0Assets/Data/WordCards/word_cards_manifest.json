@@ -751,7 +751,16 @@
       "controllerKind": "Counter",
       "title": "one · 一",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/one.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_one.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/one_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/one_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.40246510895011706,
+          "y": 0.30095238095238086,
+          "z": 0.18944444444444444,
+          "w": 0.433015873015873
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -773,7 +782,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 1,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/one_count.png"
     },
     {
       "row": 23,
@@ -786,7 +796,22 @@
       "controllerKind": "Counter",
       "title": "two · 二",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/two.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_two.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/two_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/two_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.2504948336017177,
+          "y": 0.29931197976304635,
+          "z": 0.18023684916800858,
+          "w": 0.4119699409554482
+        },
+        {
+          "x": 0.5671967257112184,
+          "y": 0.29931197976304635,
+          "z": 0.18023684916800858,
+          "w": 0.4119699409554482
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -808,7 +833,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 2,
-      "maxCount": 6
+      "maxCount": 2,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/two_count.png"
     },
     {
       "row": 24,
@@ -821,7 +847,28 @@
       "controllerKind": "Counter",
       "title": "three · 三",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/three.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_three.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/three_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/three_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.12058579441391944,
+          "y": 0.28468406593406603,
+          "z": 0.20823317307692304,
+          "w": 0.47596153846153844
+        },
+        {
+          "x": 0.3924111912393163,
+          "y": 0.28468406593406603,
+          "z": 0.20823317307692304,
+          "w": 0.47596153846153844
+        },
+        {
+          "x": 0.6607643658424909,
+          "y": 0.28468406593406603,
+          "z": 0.20823317307692304,
+          "w": 0.47596153846153844
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -843,7 +890,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 3,
-      "maxCount": 6
+      "maxCount": 3,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/three_count.png"
     },
     {
       "row": 25,
@@ -856,7 +904,34 @@
       "controllerKind": "Counter",
       "title": "four · 四",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/four.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_four.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/four_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/four_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.28986172094101714,
+          "y": 0.5223091976516634,
+          "z": 0.15565068493150683,
+          "w": 0.35577299412915847
+        },
+        {
+          "x": 0.5544875941274761,
+          "y": 0.5223091976516634,
+          "z": 0.15565068493150683,
+          "w": 0.35577299412915847
+        },
+        {
+          "x": 0.28986172094101714,
+          "y": 0.15244618395303322,
+          "z": 0.15565068493150683,
+          "w": 0.35577299412915847
+        },
+        {
+          "x": 0.5544875941274761,
+          "y": 0.15244618395303322,
+          "z": 0.15565068493150683,
+          "w": 0.35577299412915847
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -878,7 +953,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 4,
-      "maxCount": 6
+      "maxCount": 4,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/four_count.png"
     },
     {
       "row": 26,
@@ -891,7 +967,40 @@
       "controllerKind": "Counter",
       "title": "five · 五",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/five.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_five.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/five_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/five_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.16295864427860698,
+          "y": 0.5179027831254386,
+          "z": 0.15780694740582799,
+          "w": 0.360701594070464
+        },
+        {
+          "x": 0.4231132285003554,
+          "y": 0.5202080573133534,
+          "z": 0.15780694740582799,
+          "w": 0.360701594070464
+        },
+        {
+          "x": 0.682259461620469,
+          "y": 0.515597508937524,
+          "z": 0.15780694740582799,
+          "w": 0.360701594070464
+        },
+        {
+          "x": 0.2864816542288557,
+          "y": 0.17095901784426515,
+          "z": 0.15780694740582799,
+          "w": 0.360701594070464
+        },
+        {
+          "x": 0.5652907338308458,
+          "y": 0.17095901784426515,
+          "z": 0.15780694740582799,
+          "w": 0.360701594070464
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -913,7 +1022,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 5,
-      "maxCount": 6
+      "maxCount": 5,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/five_count.png"
     },
     {
       "row": 27,
@@ -926,7 +1036,46 @@
       "controllerKind": "Counter",
       "title": "six · 六",
       "audioAssetPath": "Assets/Level0Assets/Audio/WordCards/six.mp3",
-      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/wc_six.png",
+      "mainImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/six_board.png",
+      "counterItemImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/six_item.png",
+      "counterSlotRects": [
+        {
+          "x": 0.23054501084598697,
+          "y": 0.5366905773840251,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        },
+        {
+          "x": 0.4318736442516269,
+          "y": 0.5366905773840251,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        },
+        {
+          "x": 0.631677060737527,
+          "y": 0.5366905773840251,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        },
+        {
+          "x": 0.23054501084598697,
+          "y": 0.16001275459029607,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        },
+        {
+          "x": 0.4318736442516269,
+          "y": 0.16001275459029607,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        },
+        {
+          "x": 0.631677060737527,
+          "y": 0.16001275459029607,
+          "z": 0.1362527114967462,
+          "w": 0.3114347691354199
+        }
+      ],
       "secondMainImageAssetPath": "",
       "leftOptionImageAssetPath": "",
       "rightOptionImageAssetPath": "",
@@ -948,7 +1097,8 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 6,
-      "maxCount": 6
+      "maxCount": 6,
+      "counterSequenceImageAssetPath": "Assets/Level0Assets/Art/Lesson/L0Texture/Counter/six_count.png"
     },
     {
       "row": 28,
@@ -1193,7 +1343,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/sing_singer.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/sing_girl.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 35,
@@ -1228,7 +1383,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/play_child.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/play_puppy.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 36,
@@ -1403,7 +1563,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/fly_plane.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/fly_bird.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 41,
@@ -1438,7 +1603,13 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/ride_motorbike.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/ride_horse.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/ride_bicycle.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 42,
@@ -1473,7 +1644,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/swim_person.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/swim_fish.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 43,
@@ -1508,7 +1684,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/roll_somersault.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/roll_snowball.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 44,
@@ -1543,7 +1724,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/jump_child.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/jump_rabbit.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 45,
@@ -2943,7 +3129,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/open_door.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/open_chest.png"
+      ],
+      "reverseParallelFrames": false
     },
     {
       "row": 85,
@@ -2978,7 +3169,12 @@
       "clearThreshold": 0.48,
       "initialCount": 0,
       "targetCount": 1,
-      "maxCount": 6
+      "maxCount": 6,
+      "parallelImageAssetPaths": [
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/open_door.png",
+        "Assets/Level0Assets/Art/Lesson/L0Texture/Parallel/open_chest.png"
+      ],
+      "reverseParallelFrames": true
     },
     {
       "row": 86,

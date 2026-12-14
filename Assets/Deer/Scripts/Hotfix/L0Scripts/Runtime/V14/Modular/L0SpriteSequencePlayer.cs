@@ -16,6 +16,7 @@ namespace L0Demo.V14
         [Min(1)] public int rows = 2;
         [Min(0.5f)] public float fps = 4f;
         public Sprite[] customFrames = Array.Empty<Sprite>();
+        public bool reverseFrames;
 
         private readonly List<Sprite> _ownedSprites = new List<Sprite>();
         private Sprite[] _runtimeFrames = Array.Empty<Sprite>();
@@ -44,6 +45,13 @@ namespace L0Demo.V14
         private void OnDestroy()
         {
             ReleaseOwnedSprites();
+        }
+
+        private static void ApplyArtworkFeather(Image image)
+        {
+            if (image == null) return;
+            if (image.material != null && image.material.name != "Sprites-Default" && image.material != Graphic.defaultGraphicMaterial) return;
+            L0UIFeatherEffect.Apply(image);
         }
 
         public void ApplyConfig(Sprite sprite, bool useSequence, int cols, int rowCount, float frameRate, Sprite[] frames, bool autoPlay = true)
@@ -75,9 +83,10 @@ namespace L0Demo.V14
             if (!useSpriteSheetAnimation) return;
             if (targetImage == null) targetImage = GetComponent<Image>();
             if (targetImage == null) return;
-            _frameIndex = 0;
-            _elapsed = 0f;
             if (!HasValidCustomFrames()) EnsureSlicedFrames();
+            int startCount = HasValidCustomFrames() ? customFrames.Length : _runtimeFrames.Length;
+            _frameIndex = reverseFrames ? Mathf.Max(0, startCount - 1) : 0;
+            _elapsed = 0f;
             _playOnce = true;
             _isPlaying = true;
         }
@@ -101,32 +110,43 @@ namespace L0Demo.V14
             if (!useSpriteSheetAnimation)
             {
                 targetImage.sprite = sourceSprite;
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = sourceSprite != null;
                 return;
             }
 
             if (HasValidCustomFrames())
             {
-                targetImage.sprite = FirstValidCustomFrame();
+                targetImage.sprite = reverseFrames ? LastValidCustomFrame() : FirstValidCustomFrame();
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = targetImage.sprite != null;
+                if (reverseFrames)
+                {
+                    for (int i = customFrames.Length - 1; i >= 0; i--)
+                        if (customFrames[i] != null) { _frameIndex = i; break; }
+                }
                 return;
             }
 
             EnsureSlicedFrames();
             if (_runtimeFrames.Length > 0)
             {
-                targetImage.sprite = _runtimeFrames[0];
+                targetImage.sprite = reverseFrames ? _runtimeFrames[_runtimeFrames.Length - 1] : _runtimeFrames[0];
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = true;
+                if (reverseFrames) _frameIndex = _runtimeFrames.Length - 1;
             }
             else
             {
                 targetImage.sprite = sourceSprite;
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = sourceSprite != null;
             }
         }
 
         public void SetNormalizedProgress(float progress)
         {
+            if (reverseFrames) progress = 1f - progress;
             _isPlaying = false;
             _playOnce = false;
             if (targetImage == null) targetImage = GetComponent<Image>();
@@ -149,6 +169,7 @@ namespace L0Demo.V14
             }
 
             targetImage.sprite = next;
+            ApplyArtworkFeather(targetImage);
             targetImage.preserveAspect = true;
             targetImage.enabled = next != null;
         }
@@ -172,11 +193,13 @@ namespace L0Demo.V14
             if (count <= 0)
             {
                 targetImage.sprite = null;
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = false;
                 return;
             }
 
             frameIndex = Mathf.Clamp(frameIndex, 0, count - 1);
+            if (reverseFrames) frameIndex = count - 1 - frameIndex;
             Sprite next = null;
             if (HasValidCustomFrames())
             {
@@ -194,6 +217,7 @@ namespace L0Demo.V14
             }
 
             targetImage.sprite = next;
+            ApplyArtworkFeather(targetImage);
             targetImage.preserveAspect = true;
             targetImage.enabled = next != null;
         }
@@ -263,8 +287,8 @@ namespace L0Demo.V14
 
             if (_playOnce)
             {
-                int advanced = _frameIndex + steps;
-                if (advanced >= frames.Length)
+                int advanced = reverseFrames ? _frameIndex - steps : _frameIndex + steps;
+                if (reverseFrames ? advanced < 0 : advanced >= frames.Length)
                 {
                     _isPlaying = false;
                     _playOnce = false;
@@ -275,13 +299,16 @@ namespace L0Demo.V14
             }
             else
             {
-                _frameIndex = (_frameIndex + steps) % frames.Length;
+                _frameIndex = reverseFrames
+                    ? ((_frameIndex - steps) % frames.Length + frames.Length) % frames.Length
+                    : (_frameIndex + steps) % frames.Length;
             }
 
             Sprite next = frames[_frameIndex];
             if (next != null)
             {
                 targetImage.sprite = next;
+                ApplyArtworkFeather(targetImage);
                 targetImage.enabled = true;
             }
         }
@@ -298,6 +325,14 @@ namespace L0Demo.V14
         {
             if (customFrames == null) return null;
             for (int i = 0; i < customFrames.Length; i++)
+                if (customFrames[i] != null) return customFrames[i];
+            return null;
+        }
+
+        private Sprite LastValidCustomFrame()
+        {
+            if (customFrames == null) return null;
+            for (int i = customFrames.Length - 1; i >= 0; i--)
                 if (customFrames[i] != null) return customFrames[i];
             return null;
         }

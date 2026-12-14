@@ -96,7 +96,7 @@ namespace L0Demo.V14
         private bool[] _erasableMask;
         private int _erasableTotal;
         private int _erasedCount;
-        private Coroutine _shakeRoutine;
+        private readonly L0WrongFeedbackShake _wrongShake = new L0WrongFeedbackShake();
 
         public override bool IsPassed => _passed;
         public float ClearedRatio => _clearedRatio;
@@ -130,6 +130,7 @@ namespace L0Demo.V14
 
         private void OnDisable()
         {
+            _wrongShake.Stop();
             CleanupRuntimeOverlay();
         }
 
@@ -170,6 +171,14 @@ namespace L0Demo.V14
             if (swatchRow != null)
                 swatchRow.gameObject.SetActive(useSwatches);
 
+            // wipe mode has no swatches: let the prompt use the full row width instead
+            // of staying crowded in the narrow left share next to an empty region
+            var promptRt = promptText != null ? promptText.rectTransform : null;
+            if (promptRt != null)
+            {
+                promptRt.anchorMax = new Vector2(useSwatches ? 0.46f : 1f, 0.5f);
+            }
+
             if (useSwatches && swatchButtons != null)
             {
                 int colorCount = config.swatchColors != null ? config.swatchColors.Length : 0;
@@ -190,11 +199,7 @@ namespace L0Demo.V14
         public override void ResetModule()
         {
             ClearClickCooldowns();
-            if (_shakeRoutine != null)
-            {
-                StopCoroutine(_shakeRoutine);
-                _shakeRoutine = null;
-            }
+            _wrongShake.Stop();
             _passed = false;
             _swatchSelected = config != null && config.mode == L0ScratchMode.WipeStateChange;
             _selectedSwatchIndex = -1;
@@ -226,12 +231,12 @@ namespace L0Demo.V14
             Host?.NotifyChoiceAnswered(isCorrect);
             if (!isCorrect)
             {
-                if (_shakeRoutine != null) StopCoroutine(_shakeRoutine);
                 if (swatchButtons != null && index < swatchButtons.Length && swatchButtons[index] != null)
-                    _shakeRoutine = StartCoroutine(ShakeTransformRoutine(swatchButtons[index].transform as RectTransform));
+                    _wrongShake.Play(this, swatchButtons[index].transform as RectTransform, null, default, 0.45f, 10f);
                 return;
             }
 
+            _wrongShake.Stop();
             _selectedSwatchIndex = index;
             _swatchSelected = true;
             if (progressFillImage != null)
@@ -250,8 +255,7 @@ namespace L0Demo.V14
             {
                 if (swatchRow != null)
                 {
-                    if (_shakeRoutine != null) StopCoroutine(_shakeRoutine);
-                    _shakeRoutine = StartCoroutine(ShakeTransformRoutine(swatchRow));
+                    _wrongShake.Play(this, swatchRow, null, default, 0.45f, 10f);
                 }
                 return;
             }
@@ -313,33 +317,90 @@ namespace L0Demo.V14
 
             _boundTarget = targetView;
             targetView.ApplyInspectorToView();
-            RectTransform stageRt = targetView.sequenceViewRect != null
-                ? targetView.sequenceViewRect
-                : targetView.transform as RectTransform;
-            if (stageRt == null) return;
+            var requiredImg = targetView.sequencePlayer != null ? targetView.sequencePlayer.targetImage : null;
+            if (requiredImg == null) return;
 
             BuildCoverTextureFromTarget(targetView);
 
             int lastFrame = targetView.sequencePlayer != null ? Mathf.Max(0, targetView.sequencePlayer.GetFrameCount() - 1) : 3;
             targetView.SetAnimationFrame(lastFrame, this);
 
+            var parentRt = requiredImg.rectTransform;
+
             var go = new GameObject("L0ScratchOverlay", typeof(RectTransform), typeof(Image), typeof(L0ScratchSurface));
             _overlayRt = go.GetComponent<RectTransform>();
-            _overlayRt.SetParent(stageRt, false);
-            _overlayRt.anchorMin = Vector2.zero;
-            _overlayRt.anchorMax = Vector2.one;
-            _overlayRt.offsetMin = Vector2.zero;
-            _overlayRt.offsetMax = Vector2.zero;
+            _overlayRt.SetParent(parentRt, false);
             _overlayRt.localScale = Vector3.one;
             _overlayRt.SetAsLastSibling();
 
             _overlayImage = go.GetComponent<Image>();
             _overlayImage.sprite = _coverSprite;
-            _overlayImage.preserveAspect = true;
+            _overlayImage.preserveAspect = false;
             _overlayImage.raycastTarget = true;
+            L0UIFeatherEffect.Apply(_overlayImage);
 
             _scratchSurface = go.GetComponent<L0ScratchSurface>();
             _scratchSurface.module = this;
+
+            SyncOverlayRect(true);
+        }
+
+        // exact uGUI preserveAspect draw rect of the target image in overlay-parent local space:
+        // mirror of Unity Image.cs pivot-weighted fit over GetPixelAdjustedRect, so the cover
+        // aligns with the actually displayed frame regardless of pivot/anchors/aspect.
+        private bool ComputeTargetDrawRect(out Rect drawLocal)
+        {
+            drawLocal = new Rect(0f, 0f, 100f, 100f);
+            var view = _boundTarget;
+            if (view == null || view.sequencePlayer == null) return false;
+            var img = view.sequencePlayer.targetImage;
+            if (img == null) return false;
+            var rt = img.rectTransform;
+            Rect pixelRect = img.GetPixelAdjustedRect();
+            Sprite spr = img.sprite;
+            Vector2 spriteSize = spr != null ? spr.rect.size : new Vector2(pixelRect.width, pixelRect.height);
+            float drawW = pixelRect.width;
+            float drawH = pixelRect.height;
+            if (img.preserveAspect && spriteSize.x > 0.5f && spriteSize.y > 0.5f)
+            {
+                float scale = Mathf.Min(pixelRect.width / spriteSize.x, pixelRect.height / spriteSize.y);
+                drawW = spriteSize.x * scale;
+                drawH = spriteSize.y * scale;
+            }
+            // exact uGUI GetDrawingDimensions weighting: excess space distributed by pivot
+            float cx = pixelRect.x + (pixelRect.width - drawW) * rt.pivot.x + drawW * 0.5f;
+            float cy = pixelRect.y + (pixelRect.height - drawH) * rt.pivot.y + drawH * 0.5f;
+            drawLocal = new Rect(cx - drawW * 0.5f, cy - drawH * 0.5f, drawW, drawH);
+            return true;
+        }
+
+        // anchors locked at the parent pivot: anchoredPosition/sizeDelta are then exact local rect
+        private void SyncOverlayRect(bool force = false)
+        {
+            if (_overlayRt == null) return;
+            if (!ComputeTargetDrawRect(out Rect drawLocal)) return;
+            var parentRt = _overlayRt.parent as RectTransform;
+            if (parentRt == null) return;
+            Vector2 pivot = parentRt.pivot;
+            Rect pr = parentRt.rect;
+            Vector2 pivotLocal = new Vector2(pr.x + pr.width * pivot.x, pr.y + pr.height * pivot.y);
+            Vector2 pos = drawLocal.center - pivotLocal;
+            Vector2 size = drawLocal.size;
+            if (!force
+                && Vector2.Distance(_overlayRt.anchoredPosition, pos) < 0.01f
+                && Vector2.Distance(_overlayRt.sizeDelta, size) < 0.01f
+                && _overlayRt.anchorMin == pivot && _overlayRt.anchorMax == pivot)
+                return;
+            _overlayRt.anchorMin = pivot;
+            _overlayRt.anchorMax = pivot;
+            _overlayRt.pivot = new Vector2(0.5f, 0.5f);
+            _overlayRt.anchoredPosition = pos;
+            _overlayRt.sizeDelta = size;
+        }
+
+        private void LateUpdate()
+        {
+            if (_overlayRt != null) SyncOverlayRect();
         }
 
         private void CleanupRuntimeOverlay()
@@ -347,6 +408,8 @@ namespace L0Demo.V14
             if (_scratchSurface != null) _scratchSurface.CancelActivePointer();
             if (_overlayRt != null)
             {
+                if (_overlayImage != null) _overlayImage.enabled = false;
+                _overlayRt.gameObject.SetActive(false);
                 if (Application.isPlaying) Destroy(_overlayRt.gameObject);
                 else DestroyImmediate(_overlayRt.gameObject);
             }
@@ -376,17 +439,26 @@ namespace L0Demo.V14
             int w = CoverResolution;
             int h = CoverResolution;
             Sprite srcSprite = targetView.config != null ? targetView.config.sprite : null;
-            int cols = targetView.config != null && targetView.config.useSpriteSheetAnimation ? Mathf.Max(1, targetView.config.columns) : 1;
-            int rows = targetView.config != null && targetView.config.useSpriteSheetAnimation ? Mathf.Max(1, targetView.config.rows) : 1;
 
             Color32[] frame0 = null;
             Color32[] frameLast = null;
-            if (srcSprite != null && srcSprite.texture != null)
+            // sample the ACTUAL logical start/end sprites: briefly drive frames and read back the
+            // real displayed sprite rects, then restore the final frame as the persistent underlay
+            Sprite f0Sprite = null;
+            Sprite fLastSprite = null;
+            int frameCount = targetView.sequencePlayer != null ? targetView.sequencePlayer.GetFrameCount() : 0;
+            if (targetView.sequencePlayer != null && targetView.sequencePlayer.targetImage != null && frameCount > 0)
             {
-                Rect srcRect = srcSprite.textureRect;
-                float cellW = Mathf.Max(1f, srcRect.width / cols);
-                float cellH = Mathf.Max(1f, srcRect.height / rows);
-                float aspect = cellW / cellH;
+                targetView.SetAnimationFrame(0, this);
+                f0Sprite = targetView.sequencePlayer.targetImage.sprite;
+                targetView.SetAnimationFrame(frameCount - 1, this);
+                fLastSprite = targetView.sequencePlayer.targetImage.sprite;
+            }
+            Sprite sampleSrc = fLastSprite != null ? fLastSprite : (f0Sprite != null ? f0Sprite : srcSprite);
+            if (sampleSrc != null && sampleSrc.texture != null)
+            {
+                Rect cellRect = sampleSrc.textureRect;
+                float aspect = cellRect.width / Mathf.Max(1f, cellRect.height);
                 if (aspect >= 1f)
                 {
                     w = CoverResolution;
@@ -398,10 +470,12 @@ namespace L0Demo.V14
                     w = Mathf.Max(48, Mathf.RoundToInt(CoverResolution * aspect));
                 }
 
-                Rect f0Rect = new Rect(srcRect.x, srcRect.y + (rows - 1) * cellH, cellW, cellH);
-                Rect fLastRect = new Rect(srcRect.x + (cols - 1) * cellW, srcRect.y, cellW, cellH);
-                frame0 = SampleTextureRegion(srcSprite.texture, f0Rect, w, h);
-                frameLast = SampleTextureRegion(srcSprite.texture, fLastRect, w, h);
+                if (f0Sprite != null)
+                    frame0 = SampleTextureRegion(f0Sprite.texture, f0Sprite.textureRect, w, h);
+                if (fLastSprite != null)
+                    frameLast = SampleTextureRegion(fLastSprite.texture, fLastSprite.textureRect, w, h);
+                if (frame0 == null && frameLast != null) frame0 = frameLast;
+                if (frameLast == null && frame0 != null) frameLast = frame0;
             }
 
             int total = w * h;
@@ -417,27 +491,38 @@ namespace L0Demo.V14
                 Color32 c3 = frameLast != null ? frameLast[i] : c0;
                 byte maxA = c0.a > c3.a ? c0.a : c3.a;
 
-                if (maxA > 20)
+                if (sketchMode)
                 {
-                    _erasableMask[i] = true;
-                    _erasableTotal++;
-                    if (sketchMode)
+                    // color-with-swatch: progress mask = visible f0/final difference only; the cover
+                    // shows the authored frame0 pixel where the transformation actually happens and
+                    // stays transparent elsewhere (the final underlay already shows those exact
+                    // unchanged pixels, so they need no cover and cannot be erased)
+                    int dr = Mathf.Abs(c0.r - c3.r);
+                    int dg = Mathf.Abs(c0.g - c3.g);
+                    int db = Mathf.Abs(c0.b - c3.b);
+                    int da = Mathf.Abs(c0.a - c3.a);
+                    bool differs = maxA > 20 && (dr + dg + db > 24 || da > 24);
+                    if (differs && maxA >= 40)
                     {
-                        if (c0.a > 24)
-                        {
-                            float lum = (0.299f * c0.r + 0.587f * c0.g + 0.114f * c0.b) / 255f;
-                            byte gray = (byte)Mathf.Clamp(Mathf.RoundToInt(Mathf.Lerp(95f, 246f, lum)), 70, 250);
-                            _coverPixels[i] = new Color32(gray, (byte)Mathf.Min(252, gray + 2), (byte)Mathf.Max(65, gray - 4), maxA);
-                        }
-                        else
-                        {
-                            _coverPixels[i] = new Color32(PaperCream.r, PaperCream.g, PaperCream.b, maxA);
-                        }
+                        _erasableMask[i] = true;
+                        _erasableTotal++;
+                        _coverPixels[i] = c0.a >= 40 ? c0 : new Color32(PaperCream.r, PaperCream.g, PaperCream.b, maxA);
                     }
                     else
                     {
-                        _coverPixels[i] = c0.a > 20 ? c0 : new Color32(PaperCream.r, PaperCream.g, PaperCream.b, maxA);
+                        _coverPixels[i] = new Color32(0, 0, 0, 0);
                     }
+                }
+                else if (maxA >= 40)
+                {
+                    _erasableMask[i] = true;
+                    _erasableTotal++;
+                    _coverPixels[i] = c0.a >= 40 ? c0 : new Color32(PaperCream.r, PaperCream.g, PaperCream.b, maxA);
+                }
+                else if (maxA > 20)
+                {
+                    // fringe too faint to ever register as erased: visible surface but not counted
+                    _coverPixels[i] = c0.a > 20 ? c0 : new Color32(PaperCream.r, PaperCream.g, PaperCream.b, maxA);
                 }
                 else
                 {
@@ -445,7 +530,7 @@ namespace L0Demo.V14
                 }
             }
 
-            if (_erasableTotal < 64)
+            if (_erasableTotal < 64 && (frame0 == null || frameLast == null))
             {
                 _erasableTotal = 0;
                 for (int i = 0; i < total; i++)
@@ -461,14 +546,13 @@ namespace L0Demo.V14
             _coverTexture.filterMode = FilterMode.Bilinear;
             _coverTexture.SetPixels32(_coverPixels);
             _coverTexture.Apply(false);
-            _coverSprite = Sprite.Create(_coverTexture, new Rect(0f, 0f, w, h), new Vector2(0.5f, 0.5f), 100f);
+            _coverSprite = Sprite.Create(_coverTexture, new Rect(0f, 0f, w, h), new Vector2(0.5f, 0.5f), 100f, 0u, SpriteMeshType.FullRect);
         }
 
         private static Color32[] SampleTextureRegion(Texture2D source, Rect pixelRect, int outW, int outH)
         {
             var fullRt = RenderTexture.GetTemporary(source.width, source.height, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.sRGB);
             var previous = RenderTexture.active;
-            Texture2D cropped = null;
             RenderTexture scaledRt = null;
             Texture2D scaledTex = null;
             try
@@ -500,7 +584,6 @@ namespace L0Demo.V14
                 RenderTexture.active = previous;
                 RenderTexture.ReleaseTemporary(fullRt);
                 if (scaledRt != null) RenderTexture.ReleaseTemporary(scaledRt);
-                if (cropped != null) DestroyImmediate(cropped);
                 if (scaledTex != null) DestroyImmediate(scaledTex);
             }
         }
@@ -520,19 +603,10 @@ namespace L0Demo.V14
             Rect rect = _overlayRt.rect;
             if (rect.width <= 1f || rect.height <= 1f) return false;
 
-            float texAspect = (float)_coverTexture.width / Mathf.Max(1, _coverTexture.height);
-            float rectAspect = rect.width / rect.height;
-            float fitW = rect.width;
-            float fitH = rect.height;
-            if (rectAspect > texAspect)
-                fitW = fitH * texAspect;
-            else
-                fitH = fitW / texAspect;
-
-            float minX = rect.center.x - fitW * 0.5f;
-            float minY = rect.center.y - fitH * 0.5f;
-            float u = (local.x - minX) / Mathf.Max(1f, fitW);
-            float v = (local.y - minY) / Mathf.Max(1f, fitH);
+            // overlay rect exactly matches the displayed draw rect (preserveAspect=false,
+            // pivot-centered), so UV is a direct linear mapping with no second fit
+            float u = (local.x - rect.xMin) / rect.width;
+            float v = (local.y - rect.yMin) / rect.height;
             if (u < -0.08f || u > 1.08f || v < -0.08f || v > 1.08f) return false;
             uv = new Vector2(Mathf.Clamp01(u), Mathf.Clamp01(v));
             return true;
@@ -609,10 +683,15 @@ namespace L0Demo.V14
             UpdateProgressVisual();
             if (_overlayImage != null) _overlayImage.enabled = false;
             SetTargetsTriggered(true);
-            if (config != null && config.mode == L0ScratchMode.ColorWithSwatch)
-                DriveTargetsFrameRange(1, 3, 0.5f);
-            else
-                DriveTargetsFullAnimationOnce();
+            // frame0 is the pre-transformation state the user just erased; replaying it would
+            // flash the hidden initial placement — animate only 1..end in both modes
+            int endFrame = 3;
+            if (_boundTarget != null && _boundTarget.sequencePlayer != null)
+                endFrame = Mathf.Max(1, _boundTarget.sequencePlayer.GetFrameCount() - 1);
+            var buffer = new System.Collections.Generic.List<L0PopupViewImageModule>();
+            CollectTargetViewImages(buffer);
+            for (int bi = 0; bi < buffer.Count; bi++)
+                if (buffer[bi] != null) buffer[bi].PlayFrameRange(1, endFrame, 0.5f, this, true);
             TriggerTargetsAudio();
             NotifyPassStateChanged();
         }
@@ -639,22 +718,5 @@ namespace L0Demo.V14
             }
         }
 
-        private IEnumerator ShakeTransformRoutine(RectTransform rt)
-        {
-            if (rt == null) yield break;
-            Vector2 origin = rt.anchoredPosition;
-            float elapsed = 0f;
-            const float duration = 0.45f;
-            while (elapsed < duration)
-            {
-                elapsed += Time.unscaledDeltaTime;
-                float t = Mathf.Clamp01(elapsed / duration);
-                float x = Mathf.Sin(t * Mathf.PI * 6f) * (1f - t) * 10f;
-                rt.anchoredPosition = origin + new Vector2(x, 0f);
-                yield return null;
-            }
-            rt.anchoredPosition = origin;
-            _shakeRoutine = null;
-        }
     }
 }

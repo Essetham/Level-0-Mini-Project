@@ -135,14 +135,21 @@ COLOR_SPECS = {
     "brown": ("一只圆滚滚的泰迪熊与松果被涂成温暖棕色", ["#3388F5", "#8D5A34", "#38B856"], 1, "选棕色涂一涂 · brown"),
 }
 
-COUNT_MAP = {
-    "one": (1, "一颗金灿灿微笑的小星星轻轻弹跳闪烁"),
-    "two": (2, "一个鲜艳可爱的红气球轻轻飘动摇晃"),
-    "three": (3, "一个带草莓顶的奶油纸杯蛋糕开心轻轻弹跳"),
-    "four": (4, "一只可爱的小黄鸭开心拍动小翅膀"),
-    "five": (5, "一颗红彤彤可爱的草莓轻轻弹跳发光"),
-    "six": (6, "一只圆滚滚可爱的小蜜蜂扇动透明翅膀飞舞"),
-}
+def counter_card_art(word: str) -> dict:
+    from bake_counter_seedream import LAYOUT, slot_rects
+
+    slots = slot_rects(json.loads(LAYOUT.read_text(encoding="utf-8"))[word])
+    base = "Assets/Level0Assets/Art/Lesson/L0Texture/Counter"
+    return {
+        "mainImageAssetPath": f"{base}/{word}_board.png",
+        "counterItemImageAssetPath": f"{base}/{word}_item.png",
+        "counterSequenceImageAssetPath": f"{base}/{word}_count.png",
+        "counterSlotRects": slots,
+        "initialCount": 0,
+        "targetCount": len(slots),
+        "maxCount": len(slots),
+    }
+
 
 AUDIO_TEXT_OVERRIDES = {
     "cat": "Meow! Cat!",
@@ -270,31 +277,35 @@ OPTION_ITEM_PROMPTS = {
 }
 
 
-def build_2x2_prompt(default_prompt: str, scene_desc: str, is_sketch_first: bool = False) -> str:
+def build_2x2_prompt(default_prompt: str, scene_desc: str, is_colour_card: bool = False) -> str:
     grid_rule = (
         "严格2列×2行共4帧的动作序列图集（左上第1帧、右上第2帧、左下第3帧、右下第4帧）；"
         "每帧严格居中放置在各自的四分之一象限内，四周留出充足透明安全边距，严禁绘制任何十字分割线、边框、网格线、数字编号或任何文字字母；"
         "四帧角色外观比例一致、动作连贯递进。"
     )
-    if is_sketch_first:
-        grid_rule += "左上第1帧为简洁未上色的黑白线稿轮廓，右上第2帧至右下第4帧逐步涂满鲜明目标颜色并欢快闪亮。"
+    if is_colour_card:
+        grid_rule += "保持其他部位的原色，尤其是最后一帧要完整表现目标颜色、轮廓与彩色配饰。"
     return f"{default_prompt}\n画面主体：{scene_desc}\n{grid_rule}"
 
 
 def build_plan(rows, default_prompt: str):
+    from generate_parallel_word_cards import BRIEFS, parallel_fields
+
+    parallel_specs = json.loads(BRIEFS.read_text(encoding="utf-8"))
     image_tasks = {}  # image_id -> {"assetPath": ..., "sysPath": ..., "prompt": ..., "centerEachCell": bool}
     audio_tasks = {}  # word -> {"assetPath": ..., "sysPath": ..., "ttsText": ...}
     spec_items = []
 
-    def add_image(img_id: str, desc: str, sketch_first: bool = False, center_cells: bool = True) -> str:
+    def add_image(img_id: str, desc: str, colour_word=None, center_cells: bool = True) -> str:
         rel = f"Assets/Level0Assets/Art/Lesson/L0Texture/{img_id}.png"
         if img_id not in image_tasks:
             image_tasks[img_id] = {
                 "id": img_id,
                 "assetPath": rel,
                 "sysPath": str(PROJECT_ROOT / rel),
-                "prompt": build_2x2_prompt(default_prompt, desc, sketch_first),
+                "prompt": build_2x2_prompt(default_prompt, desc, bool(colour_word)),
                 "centerCells": center_cells,
+                "colourWord": colour_word,
             }
         return rel
 
@@ -400,7 +411,7 @@ def build_plan(rows, default_prompt: str):
             item["correctSwatchIndex"] = correct_idx
             item["promptLabel"] = p_label
             item["clearThreshold"] = 0.46
-            item["mainImageAssetPath"] = add_image(f"wc_{slug}", c_desc, True, True)
+            item["mainImageAssetPath"] = add_image(f"wc_{slug}", c_desc, word, True)
 
         elif op == "擦除互动·改变状态":
             item["controllerKind"] = "ScratchWipe"
@@ -412,11 +423,7 @@ def build_plan(rows, default_prompt: str):
 
         elif op == "点击增加/减少":
             item["controllerKind"] = "Counter"
-            target_n, c_desc = COUNT_MAP[word]
-            item["initialCount"] = 0
-            item["targetCount"] = target_n
-            item["maxCount"] = 6
-            item["mainImageAssetPath"] = add_image(f"wc_{slug}", c_desc, False, True)
+            item.update(counter_card_art(word))
 
         elif op == "动画·拖拽":
             item["controllerKind"] = "Drag"
@@ -491,12 +498,13 @@ def build_plan(rows, default_prompt: str):
         else:
             raise ValueError(f"Unsupported operationType: {op} for word {word}")
 
+        item.update(parallel_fields(word, parallel_specs))
         spec_items.append(item)
 
     return spec_items, image_tasks, audio_tasks
 
 
-def postprocess_2x2_sheet(raw_bytes: bytes, center_cells: bool, out_size: int = 1024) -> bytes:
+def postprocess_2x2_sheet(raw_bytes: bytes, center_cells: bool, out_size: int = 1024, colour_word=None) -> bytes:
     im = Image.open(io.BytesIO(raw_bytes)).convert("RGBA")
     w, h = im.size
     half_w, half_h = w // 2, h // 2
@@ -557,6 +565,11 @@ def postprocess_2x2_sheet(raw_bytes: bytes, center_cells: bool, out_size: int = 
             cell_frame.paste(cell_resized, (6, 6))
 
         canvas.paste(cell_frame, (tx, ty))
+
+    if colour_word:
+        from bake_selective_colour_covers import bake_colour_sheet
+
+        canvas = bake_colour_sheet(canvas, colour_word)
 
     buf = io.BytesIO()
     canvas.save(buf, format="PNG", optimize=True)
@@ -629,7 +642,8 @@ def generate_one_image(task: dict, cfg: dict) -> tuple[str, str]:
             if not raw_bytes:
                 raise RuntimeError("Empty image data in Seedream response")
 
-            final_png = postprocess_2x2_sheet(raw_bytes, task["centerCells"], out_size=1024)
+            final_png = postprocess_2x2_sheet(raw_bytes, task["centerCells"], out_size=1024,
+                                              colour_word=task.get("colourWord"))
             os.makedirs(os.path.dirname(out_path), exist_ok=True)
             tmp_path = out_path + ".tmp"
             with open(tmp_path, "wb") as f:
@@ -725,6 +739,15 @@ def main():
     cfg = load_seedream_config()
     rows = parse_xlsx_marked_words(Path(args.xlsx))
     spec_items, image_tasks, audio_tasks = build_plan(rows, cfg["defaultPrompt"])
+
+    if not args.plan_only and not args.audio_only:
+        missing_art = [
+            item[key] for item in spec_items if item["controllerKind"] == "Counter"
+            for key in ("mainImageAssetPath", "counterItemImageAssetPath", "counterSequenceImageAssetPath")
+            if not is_valid_png(PROJECT_ROOT / item[key])
+        ]
+        if missing_art:
+            parser.error("Missing baked counter sprites: " + ", ".join(missing_art))
 
     MANIFEST_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     TEXTURE_OUT_DIR.mkdir(parents=True, exist_ok=True)

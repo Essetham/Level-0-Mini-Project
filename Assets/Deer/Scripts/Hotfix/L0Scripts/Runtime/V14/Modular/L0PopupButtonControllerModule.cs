@@ -25,11 +25,13 @@ namespace L0Demo.V14
         public Color buttonNormalColor = new Color(0.29f, 0.69f, 0.43f, 1f);
         public Color buttonPressedColor = new Color(0.2f, 0.56f, 0.34f, 1f);
 
+
         private bool _isPressing;
         private bool _holdStarted;
         private bool _holdCompleted;
         private bool _toggledForward;
         private bool _passed;
+        private int _stepFrame;
         private float _pressElapsed;
         private L0ButtonHoldSurface _holdSurface;
 
@@ -44,6 +46,12 @@ namespace L0Demo.V14
         private void Awake()
         {
             EnsureHoldSurface();
+            _stepFrame = config != null ? config.tapStartFrame : 0;
+            ApplyInspectorToView();
+        }
+
+        private void OnEnable()
+        {
             ApplyInspectorToView();
         }
 
@@ -73,7 +81,11 @@ namespace L0Demo.V14
             if (settings is L0ButtonControllerSettings s)
             {
                 config = (L0ButtonControllerSettings)s.Clone();
-                if (Application.isPlaying) ApplyInspectorToView();
+                _stepFrame = config.tapStartFrame;
+                if (Application.isPlaying)
+                {
+                    ApplyInspectorToView();
+                }
             }
         }
 
@@ -90,6 +102,7 @@ namespace L0Demo.V14
             _toggledForward = false;
             _passed = false;
             StopTargetsAudio();
+            _stepFrame = config != null ? config.tapStartFrame : 0;
         }
 
         public void HandleButtonPointerDown()
@@ -100,7 +113,7 @@ namespace L0Demo.V14
             _holdCompleted = false;
             _pressElapsed = 0f;
             SetPressedVisual(true);
-            if (config.audioTiming == L0ButtonAudioTiming.OnPressDown)
+            if (!config.stepOneFramePerTap && config.audioTiming == L0ButtonAudioTiming.OnPressDown)
             {
                 SetTargetsTriggered(true);
                 TriggerTargetsAudio();
@@ -115,7 +128,24 @@ namespace L0Demo.V14
             _isPressing = false;
             SetPressedVisual(false);
 
-            if (!wasHoldStarted)
+            if (config.stepOneFramePerTap)
+            {
+                int endFrame = Mathf.Max(config.tapStartFrame, config.tapEndFrame);
+                if (_stepFrame < endFrame)
+                {
+                    SetTargetsTriggered(true);
+                    _stepFrame++;
+                    DriveTargetsFrameFloat(_stepFrame);
+                    if (_stepFrame >= endFrame)
+                    {
+                        if (config.audioTiming == L0ButtonAudioTiming.OnQuickTap)
+                            TriggerTargetsAudio();
+                        if (config.passTrigger == L0ButtonPassTrigger.OnQuickTap)
+                            MarkPassed();
+                    }
+                }
+            }
+            else if (!wasHoldStarted)
             {
                 SetTargetsTriggered(true);
                 if (config.toggleOnQuickTap)
@@ -164,7 +194,9 @@ namespace L0Demo.V14
 
         private void Update()
         {
-            if (!Application.isPlaying || !_isPressing) return;
+            if (!Application.isPlaying) return;
+            if (!_isPressing) return;
+            if (config.stepOneFramePerTap) return;
             _pressElapsed += Time.unscaledDeltaTime;
 
             if (!_holdStarted && _pressElapsed >= config.quickTapMaxSeconds)

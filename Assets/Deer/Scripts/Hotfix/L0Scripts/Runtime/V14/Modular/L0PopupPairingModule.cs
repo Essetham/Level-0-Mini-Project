@@ -60,7 +60,7 @@ namespace L0Demo.V14
         private Vector2?[] _baseLeft = new Vector2?[8];
         private Vector2?[] _baseRight = new Vector2?[8];
         private readonly List<GameObject> _lines = new List<GameObject>();
-        private readonly Dictionary<RectTransform, Coroutine> _shakeRoutines = new Dictionary<RectTransform, Coroutine>();
+        private readonly Dictionary<RectTransform, L0WrongFeedbackShake> _wrongShakes = new Dictionary<RectTransform, L0WrongFeedbackShake>();
 
         public override bool IsPassed => _allMatched;
         private int Count => Mathf.Min(config.sprites != null ? config.sprites.Length : 0, config.words != null ? config.words.Length : 0);
@@ -182,6 +182,7 @@ namespace L0Demo.V14
                 if (i < leftImages.Length && leftImages[i] != null)
                 {
                     leftImages[i].sprite = config.sprites[i];
+                    L0UIFeatherEffect.Apply(leftImages[i]);
                     leftImages[i].enabled = config.sprites[i] != null;
                     leftImages[i].preserveAspect = true;
                 }
@@ -337,6 +338,7 @@ namespace L0Demo.V14
 
         private void OnLeftClicked(int idx)
         {
+            StopShakes();
             if (!ConsumeClick(leftButtons != null && idx >= 0 && idx < leftButtons.Length ? leftButtons[idx] : null)) return;
             if (!Application.isPlaying || !ValidIndex(idx)) return;
             StartLeftSequence(idx);
@@ -368,6 +370,7 @@ namespace L0Demo.V14
 
         private void OnRightClicked(int idx)
         {
+            StopShakes();
             if (!ConsumeClick(rightButtons != null && idx >= 0 && idx < rightButtons.Length ? rightButtons[idx] : null)) return;
             if (!Application.isPlaying || !ValidIndex(idx) || IsMatchedRight(idx)) return;
             if (_selectedLeft >= 0)
@@ -474,6 +477,12 @@ namespace L0Demo.V14
             if (arr != null && idx < arr.Length && arr[idx] != null) arr[idx].color = color;
         }
 
+        private UnityEngine.UI.Graphic ButtonBg(bool left, int idx)
+        {
+            var arr = left ? leftBackgrounds : rightBackgrounds;
+            return arr != null && idx < arr.Length ? arr[idx] : null;
+        }
+
         private RectTransform ButtonRt(bool left, int idx)
         {
             var arr = left ? leftButtons : rightButtons;
@@ -510,32 +519,20 @@ namespace L0Demo.V14
         {
             var rt = ButtonRt(left, idx);
             if (rt == null) return;
-            rt.anchoredPosition = BasePos(left, idx);
-            rt.localScale = Vector3.one;
-            if (_shakeRoutines.TryGetValue(rt, out var running) && running != null) StopCoroutine(running);
-            _shakeRoutines[rt] = StartCoroutine(ShakeRoutine(left, idx, rt));
+            if (!_wrongShakes.TryGetValue(rt, out var shake))
+            {
+                shake = new L0WrongFeedbackShake();
+                _wrongShakes[rt] = shake;
+            }
+            var bg = ButtonBg(left, idx);
+            shake.Play(this, rt, bg, L0V14Spec.ValaWrongBg, 0.6f, 13f);
         }
 
-        private IEnumerator ShakeRoutine(bool left, int idx, RectTransform rt)
+        private void StopShakes()
         {
-            Vector2 bp = BasePos(left, idx);
-            SetBackground(left, idx, L0V14Spec.ValaWrongBg);
-            float elapsed = 0f;
-            const float duration = 0.6f;
-            while (elapsed < duration)
-            {
-                elapsed += Time.unscaledDeltaTime;
-                float t = Mathf.Clamp01(elapsed / duration);
-                float x = Mathf.Sin(t * Mathf.PI * 6f) * (1f - t) * 13f;
-                rt.anchoredPosition = bp + new Vector2(x, 0f);
-                yield return null;
-            }
-            rt.anchoredPosition = bp;
-            rt.localScale = Vector3.one;
-            bool matched = left ? IsMatchedLeft(idx) : IsMatchedRight(idx);
-            if (!matched) SetBackground(left, idx, Color.white);
-            _shakeRoutines.Remove(rt);
+            foreach (var kv in _wrongShakes) kv.Value.Stop();
         }
+
 
         private float RowCenterY(int row)
         {
@@ -624,11 +621,16 @@ namespace L0Demo.V14
             }
         }
 
+        private void OnDisable()
+        {
+            StopShakes();
+        }
+
         public override void ResetModule()
         {
             ClearClickCooldowns();
             StopAllCoroutines();
-            _shakeRoutines.Clear();
+            StopShakes();
             _selectedLeft = -1;
             _selectedRight = -1;
             _allMatched = false;

@@ -90,6 +90,7 @@ namespace L0Demo.V14
         {
             if (sequencePlayer != null)
             {
+                sequencePlayer.reverseFrames = config.reverseSequenceFrames;
                 sequencePlayer.ApplyConfig(config.sprite, config.useSpriteSheetAnimation, config.columns, config.rows, config.fps, config.customFrames, false);
                 if (sequenceViewRect == null) sequenceViewRect = sequencePlayer.transform as RectTransform;
             }
@@ -116,11 +117,20 @@ namespace L0Demo.V14
 
         public void PlayFrameRange(int startFrame, int endFrame, float durationSeconds, L0PopupControllerModuleBase source = null)
         {
+            PlayFrameRange(startFrame, endFrame, durationSeconds, source, false);
+        }
+
+        // skipAnchorInterpolation: frames advance but the final transform (position/scale) is kept
+        // as-is — used by scratch so the post-wipe replay cannot jump back toward the start anchor
+        public void PlayFrameRange(int startFrame, int endFrame, float durationSeconds, L0PopupControllerModuleBase source, bool skipAnchorInterpolation)
+        {
             ClaimControl(source);
             StopFrameRangeRoutine();
+            _suppressAnchorInterpolation = skipAnchorInterpolation;
             if (!Application.isPlaying)
             {
                 ApplyAnimationFrameFloat(endFrame);
+                _suppressAnchorInterpolation = false;
                 return;
             }
             _frameRangeRoutine = StartCoroutine(FrameRangeRoutine(startFrame, endFrame, durationSeconds));
@@ -198,8 +208,11 @@ namespace L0Demo.V14
             ApplyAnchorInterpolation(t);
         }
 
+        private bool _suppressAnchorInterpolation;
+
         private void ApplyAnchorInterpolation(float t)
         {
+            if (_suppressAnchorInterpolation) return;
             if (sequenceViewRect == null || startStateAnchor == null || endStateAnchor == null) return;
             Vector2 startPos = GetPositionInSequenceParent(startStateAnchor);
             Vector2 endPos = GetPositionInSequenceParent(endStateAnchor);
@@ -214,6 +227,7 @@ namespace L0Demo.V14
             {
                 ApplyAnimationFrameFloat(endFrame);
                 _frameRangeRoutine = null;
+                _suppressAnchorInterpolation = false;
                 yield break;
             }
 
@@ -227,10 +241,12 @@ namespace L0Demo.V14
             }
             ApplyAnimationFrameFloat(endFrame);
             _frameRangeRoutine = null;
+            _suppressAnchorInterpolation = false;
         }
 
         private void StopFrameRangeRoutine()
         {
+            _suppressAnchorInterpolation = false;
             if (_frameRangeRoutine == null) return;
             StopCoroutine(_frameRangeRoutine);
             _frameRangeRoutine = null;

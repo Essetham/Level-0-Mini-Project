@@ -1,0 +1,35 @@
+{
+  "sing": [
+    ["singer", "A grown woman in a plum stage dress singing into a microphone, with a warm spotlight. Ready with lips closed, begins singing, holds an open vowel, then relaxes. Same singer and stage throughout. Tiny musical notes only while singing."],
+    ["girl", "A young girl in sunny yellow overalls singing into a toy microphone in a cozy playroom. Ready with lips closed, begins singing, holds an open vowel, then relaxes. Same girl and room throughout. Tiny musical notes only while singing."]
+  ],
+  "play": [
+    ["child", "A child playing with a striped ball in a garden. Crouches with hands by ball, rolls it away, reaches to catch it, and grins with hands back on ball. Playful, not playing a sport. Same child and ball in all frames."],
+    ["puppy", "A floppy-eared puppy playing with its own red ball on a lawn. Play-bows toward ball, paws it forward, pounces toward it, then sits with it between its paws. Same puppy and ball in all frames."]
+  ],
+  "fly": [
+    ["plane", "A small red and cream propeller airplane flying above a grassy strip, side view facing right. Show four successive increasing altitudes above the same anchored grassy horizon. The aircraft is airborne in all four frames and never changes facing or shape."],
+    ["bird", "A blue songbird flying in the sky above a grassy horizon, side view facing right. Show four successive wingbeat positions and slightly increasing altitude. It is airborne in all frames, clearly a bird, with the same anchored horizon."]
+  ],
+  "ride": [
+    ["motorbike", "A young adult wearing a helmet riding a small mint motorbike, side view facing right. Seated rider grips handlebars, both wheels on the same flat path in each frame. Progress in speed with subtle body motion, spinning spokes and path marks; keep whole subject in view."],
+    ["horse", "A young rider with a riding helmet riding a gentle chestnut horse, side view facing right. Rider stays seated in the saddle and holds reins. Four poses of a slow trotting cycle on the same path, all hooves and rider visible."],
+    ["bicycle", "A child with a helmet riding a yellow bicycle, side view facing right. Four distinct pedal positions, rider seated, rotates legs, two round bicycle wheels always on the same flat path. Whole rider and bike visible."]
+  ],
+  "swim": [
+    ["person", "A child wearing goggles swimming freestyle across a blue pool, side view, facing right. Show one swim stroke across four poses: reach, pull through the water, recover above water, reach again. Anchor the waterline and lane. Child is horizontal in the water throughout."],
+    ["fish", "One orange fish swimming underwater, side view facing right. Show tail and fin strokes with a slight glide in four sequential poses. The same fish, waterline and anchored aquatic plants in all frames. Fish stays horizontal under water."]
+  ],
+  "roll": [
+    ["somersault", "A child doing ONE forward somersault on a pale green padded mat in side view facing right. Frame 1 crouching head tucked; frame 2 both hands on mat and curled back rounds forward; frame 3 rolls on rounded back with knees tucked; frame 4 sits upright at the right. Fixed mat and camera. One child per cell only."],
+    ["snowball", "A child pushing one big rolling snowball to the right on snowy ground in side view. Across four frames, child steps forward and ball rolls right. A visible leaf stuck to the ball moves around its surface to show rotation. Keep the horizon and camera fixed."]
+  ],
+  "jump": [
+    ["child", "A child jumping across a shallow blue puddle in side view. Top-left stands at left edge; top-right crouches to spring at that edge; bottom-left is clearly airborne over the puddle; bottom-right lands on the other bank. Same fixed puddle, scale and ground line."],
+    ["rabbit", "A white rabbit jumping over a short fallen branch in side view. Top-left sits on the left; top-right crouches low at left; bottom-left leaps visibly airborne above the branch; bottom-right lands on the right. Same fixed branch and ground line."]
+  ],
+  "open": [
+    ["door", "A mint green garden door in a warm cream masonry frame, front three-quarter view. The door frame and camera are absolutely fixed. Top-left completely shut, top-right roughly one third open, bottom-left two thirds open, bottom-right completely open; reveal a sunny garden through the doorway. Same door, hinges, and handle in every frame."],
+    ["chest", "A red toy chest with gold knob in front three-quarter view. The box base and camera are absolutely fixed. Top-left lid fully shut, top-right lid one third open, bottom-left two thirds open, bottom-right fully open with toys visible. All motion rotates the hinged lid only. Same chest in all frames."]
+  ]
+}

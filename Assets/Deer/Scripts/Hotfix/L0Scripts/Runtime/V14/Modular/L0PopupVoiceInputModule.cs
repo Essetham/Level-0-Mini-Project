@@ -44,6 +44,7 @@ namespace L0Demo.V14
         private bool _recording;
         private bool _evaluating;
         private Coroutine _pressRoutine;
+        private readonly L0WrongFeedbackShake _failShake = new L0WrongFeedbackShake();
         private Vector2? _basePos;
         private Color? _baseColor;
         private AudioClip _recordClip;
@@ -65,6 +66,7 @@ namespace L0Demo.V14
 
         private void OnDisable()
         {
+            _failShake.Stop();
             StopRecordingSafe();
         }
 
@@ -115,10 +117,11 @@ namespace L0Demo.V14
 
         private void TryStartRecording()
         {
+            _failShake.Stop();
             if (Microphone.devices == null || Microphone.devices.Length == 0)
             {
                 Debug.LogWarning("[L0VoiceInput] no microphone device found");
-                _pressRoutine = StartCoroutine(FailShakeRoutine());
+                _failShake.Play(this, MicRt, micButtonImage, new Color(1f, 0.55f, 0.55f), 0.6f, 8f);
                 return;
             }
             int seconds = Mathf.CeilToInt(Mathf.Max(0.5f, config.maxRecordSeconds));
@@ -127,7 +130,7 @@ namespace L0Demo.V14
             if (_recordClip == null)
             {
                 Debug.LogWarning("[L0VoiceInput] Microphone.Start failed");
-                _pressRoutine = StartCoroutine(FailShakeRoutine());
+                _failShake.Play(this, MicRt, micButtonImage, new Color(1f, 0.55f, 0.55f), 0.6f, 8f);
                 return;
             }
             _recording = true;
@@ -161,7 +164,7 @@ namespace L0Demo.V14
                 Debug.LogWarning("[L0VoiceInput] recording too short or empty (" + position + " samples)");
                 RestoreIdleVisuals();
                 _pressing = false;
-                _pressRoutine = StartCoroutine(FailShakeRoutine());
+                _failShake.Play(this, MicRt, micButtonImage, new Color(1f, 0.55f, 0.55f), 0.6f, 8f);
                 CleanupClip();
                 return;
             }
@@ -204,7 +207,7 @@ namespace L0Demo.V14
                 _pressing = false;
                 _pressRoutine = null;
                 RestoreIdleVisuals();
-                _pressRoutine = StartCoroutine(FailShakeRoutine());
+                _failShake.Play(this, MicRt, micButtonImage, new Color(1f, 0.55f, 0.55f), 0.6f, 8f);
             }
         }
 
@@ -265,24 +268,6 @@ namespace L0Demo.V14
             }
         }
 
-        private IEnumerator FailShakeRoutine()
-        {
-            var rt = MicRt;
-            Vector2 bp = BasePos();
-            if (micButtonImage != null) micButtonImage.color = new Color(1f, 0.55f, 0.55f);
-            float elapsed = 0f;
-            while (elapsed < 0.6f)
-            {
-                elapsed += Time.unscaledDeltaTime;
-                float damping = 1f - elapsed / 0.6f;
-                float offset = Mathf.Sin(elapsed * 30f) * 8f * damping;
-                if (rt != null) rt.anchoredPosition = bp + new Vector2(offset, 0f);
-                yield return null;
-            }
-            if (rt != null) rt.anchoredPosition = bp;
-            if (micButtonImage != null) micButtonImage.color = BaseColor();
-            _pressRoutine = null;
-        }
 
         private IEnumerator PassVisualRoutine()
         {
@@ -346,6 +331,7 @@ namespace L0Demo.V14
 
         public override void ResetModule()
         {
+            _failShake.Stop();
             ClearClickCooldowns();
             _passed = false;
             _pressing = false;
