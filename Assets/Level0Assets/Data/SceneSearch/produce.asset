@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: produce
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 544d8aa079d0d324f86e03670d8dd971, type: 3}
+  maskAtlas: {fileID: 2800000, guid: ececf1e538b75164d9c79511ed8741ef, type: 3}
+  targets:
+  - answer: 162
+    label: apple
+    labelZh: "\u82F9\u679C"
+    center: {x: 0.154, y: 0.605}
+    boundsSize: {x: 0.2948, y: 0.2478}
+  - answer: 163
+    label: banana
+    labelZh: "\u9999\u8549"
+    center: {x: 0.387, y: 0.636}
+    boundsSize: {x: 0.2631, y: 0.3045}
+  - answer: 164
+    label: orange
+    labelZh: "\u6A59\u5B50"
+    center: {x: 0.623, y: 0.645}
+    boundsSize: {x: 0.2724, y: 0.3104}
+  - answer: 170
+    label: pear
+    labelZh: "\u68A8"
+    center: {x: 0.866, y: 0.618}
+    boundsSize: {x: 0.2369, y: 0.2507}
+  - answer: 171
+    label: grape
+    labelZh: "\u8461\u8404"
+    center: {x: 0.146, y: 0.283}
+    boundsSize: {x: 0.3097, y: 0.3433}
+  - answer: 177
+    label: tomato
+    labelZh: "\u897F\u7EA2\u67FF"
+    center: {x: 0.467, y: 0.277}
+    boundsSize: {x: 0.3358, y: 0.3313}
+  - answer: 178
+    label: onion
+    labelZh: "\u6D0B\u8471"
+    center: {x: 0.809, y: 0.257}
+    boundsSize: {x: 0.3825, y: 0.406}

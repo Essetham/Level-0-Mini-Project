@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: face
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: fd942bbf7de1a3649a2e2da346944c2c, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 4b8c4bc9cc8b9004daff5d766b5c296e, type: 3}
+  targets:
+  - answer: 147
+    label: eye
+    labelZh: "\u773C\u775B"
+    center: {x: 0.363, y: 0.63}
+    boundsSize: {x: 0.097, y: 0.1582}
+  - answer: 148
+    label: ear
+    labelZh: "\u8033\u6735"
+    center: {x: 0.846, y: 0.423}
+    boundsSize: {x: 0.1362, y: 0.2657}
+  - answer: 149
+    label: nose
+    labelZh: "\u9F3B\u5B50"
+    center: {x: 0.452, y: 0.513}
+    boundsSize: {x: 0.097, y: 0.1045}
+  - answer: 150
+    label: mouth
+    labelZh: "\u5634\u5DF4"
+    center: {x: 0.47, y: 0.281}
+    boundsSize: {x: 0.1903, y: 0.1582}
+  - answer: 154
+    label: face
+    labelZh: "\u8138"
+    center: {x: 0.672, y: 0.368}
+    boundsSize: {x: 0.5075, y: 0.6328}
+  - answer: 155
+    label: hair
+    labelZh: "\u5934\u53D1"
+    center: {x: 0.462, y: 0.898}
+    boundsSize: {x: 0.5672, y: 0.2687}
+  - answer: 156
+    label: teeth
+    labelZh: "\u7259\u9F7F"
+    center: {x: 0.479, y: 0.378}
+    boundsSize: {x: 0.1586, y: 0.0507}

@@ -1,0 +1,277 @@
+{
+  "scenes": [
+    {
+      "id": "countryside",
+      "title": "Countryside",
+      "defaultAnswer": "Tree",
+      "targets": [
+        {"answer": "Sun", "label": "sun", "x": 0.224, "y": 0.837, "width": 0.0672, "height": 0.1104, "zh": "太阳"},
+        {"answer": "Tree", "label": "tree", "x": 0.715, "y": 0.681, "width": 0.2724, "height": 0.4388, "zh": "树"},
+        {"answer": "Flower", "label": "flower", "x": 0.186, "y": 0.349, "width": 0.2351, "height": 0.3403, "zh": "花"},
+        {"answer": "Grass", "label": "grass", "x": 0.72, "y": 0.235, "width": 0.2612, "height": 0.2597, "zh": "草"}
+      ]
+    },
+    {
+      "id": "city",
+      "title": "Coastal City",
+      "defaultAnswer": "Zoo",
+      "targets": [
+        {"answer": "Park", "label": "park", "x": 0.374, "y": 0.519, "width": 0.2071, "height": 0.2328, "zh": "公园"},
+        {"answer": "Beach", "label": "beach", "x": 0.802, "y": 0.399, "width": 0.2892, "height": 0.3075, "zh": "海滩"},
+        {"answer": "Zoo", "label": "zoo", "x": 0.525, "y": 0.656, "width": 0.125, "height": 0.2209, "zh": "动物园"},
+        {"answer": "Shop", "label": "shop", "x": 0.2, "y": 0.493, "width": 0.2593, "height": 0.5821, "zh": "超市"}
+      ]
+    },
+    {
+      "id": "playground",
+      "title": "Playground",
+      "defaultAnswer": "Football",
+      "targets": [
+        {"answer": "Football", "label": "football", "x": 0.13, "y": 0.423, "width": 0.0522, "height": 0.0955, "zh": "足球"},
+        {"answer": "Basketball", "label": "basketball", "x": 0.818, "y": 0.331, "width": 0.1082, "height": 0.1642, "zh": "篮球"},
+        {"answer": "Balloon", "label": "balloon", "x": 0.44, "y": 0.749, "width": 0.1362, "height": 0.2716, "zh": "气球"}
+      ]
+    },
+    {
+      "id": "beach",
+      "title": "Beach",
+      "defaultAnswer": "Shell",
+      "targets": [
+        {"answer": "Sand", "label": "sand", "x": 0.287, "y": 0.366, "width": 0.459, "height": 0.3134, "zh": "沙子"},
+        {"answer": "Sea", "label": "sea", "x": 0.719, "y": 0.638, "width": 0.5597, "height": 0.3463, "zh": "大海"},
+        {"answer": "Shell", "label": "shell", "x": 0.746, "y": 0.184, "width": 0.1381, "height": 0.1761, "zh": "贝壳"}
+      ]
+    },
+    {
+      "id": "living_room",
+      "title": "Living Room",
+      "defaultAnswer": "Box",
+      "targets": [
+        {"answer": "Box", "label": "box", "x": 0.167, "y": 0.292, "width": 0.2052, "height": 0.2537, "zh": "盒子"},
+        {"answer": "Wall", "label": "wall", "x": 0.694, "y": 0.786, "width": 0.3862, "height": 0.4507, "zh": "墙"},
+        {"answer": "Floor", "label": "floor", "x": 0.477, "y": 0.169, "width": 0.3414, "height": 0.2358, "zh": "地板"},
+        {"answer": "Table", "label": "table", "x": 0.758, "y": 0.49, "width": 0.403, "height": 0.3194, "zh": "桌子"}
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Neighborhood Fair",
+      "defaultAnswer": "Boy",
+      "targets": [
+        {"answer": "Boy", "label": "boy", "x": 0.228, "y": 0.317, "width": 0.2575, "height": 0.3493, "zh": "男孩"},
+        {"answer": "Girl", "label": "girl", "x": 0.701, "y": 0.316, "width": 0.1586, "height": 0.4119, "zh": "女孩"},
+        {"answer": "Friend", "label": "friend", "x": 0.498, "y": 0.519, "width": 0.2052, "height": 0.3075, "zh": "朋友"},
+        {"answer": "Teacher", "label": "teacher", "x": 0.153, "y": 0.604, "width": 0.1903, "height": 0.3552, "zh": "老师"},
+        {"answer": "Doctor", "label": "doctor", "x": 0.854, "y": 0.565, "width": 0.1604, "height": 0.6597, "zh": "医生"}
+      ]
+    },
+    {
+      "id": "body",
+      "title": "Move Your Body",
+      "defaultAnswer": "Hand",
+      "targets": [
+        {"answer": "Hand", "label": "hand", "x": 0.267, "y": 0.761, "width": 0.0392, "height": 0.0627, "zh": "手"},
+        {"answer": "Head", "label": "head", "x": 0.405, "y": 0.705, "width": 0.1157, "height": 0.1582, "zh": "头"},
+        {"answer": "Arm", "label": "arm", "x": 0.485, "y": 0.607, "width": 0.1082, "height": 0.0955, "zh": "手臂"},
+        {"answer": "Leg", "label": "leg", "x": 0.318, "y": 0.404, "width": 0.084, "height": 0.1821, "zh": "腿"},
+        {"answer": "Foot", "label": "foot", "x": 0.434, "y": 0.216, "width": 0.0541, "height": 0.0925, "zh": "脚"}
+      ]
+    },
+    {
+      "id": "face",
+      "title": "Look at a Face",
+      "defaultAnswer": "Nose",
+      "targets": [
+        {"answer": "Eye", "label": "eye", "x": 0.363, "y": 0.63, "width": 0.097, "height": 0.1582, "zh": "眼睛"},
+        {"answer": "Ear", "label": "ear", "x": 0.846, "y": 0.423, "width": 0.1362, "height": 0.2657, "zh": "耳朵"},
+        {"answer": "Nose", "label": "nose", "x": 0.452, "y": 0.513, "width": 0.097, "height": 0.1045, "zh": "鼻子"},
+        {"answer": "Mouth", "label": "mouth", "x": 0.47, "y": 0.281, "width": 0.1903, "height": 0.1582, "zh": "嘴巴"},
+        {"answer": "Face", "label": "face", "x": 0.672, "y": 0.368, "width": 0.5075, "height": 0.6328, "zh": "脸"},
+        {"answer": "Hair", "label": "hair", "x": 0.462, "y": 0.898, "width": 0.5672, "height": 0.2687, "zh": "头发"},
+        {"answer": "Teeth", "label": "teeth", "x": 0.479, "y": 0.378, "width": 0.1586, "height": 0.0507, "zh": "牙齿"}
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "On the Move",
+      "defaultAnswer": "Train",
+      "targets": [
+        {"answer": "Car", "label": "car", "x": 0.13, "y": 0.603, "width": 0.0496, "height": 0.0714, "zh": "小汽车"},
+        {"answer": "Bus", "label": "bus", "x": 0.669, "y": 0.493, "width": 0.2812, "height": 0.2817, "zh": "公共汽车"},
+        {"answer": "Bike", "label": "bike", "x": 0.75, "y": 0.16, "width": 0.1452, "height": 0.2222, "zh": "自行车"},
+        {"answer": "Boat", "label": "boat", "x": 0.183, "y": 0.402, "width": 0.0882, "height": 0.1429, "zh": "小船"},
+        {"answer": "Train", "label": "train", "x": 0.597, "y": 0.726, "width": 0.1746, "height": 0.0794, "zh": "火车"}
+      ]
+    },
+    {
+      "id": "produce",
+      "title": "Fruit and Vegetables",
+      "defaultAnswer": "Apple",
+      "targets": [
+        {"answer": "Apple", "label": "apple", "x": 0.154, "y": 0.605, "width": 0.2948, "height": 0.2478, "zh": "苹果"},
+        {"answer": "Banana", "label": "banana", "x": 0.387, "y": 0.636, "width": 0.2631, "height": 0.3045, "zh": "香蕉"},
+        {"answer": "Orange", "label": "orange", "x": 0.623, "y": 0.645, "width": 0.2724, "height": 0.3104, "zh": "橙子"},
+        {"answer": "Pear", "label": "pear", "x": 0.866, "y": 0.618, "width": 0.2369, "height": 0.2507, "zh": "梨"},
+        {"answer": "Grape", "label": "grape", "x": 0.146, "y": 0.283, "width": 0.3097, "height": 0.3433, "zh": "葡萄"},
+        {"answer": "Tomato", "label": "tomato", "x": 0.467, "y": 0.277, "width": 0.3358, "height": 0.3313, "zh": "西红柿"},
+        {"answer": "Onion", "label": "onion", "x": 0.809, "y": 0.257, "width": 0.3825, "height": 0.406, "zh": "洋葱"}
+      ]
+    },
+    {
+      "id": "meal",
+      "title": "Kitchen Prep",
+      "defaultAnswer": "Rice",
+      "targets": [
+        {"answer": "Bread", "label": "bread", "x": 0.165, "y": 0.326, "width": 0.2631, "height": 0.2299, "zh": "面包"},
+        {"answer": "Rice", "label": "rice", "x": 0.408, "y": 0.359, "width": 0.1847, "height": 0.209, "zh": "米饭"},
+        {"answer": "Egg", "label": "egg", "x": 0.67, "y": 0.249, "width": 0.0802, "height": 0.0866, "zh": "鸡蛋"},
+        {"answer": "Meat", "label": "meat", "x": 0.849, "y": 0.297, "width": 0.166, "height": 0.1104, "zh": "肉"}
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Dessert Counter",
+      "defaultAnswer": "Cake",
+      "targets": [
+        {"answer": "Cake", "label": "cake", "x": 0.256, "y": 0.71, "width": 0.2015, "height": 0.3224, "zh": "蛋糕"},
+        {"answer": "Cookie", "label": "cookie", "x": 0.466, "y": 0.621, "width": 0.1847, "height": 0.197, "zh": "饼干"},
+        {"answer": "Chocolate", "label": "chocolate", "x": 0.683, "y": 0.698, "width": 0.194, "height": 0.3582, "zh": "巧克力"},
+        {"answer": "Pie", "label": "pie", "x": 0.233, "y": 0.308, "width": 0.319, "height": 0.2478, "zh": "馅饼"},
+        {"answer": "Candy", "label": "candy", "x": 0.553, "y": 0.347, "width": 0.1716, "height": 0.1522, "zh": "糖果"},
+        {"answer": "IceCream", "label": "ice cream", "x": 0.82, "y": 0.536, "width": 0.1511, "height": 0.4687, "zh": "冰淇淋"}
+      ]
+    },
+    {
+      "id": "desk",
+      "title": "School Desk",
+      "defaultAnswer": "Pencil",
+      "targets": [
+        {"answer": "Desk", "label": "desk", "x": 0.257, "y": 0.372, "width": 0.8265, "height": 0.8149, "zh": "课桌"},
+        {"answer": "Paper", "label": "paper", "x": 0.323, "y": 0.6, "width": 0.2705, "height": 0.1701, "zh": "纸"},
+        {"answer": "Pencil", "label": "pencil", "x": 0.482, "y": 0.544, "width": 0.1287, "height": 0.1045, "zh": "铅笔"},
+        {"answer": "Rubber", "label": "rubber", "x": 0.725, "y": 0.572, "width": 0.0746, "height": 0.0776, "zh": "橡皮"},
+        {"answer": "Photo", "label": "photo", "x": 0.401, "y": 0.769, "width": 0.0989, "height": 0.1821, "zh": "照片"},
+        {"answer": "Card", "label": "card", "x": 0.687, "y": 0.725, "width": 0.1343, "height": 0.2269, "zh": "卡片"},
+        {"answer": "Pen", "label": "pen", "x": 0.589, "y": 0.625, "width": 0.1325, "height": 0.0746, "zh": "钢笔"},
+        {"answer": "Bag", "label": "bag", "x": 0.856, "y": 0.238, "width": 0.1866, "height": 0.4388, "zh": "包"}
+      ]
+    },
+    {
+      "id": "sky",
+      "title": "Night Sky",
+      "defaultAnswer": "Moon",
+      "targets": [
+        {"answer": "Sky", "label": "sky", "x": 0.444, "y": 0.487, "width": 0.916, "height": 0.6806, "zh": "天空"},
+        {"answer": "Moon", "label": "moon", "x": 0.19, "y": 0.774, "width": 0.1045, "height": 0.1701, "zh": "月亮"},
+        {"answer": "Star", "label": "star", "x": 0.735, "y": 0.699, "width": 0.1549, "height": 0.2358, "zh": "星星"}
+      ]
+    },
+    {
+      "id": "toy_room",
+      "title": "Toy Room",
+      "defaultAnswer": "Robot",
+      "targets": [
+        {"answer": "Toy", "label": "toy", "x": 0.151, "y": 0.668, "width": 0.1026, "height": 0.2239, "zh": "玩具"},
+        {"answer": "Ball", "label": "ball", "x": 0.266, "y": 0.216, "width": 0.1287, "height": 0.197, "zh": "球"},
+        {"answer": "Doll", "label": "doll", "x": 0.592, "y": 0.555, "width": 0.1511, "height": 0.2955, "zh": "玩偶"},
+        {"answer": "Kite", "label": "kite", "x": 0.684, "y": 0.8, "width": 0.1679, "height": 0.2567, "zh": "风筝"},
+        {"answer": "Robot", "label": "robot", "x": 0.751, "y": 0.347, "width": 0.1735, "height": 0.4299, "zh": "机器人"}
+      ]
+    },
+    {
+      "id": "bedroom",
+      "title": "Bedroom",
+      "defaultAnswer": "Bed",
+      "targets": [
+        {"answer": "Bed", "label": "bed", "x": 0.22, "y": 0.336, "width": 0.694, "height": 0.7343, "zh": "床"},
+        {"answer": "Pillow", "label": "pillow", "x": 0.237, "y": 0.51, "width": 0.2519, "height": 0.2448, "zh": "枕头"},
+        {"answer": "Blanket", "label": "blanket", "x": 0.514, "y": 0.275, "width": 0.375, "height": 0.4448, "zh": "毯子"},
+        {"answer": "Chair", "label": "chair", "x": 0.856, "y": 0.392, "width": 0.181, "height": 0.3791, "zh": "椅子"},
+        {"answer": "Lamp", "label": "lamp", "x": 0.026, "y": 0.487, "width": 0.0522, "height": 0.2388, "zh": "台灯"},
+        {"answer": "Clock", "label": "clock", "x": 0.664, "y": 0.87, "width": 0.1101, "height": 0.1791, "zh": "钟"}
+      ]
+    },
+    {
+      "id": "bathroom",
+      "title": "Bathroom",
+      "defaultAnswer": "Toothbrush",
+      "targets": [
+        {"answer": "Bathroom", "label": "bathroom", "x": 0.377, "y": 0.666, "width": 0.2687, "height": 0.7552, "zh": "浴室"},
+        {"answer": "Soap", "label": "soap", "x": 0.733, "y": 0.359, "width": 0.1063, "height": 0.0955, "zh": "肥皂"},
+        {"answer": "Towel", "label": "towel", "x": 0.925, "y": 0.49, "width": 0.1511, "height": 0.7373, "zh": "毛巾"},
+        {"answer": "Bucket", "label": "bucket", "x": 0.211, "y": 0.279, "width": 0.1063, "height": 0.1701, "zh": "桶"},
+        {"answer": "Shampoo", "label": "shampoo", "x": 0.097, "y": 0.544, "width": 0.0485, "height": 0.1791, "zh": "洗发水"},
+        {"answer": "Toothbrush", "label": "toothbrush", "x": 0.593, "y": 0.54, "width": 0.0336, "height": 0.0985, "zh": "牙刷"}
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks Table",
+      "defaultAnswer": "Milk",
+      "targets": [
+        {"answer": "Milk", "label": "milk", "x": 0.288, "y": 0.313, "width": 0.1418, "height": 0.3522, "zh": "牛奶"},
+        {"answer": "Water", "label": "water", "x": 0.49, "y": 0.445, "width": 0.2444, "height": 0.5433, "zh": "水"},
+        {"answer": "Juice", "label": "juice", "x": 0.741, "y": 0.455, "width": 0.1362, "height": 0.2328, "zh": "果汁"}
+      ]
+    },
+    {
+      "id": "clothes",
+      "title": "Dressing Room",
+      "defaultAnswer": "Hat",
+      "targets": [
+        {"answer": "Shoe", "label": "shoe", "x": 0.27, "y": 0.087, "width": 0.1381, "height": 0.1313, "zh": "鞋子"},
+        {"answer": "Shirt", "label": "shirt", "x": 0.384, "y": 0.572, "width": 0.1231, "height": 0.3343, "zh": "衬衫"},
+        {"answer": "Hat", "label": "hat", "x": 0.628, "y": 0.847, "width": 0.1754, "height": 0.1104, "zh": "帽子"},
+        {"answer": "Coat", "label": "coat", "x": 0.741, "y": 0.552, "width": 0.194, "height": 0.397, "zh": "外套"},
+        {"answer": "Sock", "label": "sock", "x": 0.763, "y": 0.253, "width": 0.1119, "height": 0.1104, "zh": "袜子"},
+        {"answer": "Dress", "label": "dress", "x": 0.487, "y": 0.511, "width": 0.1418, "height": 0.3791, "zh": "连衣裙"},
+        {"answer": "TShirt", "label": "T-shirt", "x": 0.631, "y": 0.624, "width": 0.1474, "height": 0.2448, "zh": "T恤衫"},
+        {"answer": "Trousers", "label": "trousers", "x": 0.575, "y": 0.292, "width": 0.125, "height": 0.2985, "zh": "裤子（美式用法）"}
+      ]
+    },
+    {
+      "id": "farm_animals",
+      "title": "Farm Animals",
+      "defaultAnswer": "Sheep",
+      "targets": [
+        {"answer": "Cow", "label": "cow", "x": 0.26, "y": 0.61, "width": 0.2705, "height": 0.2806, "zh": "奶牛"},
+        {"answer": "Pig", "label": "pig", "x": 0.13, "y": 0.372, "width": 0.1978, "height": 0.191, "zh": "猪"},
+        {"answer": "Sheep", "label": "sheep", "x": 0.411, "y": 0.294, "width": 0.194, "height": 0.2925, "zh": "绵羊"},
+        {"answer": "Horse", "label": "horse", "x": 0.596, "y": 0.657, "width": 0.1698, "height": 0.2716, "zh": "马"},
+        {"answer": "Chicken", "label": "chicken", "x": 0.65, "y": 0.246, "width": 0.1231, "height": 0.209, "zh": "鸡；鸡肉（食材）"},
+        {"answer": "Rabbit", "label": "rabbit", "x": 0.853, "y": 0.222, "width": 0.1175, "height": 0.2299, "zh": "兔子"},
+        {"answer": "Duck", "label": "duck", "x": 0.854, "y": 0.463, "width": 0.0877, "height": 0.1463, "zh": "鸭子"}
+      ]
+    },
+    {
+      "id": "wild_animals",
+      "title": "Wildlife Storybook",
+      "defaultAnswer": "Giraffe",
+      "targets": [
+        {"answer": "Bear", "label": "bear", "x": 0.336, "y": 0.503, "width": 0.2015, "height": 0.2448, "zh": "熊"},
+        {"answer": "Tiger", "label": "tiger", "x": 0.167, "y": 0.255, "width": 0.2332, "height": 0.2239, "zh": "老虎"},
+        {"answer": "Monkey", "label": "monkey", "x": 0.779, "y": 0.782, "width": 0.1026, "height": 0.209, "zh": "猴子"},
+        {"answer": "Elephant", "label": "elephant", "x": 0.19, "y": 0.671, "width": 0.1511, "height": 0.1672, "zh": "大象"},
+        {"answer": "Giraffe", "label": "giraffe", "x": 0.584, "y": 0.716, "width": 0.125, "height": 0.3194, "zh": "长颈鹿"},
+        {"answer": "Hippo", "label": "hippo", "x": 0.807, "y": 0.373, "width": 0.2425, "height": 0.2507, "zh": "河马"},
+        {"answer": "Snake", "label": "snake", "x": 0.536, "y": 0.162, "width": 0.1698, "height": 0.1731, "zh": "蛇"},
+        {"answer": "Lizard", "label": "lizard", "x": 0.847, "y": 0.153, "width": 0.1287, "height": 0.1642, "zh": "蜥蜴"},
+        {"answer": "Monster", "label": "monster", "x": 0.64, "y": 0.526, "width": 0.0522, "height": 0.0776, "zh": "怪物"}
+      ]
+    },
+    {
+      "id": "pond_animals",
+      "title": "Garden Pond",
+      "defaultAnswer": "Frog",
+      "targets": [
+        {"answer": "Cat", "label": "cat", "x": 0.148, "y": 0.479, "width": 0.1157, "height": 0.2179, "zh": "猫"},
+        {"answer": "Bird", "label": "bird", "x": 0.155, "y": 0.877, "width": 0.1213, "height": 0.1164, "zh": "鸟"},
+        {"answer": "Dog", "label": "dog", "x": 0.875, "y": 0.692, "width": 0.1679, "height": 0.1672, "zh": "狗"},
+        {"answer": "Fish", "label": "fish", "x": 0.767, "y": 0.382, "width": 0.1343, "height": 0.1045, "zh": "鱼；鱼肉（食材）"},
+        {"answer": "Frog", "label": "frog", "x": 0.599, "y": 0.477, "width": 0.0728, "height": 0.1045, "zh": "青蛙"},
+        {"answer": "Mouse", "label": "mouse", "x": 0.208, "y": 0.267, "width": 0.1007, "height": 0.1493, "zh": "老鼠"},
+        {"answer": "Mice", "label": "mice", "x": 0.831, "y": 0.121, "width": 0.2836, "height": 0.2269, "zh": "老鼠（复数）"}
+      ]
+    }
+  ]
+}

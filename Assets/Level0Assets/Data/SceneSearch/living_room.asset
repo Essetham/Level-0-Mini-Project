@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: living_room
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: f75fc60244dbec74b8b4f22eaa522b76, type: 3}
+  maskAtlas: {fileID: 2800000, guid: b40f8a2f0efe4144583430272f885a69, type: 3}
+  targets:
+  - answer: 136
+    label: box
+    labelZh: "\u76D2\u5B50"
+    center: {x: 0.167, y: 0.292}
+    boundsSize: {x: 0.2052, y: 0.2537}
+  - answer: 137
+    label: wall
+    labelZh: "\u5899"
+    center: {x: 0.694, y: 0.786}
+    boundsSize: {x: 0.3862, y: 0.4507}
+  - answer: 138
+    label: floor
+    labelZh: "\u5730\u677F"
+    center: {x: 0.477, y: 0.169}
+    boundsSize: {x: 0.3414, y: 0.2358}
+  - answer: 139
+    label: table
+    labelZh: "\u684C\u5B50"
+    center: {x: 0.758, y: 0.49}
+    boundsSize: {x: 0.403, y: 0.3194}

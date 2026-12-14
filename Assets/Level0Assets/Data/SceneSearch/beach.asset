@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: beach
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 959011d35b3875d448c27214d6fdd35f, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 1626578e5a8e7eb41a209c07d1d30213, type: 3}
+  targets:
+  - answer: 129
+    label: sand
+    labelZh: "\u6C99\u5B50"
+    center: {x: 0.287, y: 0.366}
+    boundsSize: {x: 0.459, y: 0.3134}
+  - answer: 130
+    label: sea
+    labelZh: "\u5927\u6D77"
+    center: {x: 0.719, y: 0.638}
+    boundsSize: {x: 0.5597, y: 0.3463}
+  - answer: 131
+    label: shell
+    labelZh: "\u8D1D\u58F3"
+    center: {x: 0.746, y: 0.184}
+    boundsSize: {x: 0.1381, y: 0.1761}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: clothes
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 151bc019f3479bb41b6c14d820b2e34f, type: 3}
+  maskAtlas: {fileID: 2800000, guid: d7418b353a5ba7f4786433e5ee169776, type: 3}
+  targets:
+  - answer: 2
+    label: shoe
+    labelZh: "\u978B\u5B50"
+    center: {x: 0.27, y: 0.087}
+    boundsSize: {x: 0.1381, y: 0.1313}
+  - answer: 3
+    label: shirt
+    labelZh: "\u886C\u886B"
+    center: {x: 0.384, y: 0.572}
+    boundsSize: {x: 0.1231, y: 0.3343}
+  - answer: 4
+    label: hat
+    labelZh: "\u5E3D\u5B50"
+    center: {x: 0.628, y: 0.847}
+    boundsSize: {x: 0.1754, y: 0.1104}
+  - answer: 5
+    label: coat
+    labelZh: "\u5916\u5957"
+    center: {x: 0.741, y: 0.552}
+    boundsSize: {x: 0.194, y: 0.397}
+  - answer: 6
+    label: sock
+    labelZh: "\u889C\u5B50"
+    center: {x: 0.763, y: 0.253}
+    boundsSize: {x: 0.1119, y: 0.1104}
+  - answer: 7
+    label: dress
+    labelZh: "\u8FDE\u8863\u88D9"
+    center: {x: 0.487, y: 0.511}
+    boundsSize: {x: 0.1418, y: 0.3791}
+  - answer: 8
+    label: T-shirt
+    labelZh: "T\u6064\u886B"
+    center: {x: 0.631, y: 0.624}
+    boundsSize: {x: 0.1474, y: 0.2448}
+  - answer: 9
+    label: trousers
+    labelZh: "\u88E4\u5B50\uFF08\u7F8E\u5F0F\u7528\u6CD5\uFF09"
+    center: {x: 0.575, y: 0.292}
+    boundsSize: {x: 0.125, y: 0.2985}

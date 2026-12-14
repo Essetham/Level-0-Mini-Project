@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: bedroom
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: d08c13544558736408a170bcddbc3376, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 179980f8375952f459f98ca8f82c3975, type: 3}
+  targets:
+  - answer: 195
+    label: bed
+    labelZh: "\u5E8A"
+    center: {x: 0.22, y: 0.336}
+    boundsSize: {x: 0.694, y: 0.7343}
+  - answer: 196
+    label: pillow
+    labelZh: "\u6795\u5934"
+    center: {x: 0.237, y: 0.51}
+    boundsSize: {x: 0.2519, y: 0.2448}
+  - answer: 197
+    label: blanket
+    labelZh: "\u6BEF\u5B50"
+    center: {x: 0.514, y: 0.275}
+    boundsSize: {x: 0.375, y: 0.4448}
+  - answer: 198
+    label: chair
+    labelZh: "\u6905\u5B50"
+    center: {x: 0.856, y: 0.392}
+    boundsSize: {x: 0.181, y: 0.3791}
+  - answer: 199
+    label: lamp
+    labelZh: "\u53F0\u706F"
+    center: {x: 0.026, y: 0.487}
+    boundsSize: {x: 0.0522, y: 0.2388}
+  - answer: 200
+    label: clock
+    labelZh: "\u949F"
+    center: {x: 0.664, y: 0.87}
+    boundsSize: {x: 0.1101, y: 0.1791}

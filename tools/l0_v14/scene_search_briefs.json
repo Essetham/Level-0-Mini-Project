@@ -1,0 +1,134 @@
+[
+  {
+    "id": "countryside",
+    "title": "Countryside",
+    "setting": "Eye-level view in a quiet wild meadow with gently rolling hills, one dirt path and distant mountains. Clear open composition with a high horizon, coherent lighting and generous space.",
+    "targets": {"sun": "a round yellow sun in the upper left", "tree": "a single large leafy tree on the right hillside", "flower": "one conspicuous cluster of tall pink wildflowers beside the path in the lower left", "grass": "a distinctive bright tuft of tall green grass on the lower right in an otherwise bare patch"}
+  },
+  {
+    "id": "city",
+    "title": "Coastal City",
+    "setting": "One cohesive seaside town, seen from the top of a gently sloped pedestrian street at eye level. Pathways connect all four destinations in the same continuous view.",
+    "targets": {"park": "a public park with a circular fountain and benches on the left", "beach": "a sandy beach with one striped umbrella in the right distance prominently visible past the street", "zoo": "a zoo entrance with animal paw icon and a giraffe visible behind its fence in the center distance", "shop": "a grocery shop with striped awning, fruit crates and glass door in the left foreground"}
+  },
+  {
+    "id": "playground",
+    "title": "Playground",
+    "setting": "Eye-level view across a cheerful outdoor school playground, with athletic court and one low slide in the background.",
+    "targets": {"football": "one black-and-white soccer ball by the left goal", "basketball": "one orange basketball on the right side below a hoop", "balloon": "one large red balloon tied to the center bench"}
+  },
+  {
+    "id": "beach",
+    "title": "Beach",
+    "setting": "Eye-level view of a tranquil sunny beach from just above the shore; a clear diagonal coastline separates land and ocean.",
+    "targets": {"sand": "a prominent clean golden sand mound with a little shovel in the left foreground", "sea": "a broad turquoise sea with a clearly visible white wave in the right middle ground", "shell": "one large distinct pink scallop shell in the right foreground away from the surf"}
+  },
+  {
+    "id": "living_room",
+    "title": "Living Room",
+    "setting": "One welcoming living room from a child's eye level, broad plain colorful surfaces, a window and a low armchair.",
+    "targets": {"box": "a closed red cardboard box in the lower left", "wall": "a large softly painted pastel blue wall surface high in the right half", "floor": "a broad unobstructed section of warm wood plank floor in the lower center", "table": "a clear, low wooden table on the right with its top and legs visible"}
+  },
+  {
+    "id": "people",
+    "title": "Neighborhood Fair",
+    "setting": "Eye-level scene in a neighborhood fair where a school information booth and a small health booth sit at opposite ends of one square. Characters are easy to differentiate, warm and welcoming.",
+    "targets": {"boy": "one boy with a yellow cap in the lower left playing with a pinwheel", "girl": "one girl in a purple dress in the lower right", "friend": "two children together in the center greeting with a friendly high-five", "teacher": "a teacher with a book and small easel in the upper left by a school booth", "doctor": "a doctor with a white coat and a clearly visible stethoscope in the upper right by a health booth"}
+  },
+  {
+    "id": "body",
+    "title": "Move Your Body",
+    "setting": "An eye-level full-body illustration of one cheerful fully clothed child doing a simple warmup at a playground, pant legs ending above the ankles and barefoot on a mat. The child's raised left hand is well separated from the head, other arm stretched sideways, and one bent leg separates the feet.",
+    "targets": {"hand": "the raised open hand with all fingers visible in the upper left", "head": "the head centered high above the torso", "arm": "the forearm extended sideways to the right", "leg": "the clearly bent lower leg near the left of the body", "foot": "one bare foot standing on the mat, unobstructed, toward the lower right"}
+  },
+  {
+    "id": "face",
+    "title": "Look at a Face",
+    "setting": "Close eye-level portrait of one fully clothed cheerful child in a bright mirror setting, no other faces or reflections, no props covering the face. The face fills most of the horizontal picture, simple shapes and a broad open smile.",
+    "targets": {"eye": "large clearly separate left eye", "ear": "fully visible right ear, not covered by hair", "nose": "distinct nose centered on the face", "mouth": "bottom lip of the open smiling mouth", "face": "clear broad cheek on the left, away from the mouth and eye", "hair": "large sweeping lock of hair across the top", "teeth": "wide visible row of teeth in the open smile clearly separated from the lower lip"}
+  },
+  {
+    "id": "transport",
+    "title": "On the Move",
+    "setting": "Eye-level wide view along a single riverfront with a road, bicycle path, bridge, and railroad in the distance, all drawn as one coherent urban landscape.",
+    "targets": {"car": "a small red car on the left foreground street", "bus": "a large yellow school bus on the right midground street", "bike": "one blue bicycle in side view by the lower right path", "boat": "a small white sailboat on the water on the left", "train": "a locomotive with at least two rail cars on the distant bridge across the center"}
+  },
+  {
+    "id": "produce",
+    "title": "Fruit and Vegetables",
+    "setting": "Straight-on eye-level view of one cheerful farmer's produce stand. Use two shallow shelves with seven large, clearly separated groups and no clutter, not a collage.",
+    "targets": {"apple": "red apples on the far upper left", "banana": "yellow bananas on the upper center-left", "orange": "round orange fruit on the upper center-right", "pear": "light green pears on the far upper right", "grape": "a purple bunch of grapes in the lower left", "tomato": "bright red tomatoes with green stems in the lower middle", "onion": "golden onions with papery tops in the lower right"}
+  },
+  {
+    "id": "meal",
+    "title": "Kitchen Prep",
+    "setting": "A home kitchen at a child's eye level, with a broad worktop where four ingredients are separated in the same scene.",
+    "targets": {"bread": "a sliced loaf of bread on a cutting board on the far left", "rice": "a blue bowl full of visible white cooked rice center-left", "egg": "one white egg beside a small open egg carton center-right", "meat": "a child-friendly stylized raw piece of steak with pale edge on a clean plate on the far right"}
+  },
+  {
+    "id": "desserts",
+    "title": "Dessert Counter",
+    "setting": "A cheerful bakery counter, eye level, with six clean display spots along one counter and shelf; no confusing extra desserts.",
+    "targets": {"cake": "a tall frosted layer cake with one strawberry on the upper left", "cookie": "round chocolate chip cookies on the upper middle", "chocolate": "a segmented chocolate bar on the upper right", "pie": "a distinct low lattice-top pie on the lower left", "candy": "a small bowl of colorful wrapped candies on the lower center", "ice cream": "a scoop of pink ice cream in a waffle cone held upright on the lower right"}
+  },
+  {
+    "id": "desk",
+    "title": "School Desk",
+    "setting": "Eye-level three-quarter view of one school desk and chair with a broad, nearly frontal desktop. All stationery intentionally spaced in a single natural arrangement.",
+    "targets": {"desk": "the front of the wooden school desk, its edge and legs clear in the lower center", "paper": "a plain blank white sheet lying on the left", "pencil": "a sharpened yellow wooden pencil with pink top lying by itself near the foreground edge", "rubber": "a chunky pink rectangular eraser clearly separate from the pencil", "photo": "a framed photograph of a dog standing toward the back left", "card": "a folded purple greeting card with a heart icon standing toward the back right", "pen": "one dark blue fountain pen with a prominent capped clip far apart from the pencil", "bag": "a bright green school backpack hanging at the right of the desk"}
+  },
+  {
+    "id": "sky",
+    "title": "Night Sky",
+    "setting": "A serene early night horizon seen at eye level. The upper three quarters are spacious dark blue sky above barely visible hills.",
+    "targets": {"sky": "a broad uninterrupted medium blue patch of sky in the left center, without a prominent individual object", "moon": "one large yellow crescent moon in the upper left", "star": "one especially distinct large five-point gold star in the upper right, with only tiny decorative dots far from it"}
+  },
+  {
+    "id": "toy_room",
+    "title": "Toy Room",
+    "setting": "Eye-level view of a cozy children's playroom with soft rug and shelves. Toys are placed on surfaces naturally, separate from one another, not shown as icons.",
+    "targets": {"toy": "a wooden stacking ring toy by itself on a left shelf", "ball": "a striped bouncy ball on the lower left floor", "doll": "a cloth doll dressed in purple on the center right shelf", "kite": "a distinct colorful diamond kite with ribbon hanging in the upper right", "robot": "a smiling boxy toy robot standing alone in the lower right"}
+  },
+  {
+    "id": "bedroom",
+    "title": "Bedroom",
+    "setting": "An eye-level view of one cozy bedroom in soft daytime light. The mattress frame is visible, pillow and blanket intentionally far apart from one another.",
+    "targets": {"bed": "the visible wooden bed frame and open left portion of the mattress", "pillow": "a large cream pillow at the upper left head of the bed", "blanket": "a bright patterned folded blanket at the lower right foot of the bed", "chair": "a distinct round child-sized chair on the right floor", "lamp": "a small yellow table lamp on a bedside stand at the left edge", "clock": "a clearly recognizable red analog clock high on the right wall"}
+  },
+  {
+    "id": "bathroom",
+    "title": "Bathroom",
+    "setting": "A single bright tidy bathroom, viewed straight in through its open doorway at eye level. All items are large and have clean silhouettes.",
+    "targets": {"bathroom": "the doorway and bathtub/shower zone in the back-left, a clear visual symbol of the room", "soap": "a pink bar of soap resting on a separate dish", "towel": "a large folded yellow bath towel hanging on the far right wall", "bucket": "one red bucket with a handle on the lower left floor", "shampoo": "one rounded green shampoo bottle on the far left bathtub ledge", "toothbrush": "one blue toothbrush with the bristle head clearly visible in a cup by the sink on the right"}
+  },
+  {
+    "id": "drinks",
+    "title": "Drinks Table",
+    "setting": "One eye-level view of an inviting kitchen counter and a pitcher station. The three target drinks are clearly spaced across the same scene, no type labels or text.",
+    "targets": {"milk": "an open milk carton beside a glass containing opaque white milk on the left", "water": "a transparent jug with clear slightly blue water in the center", "juice": "a glass of bright orange juice with a sliced orange beside it on the right"}
+  },
+  {
+    "id": "clothes",
+    "title": "Dressing Room",
+    "setting": "Eye-level view into one cheerful children's closet with a rail, shelf and lower floor. Eight items placed clearly apart in this one open dressing room.",
+    "targets": {"shoe": "a pair of red shoes on the far lower left", "shirt": "a mint green long-sleeved collared button-up on the left of the rail", "hat": "a yellow wide-brim hat on the high shelf", "coat": "a thick orange winter coat with big pockets on the far right of the rail", "sock": "two striped purple socks on the lower right shelf", "dress": "a pink dress with a skirt in the middle of the rail", "T-shirt": "a light blue short-sleeve T-shirt with no collar clearly separate from the other shirt", "trousers": "a pair of long dark blue trousers hanging lower down with both legs visible"}
+  },
+  {
+    "id": "farm_animals",
+    "title": "Farm Animals",
+    "setting": "Eye-level farmyard with one red barn, low grassy hill, curved fence and tiny pond. All seven animals clearly separated in the same coherent landscape.",
+    "targets": {"cow": "one black-and-white cow by the fence on the left", "pig": "one pink pig in the lower left", "sheep": "a fluffy white sheep in the center foreground", "horse": "a large brown horse near the barn in the back right", "chicken": "a round hen with red comb in the lower center-right", "rabbit": "a little rabbit with upright ears far right foreground", "duck": "a yellow-billed white duck beside the pond on the mid-right"}
+  },
+  {
+    "id": "wild_animals",
+    "title": "Wildlife Storybook",
+    "setting": "Eye-level view of a playful storybook nature reserve: grass clearing on the left and center, trees framing it, and a shallow pool on the right. Nine distinct animals, do not overlap their faces or silhouettes. Bright and friendly, no danger or violence.",
+    "targets": {"bear": "a gentle brown bear in the mid-left", "tiger": "an orange black-striped tiger in the lower left", "monkey": "a brown monkey perched on a leafy branch high on the right", "elephant": "a blue-gray elephant in the upper left distance", "giraffe": "a tall spotted yellow giraffe centered at the back", "hippo": "a purple-gray hippo rising by the pool on the right", "snake": "a green coiled snake among stones around the bottom center", "lizard": "a small orange four-legged lizard with a long tail on a foreground rock on the right", "monster": "one friendly little mint-colored furry storybook creature with horns behind a shrub in the middle"}
+  },
+  {
+    "id": "pond_animals",
+    "title": "Garden Pond",
+    "setting": "An eye-level family garden by a clear shallow pond. Near bank, distant bough and stepping stones create distinct open spaces in one coherent view; seven separate subjects.",
+    "targets": {"cat": "an orange domestic cat sitting by a low fence in the left midground", "bird": "a small blue bird perched on the upper left bough", "dog": "a tan dog with floppy ears to the right of the path", "fish": "one visibly orange fish just under the clear pond water on the right", "frog": "one green frog on a lily pad in the middle", "mouse": "one white mouse alone by a large stone in the lower left", "mice": "exactly three gray mice grouped together beside a log in the lower right, clearly apart from the single mouse"}
+  }
+]

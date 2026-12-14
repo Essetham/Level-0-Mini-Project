@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: desserts
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 130ae9e8173e09c44b7d364ae0d55418, type: 3}
+  maskAtlas: {fileID: 2800000, guid: e3447599c3f04ec4d8d2d1ac48eea2af, type: 3}
+  targets:
+  - answer: 168
+    label: cake
+    labelZh: "\u86CB\u7CD5"
+    center: {x: 0.256, y: 0.71}
+    boundsSize: {x: 0.2015, y: 0.3224}
+  - answer: 169
+    label: cookie
+    labelZh: "\u997C\u5E72"
+    center: {x: 0.466, y: 0.621}
+    boundsSize: {x: 0.1847, y: 0.197}
+  - answer: 172
+    label: chocolate
+    labelZh: "\u5DE7\u514B\u529B"
+    center: {x: 0.683, y: 0.698}
+    boundsSize: {x: 0.194, y: 0.3582}
+  - answer: 173
+    label: pie
+    labelZh: "\u9985\u997C"
+    center: {x: 0.233, y: 0.308}
+    boundsSize: {x: 0.319, y: 0.2478}
+  - answer: 174
+    label: candy
+    labelZh: "\u7CD6\u679C"
+    center: {x: 0.553, y: 0.347}
+    boundsSize: {x: 0.1716, y: 0.1522}
+  - answer: 175
+    label: ice cream
+    labelZh: "\u51B0\u6DC7\u6DCB"
+    center: {x: 0.82, y: 0.536}
+    boundsSize: {x: 0.1511, y: 0.4687}

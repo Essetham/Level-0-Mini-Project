@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: desk
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: c5c1c98d23ffc3a458cd7ba869a33f0d, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 607a143a56ef9904cb760cef3b41af27, type: 3}
+  targets:
+  - answer: 179
+    label: desk
+    labelZh: "\u8BFE\u684C"
+    center: {x: 0.257, y: 0.372}
+    boundsSize: {x: 0.8265, y: 0.8149}
+  - answer: 180
+    label: paper
+    labelZh: "\u7EB8"
+    center: {x: 0.323, y: 0.6}
+    boundsSize: {x: 0.2705, y: 0.1701}
+  - answer: 181
+    label: pencil
+    labelZh: "\u94C5\u7B14"
+    center: {x: 0.482, y: 0.544}
+    boundsSize: {x: 0.1287, y: 0.1045}
+  - answer: 182
+    label: rubber
+    labelZh: "\u6A61\u76AE"
+    center: {x: 0.725, y: 0.572}
+    boundsSize: {x: 0.0746, y: 0.0776}
+  - answer: 183
+    label: photo
+    labelZh: "\u7167\u7247"
+    center: {x: 0.401, y: 0.769}
+    boundsSize: {x: 0.0989, y: 0.1821}
+  - answer: 184
+    label: card
+    labelZh: "\u5361\u7247"
+    center: {x: 0.687, y: 0.725}
+    boundsSize: {x: 0.1343, y: 0.2269}
+  - answer: 185
+    label: pen
+    labelZh: "\u94A2\u7B14"
+    center: {x: 0.589, y: 0.625}
+    boundsSize: {x: 0.1325, y: 0.0746}
+  - answer: 186
+    label: bag
+    labelZh: "\u5305"
+    center: {x: 0.856, y: 0.238}
+    boundsSize: {x: 0.1866, y: 0.4388}

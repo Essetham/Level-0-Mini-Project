@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: wild_animals
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 29531c1aaff39e544bf5300caa007c81, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 5cd0ca9e52b070a40b040d05ae6e31d2, type: 3}
+  targets:
+  - answer: 55
+    label: bear
+    labelZh: "\u718A"
+    center: {x: 0.336, y: 0.503}
+    boundsSize: {x: 0.2015, y: 0.2448}
+  - answer: 59
+    label: tiger
+    labelZh: "\u8001\u864E"
+    center: {x: 0.167, y: 0.255}
+    boundsSize: {x: 0.2332, y: 0.2239}
+  - answer: 60
+    label: monkey
+    labelZh: "\u7334\u5B50"
+    center: {x: 0.779, y: 0.782}
+    boundsSize: {x: 0.1026, y: 0.209}
+  - answer: 61
+    label: elephant
+    labelZh: "\u5927\u8C61"
+    center: {x: 0.19, y: 0.671}
+    boundsSize: {x: 0.1511, y: 0.1672}
+  - answer: 62
+    label: giraffe
+    labelZh: "\u957F\u9888\u9E7F"
+    center: {x: 0.584, y: 0.716}
+    boundsSize: {x: 0.125, y: 0.3194}
+  - answer: 63
+    label: hippo
+    labelZh: "\u6CB3\u9A6C"
+    center: {x: 0.807, y: 0.373}
+    boundsSize: {x: 0.2425, y: 0.2507}
+  - answer: 64
+    label: snake
+    labelZh: "\u86C7"
+    center: {x: 0.536, y: 0.162}
+    boundsSize: {x: 0.1698, y: 0.1731}
+  - answer: 65
+    label: lizard
+    labelZh: "\u8725\u8734"
+    center: {x: 0.847, y: 0.153}
+    boundsSize: {x: 0.1287, y: 0.1642}
+  - answer: 66
+    label: monster
+    labelZh: "\u602A\u7269"
+    center: {x: 0.64, y: 0.526}
+    boundsSize: {x: 0.0522, y: 0.0776}

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f8d1579655a7045a2b2d70022da40b, type: 3}
+  m_Name: pond_animals
+  m_EditorClassIdentifier: 
+  artwork: {fileID: 21300000, guid: 87db16dd0b0f292449f85fc195f06871, type: 3}
+  maskAtlas: {fileID: 2800000, guid: 3ffe7d0611ace6043af9ac63231930f2, type: 3}
+  targets:
+  - answer: 46
+    label: cat
+    labelZh: "\u732B"
+    center: {x: 0.148, y: 0.479}
+    boundsSize: {x: 0.1157, y: 0.2179}
+  - answer: 47
+    label: bird
+    labelZh: "\u9E1F"
+    center: {x: 0.155, y: 0.877}
+    boundsSize: {x: 0.1213, y: 0.1164}
+  - answer: 48
+    label: dog
+    labelZh: "\u72D7"
+    center: {x: 0.875, y: 0.692}
+    boundsSize: {x: 0.1679, y: 0.1672}
+  - answer: 49
+    label: fish
+    labelZh: "\u9C7C\uFF1B\u9C7C\u8089\uFF08\u98DF\u6750\uFF09"
+    center: {x: 0.767, y: 0.382}
+    boundsSize: {x: 0.1343, y: 0.1045}
+  - answer: 57
+    label: frog
+    labelZh: "\u9752\u86D9"
+    center: {x: 0.599, y: 0.477}
+    boundsSize: {x: 0.0728, y: 0.1045}
+  - answer: 67
+    label: mouse
+    labelZh: "\u8001\u9F20"
+    center: {x: 0.208, y: 0.267}
+    boundsSize: {x: 0.1007, y: 0.1493}
+  - answer: 68
+    label: mice
+    labelZh: "\u8001\u9F20\uFF08\u590D\u6570\uFF09"
+    center: {x: 0.831, y: 0.121}
+    boundsSize: {x: 0.2836, y: 0.2269}
