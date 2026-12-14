@@ -587,7 +587,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -8}
+  m_AnchoredPosition: {x: 0, y: -25.3}
   m_SizeDelta: {x: -36, y: 36}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &1717791541979109610
@@ -640,7 +640,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -915,10 +915,6 @@ MonoBehaviour:
   config:
     scene: {fileID: 0}
     correctAnswer: 0
-    outlineEnabled: 1
-    outlineColor: {r: 1, g: 0.85, b: 0.25, a: 1}
-    outlineWidth: 1.5
-    outlineOpacity: 0.95
     openingGlowEnabled: 1
     openingGlowColor: {r: 1, g: 0.96, b: 0.82, a: 1}
     openingGlowIntensity: 0.3

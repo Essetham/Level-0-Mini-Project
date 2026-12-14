@@ -355,9 +355,6 @@ namespace L0Demo.V14
                 CancelSearchInteraction();
         }
 
-        private string _labelExtentText;
-        private float _labelHalfW = 60f;
-        private float _labelHalfH = 16f;
         private RectTransform _dockTray;
         private bool _dockPolished;
 
@@ -525,10 +522,10 @@ namespace L0Demo.V14
             _desiredOffset = desiredOffset;
             _desiredHalfHeight = desiredHalfHeight;
 
-            UpdateFocusLabel(focusedTarget, rect);
+            UpdateFocusLabel(focusedTarget);
         }
 
-        private void UpdateFocusLabel(L0SceneSearchTarget focusedTarget, Rect rect)
+        private void UpdateFocusLabel(L0SceneSearchTarget focusedTarget)
         {
             bool show = focusedTarget != null;
             if (focusLabel == null || focusLabelRoot == null) return;
@@ -542,29 +539,16 @@ namespace L0Demo.V14
             string en = focusedTarget.label ?? string.Empty;
             string zh = focusedTarget.labelZh ?? string.Empty;
             focusLabel.text = zh.Length > 0 ? en + "\n" + zh : en;
-            // readable lens edge, clamped inside the artwork frame bounds using the
-            // label's real half extents so wide bilingual text cannot escape the frame.
-            // extents are cached per text change — never re-measured per pointer move
-            if (focusLabel.text != _labelExtentText)
-            {
-                _labelExtentText = focusLabel.text;
-                focusLabel.ForceMeshUpdate();
-                Vector2 pref = focusLabel.GetPreferredValues(focusLabel.text);
-                float realW = focusLabelRoot != null ? focusLabelRoot.rect.width * 0.5f : 0f;
-                float realH = focusLabelRoot != null ? focusLabelRoot.rect.height * 0.5f : 0f;
-                _labelHalfW = Mathf.Max(40f, realW, pref.x * 0.5f + 14f);
-                _labelHalfH = Mathf.Max(14f, realH, pref.y * 0.5f + 8f);
-            }
-            float halfW = _labelHalfW;
-            float halfH = _labelHalfH;
-            Vector2 pos = _lensCenterLocal + new Vector2(0f, -(lensRadius + 22f));
-            // degenerate window (frame smaller than the label) falls back to rect center
-            if (rect.xMin + halfW > rect.xMax - halfW) pos.x = rect.center.x;
-            else pos.x = Mathf.Clamp(pos.x, rect.xMin + halfW, rect.xMax - halfW);
-            if (rect.yMin + halfH > rect.yMax - halfH) pos.y = rect.center.y;
-            else pos.y = Mathf.Clamp(pos.y, rect.yMin + halfH, rect.yMax - halfH);
-            focusLabelRoot.anchoredPosition = pos;
+            // free-floating: fixed 8-unit gap below the lens rim, never clamped to the
+            // artwork frame. computed in artwork local space then converted through
+            // world space, so placement is independent of the label's actual parent.
+            float frameScaleY = Mathf.Max(0.0001f, artworkFrame.lossyScale.y);
+            float halfH = focusLabelRoot.rect.height * 0.5f * focusLabelRoot.lossyScale.y / frameScaleY;
+            Vector2 local = _lensCenterLocal + new Vector2(0f, -(lensRadius + LabelGapBelowLens + halfH));
+            focusLabelRoot.position = artworkFrame.TransformPoint(local);
         }
+
+        private const float LabelGapBelowLens = 8f;
 
         private void LateUpdate()
         {

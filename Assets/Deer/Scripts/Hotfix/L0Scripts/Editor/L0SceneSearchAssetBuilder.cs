@@ -284,7 +284,7 @@ namespace L0Demo.V14.EditorTools
             for (int i = 0; i < scene.targets.Length; i++)
             {
                 var t = scene.targets[i];
-                string typePath = InteractionDir + "/" + L0InteractionTypeExporter.WordCardFileName("点选", t.label) + ".asset";
+                string typePath = InteractionDir + "/" + L0InteractionTypeExporter.WordCardFileName("放大镜找物", t.label) + ".asset";
                 var existing = AssetDatabase.LoadMainAssetAtPath(typePath);
                 if (existing != null && !(existing is L0InteractionType))
                 {

@@ -320,6 +320,30 @@ namespace L0Demo.V14.EditorTools
                 "Parallel Animation WordCard InteractionTypes");
         }
 
+        // interaction category for asset filenames, authored from the exact
+        // controllerKind + parallel count — never falls back to the legacy manifest
+        // cardType field. unknown kinds return null so callers skip with a warning.
+        private static string GetInteractionCategory(L0WordCardSpecItem item)
+        {
+            string baseName;
+            switch (item.controllerKind)
+            {
+                case "Tap": baseName = "点击动画"; break;
+                case "ToggleTap": baseName = "点击切换"; break;
+                case "Hold": baseName = "长按动画"; break;
+                case "HoldRelease": baseName = "长按释放"; break;
+                case "Slider": baseName = "滑动切换"; break;
+                case "Drag": baseName = "拖拽匹配"; break;
+                case "MultiDrag": baseName = "多目标拖拽"; break;
+                case "Counter": baseName = "点击计数"; break;
+                case "ScratchColor": baseName = "选色上色"; break;
+                case "ScratchWipe": baseName = "擦除变换"; break;
+                default: return null;
+            }
+            bool parallel = item.parallelImageAssetPaths != null && item.parallelImageAssetPaths.Length >= 2;
+            return parallel ? "联动" + baseName : baseName;
+        }
+
         private static void BuildWordCards(Func<L0WordCardSpecItem, bool> filter, string label)
         {
             string projectRoot = Directory.GetParent(Application.dataPath)?.FullName ?? Directory.GetCurrentDirectory();
@@ -406,7 +430,13 @@ namespace L0Demo.V14.EditorTools
             foreach (var item in specList.items)
             {
                 if (filter != null && !filter(item)) continue;
-                string assetPath = OutputWordCardsDir + "/" + L0InteractionTypeExporter.WordCardFileName(item.cardType, item.word) + ".asset";
+                string category = GetInteractionCategory(item);
+                if (category == null)
+                {
+                    Debug.LogWarning("[L0WordCard] Skipping word '" + item.word + "': unknown controllerKind '" + item.controllerKind + "' (no interaction category)");
+                    continue;
+                }
+                string assetPath = OutputWordCardsDir + "/" + L0InteractionTypeExporter.WordCardFileName(category, item.word) + ".asset";
                 var asset = AssetDatabase.LoadAssetAtPath<L0InteractionType>(assetPath);
                 bool isNew = asset == null;
                 if (isNew) asset = ScriptableObject.CreateInstance<L0InteractionType>();
