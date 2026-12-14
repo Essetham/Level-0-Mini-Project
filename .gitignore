@@ -21,6 +21,8 @@
 *.mdb
 *.opendb
 *.VC.db
+__pycache__/
+*.pyc
 
 .vs/
 .vscode/

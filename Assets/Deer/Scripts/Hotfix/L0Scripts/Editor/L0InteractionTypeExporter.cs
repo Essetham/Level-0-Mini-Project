@@ -168,7 +168,7 @@ namespace L0Demo.V14.EditorTools
                 var usedNames = new HashSet<string>();
                 foreach (var ctrl in controllers)
                 {
-                    string baseName = SanitizeFileName(ctrl.gameObject.name);
+                    string baseName = ComponentFileName(ctrl.gameObject.name);
                     string name = baseName;
                     int suffix = 2;
                     while (!usedNames.Add(name)) name = baseName + "_" + suffix++;
@@ -196,6 +196,20 @@ namespace L0Demo.V14.EditorTools
             foreach (var root in scene.GetRootGameObjects())
                 result.AddRange(root.GetComponentsInChildren<L0PopupTemplateController>(true));
             return result;
+        }
+
+        // shared interaction-type asset naming: 词卡_{cardType}_{word} for word cards,
+        // 组件_-prefixed for direct component types; both preserve original case/space/hyphen
+        public static string WordCardFileName(string cardType, string word)
+        {
+            return SanitizeFileName("词卡_" + (cardType ?? string.Empty) + "_" + (word ?? string.Empty));
+        }
+
+        public static string ComponentFileName(string name)
+        {
+            if (string.IsNullOrEmpty(name)) name = "L0InteractionType";
+            if (!name.StartsWith("组件_")) name = "组件_" + name;
+            return SanitizeFileName(name);
         }
 
         private static string SanitizeFileName(string name)

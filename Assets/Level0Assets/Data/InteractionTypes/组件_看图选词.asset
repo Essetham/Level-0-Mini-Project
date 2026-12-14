@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc8f98819d1a81d4e91538b0b0cc3b5e, type: 3}
-  m_Name: "\u770B\u56FE\u9009\u8BCD"
+  m_Name: "\u7ec4\u4ef6_\u770b\u56fe\u9009\u8bcd"
   m_EditorClassIdentifier: 
   templateConfig:
     title: "\u4E92\u52A8\u7EC3\u4E60"
