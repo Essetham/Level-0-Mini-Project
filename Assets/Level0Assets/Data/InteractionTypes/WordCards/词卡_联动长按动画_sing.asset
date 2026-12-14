@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc8f98819d1a81d4e91538b0b0cc3b5e, type: 3}
+  m_Name: "\u8bcd\u5361_\u8054\u52a8\u957f\u6309\u52a8\u753b_sing"
+  m_EditorClassIdentifier: 
+  templateConfig:
+    title: "sing \xB7 \u5531\u6B4C"
+    enablePassCondition: 1
+    passDismissDelay: 1
+    dismissSlideDuration: 0.42
+    enableEnterAnimation: 1
+    enterSlideDistance: 680
+    useCustomLayout: 1
+    customPanelSize: {x: 428, y: 340}
+    customContentSize: {x: 372, y: 228}
+    customContentAnchoredPosition: {x: 0, y: -85}
+  modules:
+  - modulePrefab: {fileID: 6072822848664408502, guid: 3a47ceff59ff56840a3052f79bba80e4, type: 3}
+    moduleConfig:
+      rid: 651444425418343075
+    moduleLayout:
+      useCustomLayout: 1
+      anchorMin: {x: 0.5, y: 1}
+      anchorMax: {x: 0.5, y: 1}
+      pivot: {x: 0.5, y: 0.5}
+      anchoredPosition: {x: -96, y: -74}
+      sizeDelta: {x: 180, y: 148}
+      localScale: {x: 1, y: 1, z: 1}
+  - modulePrefab: {fileID: 6072822848664408502, guid: 3a47ceff59ff56840a3052f79bba80e4, type: 3}
+    moduleConfig:
+      rid: 651444425418343076
+    moduleLayout:
+      useCustomLayout: 1
+      anchorMin: {x: 0.5, y: 1}
+      anchorMax: {x: 0.5, y: 1}
+      pivot: {x: 0.5, y: 0.5}
+      anchoredPosition: {x: 96, y: -74}
+      sizeDelta: {x: 180, y: 148}
+      localScale: {x: 1, y: 1, z: 1}
+  - modulePrefab: {fileID: 320000000007, guid: cf685c0953c34149850f8be8e870fa8e, type: 3}
+    moduleConfig:
+      rid: 651444425418343077
+    moduleLayout:
+      useCustomLayout: 0
+      anchorMin: {x: 0.5, y: 0.5}
+      anchorMax: {x: 0.5, y: 0.5}
+      pivot: {x: 0.5, y: 0.5}
+      anchoredPosition: {x: 0, y: 0}
+      sizeDelta: {x: 360, y: 156}
+      localScale: {x: 1, y: 1, z: 1}
+  - modulePrefab: {fileID: 330000000007, guid: 509ac41cdfc24526ae68f6e52dd23947, type: 3}
+    moduleConfig:
+      rid: 651444425418343078
+    moduleLayout:
+      useCustomLayout: 1
+      anchorMin: {x: 0.5, y: 1}
+      anchorMax: {x: 0.5, y: 1}
+      pivot: {x: 0.5, y: 0.5}
+      anchoredPosition: {x: 0, y: -186}
+      sizeDelta: {x: 220, y: 56}
+      localScale: {x: 1, y: 1, z: 1}
+  references:
+    version: 2
+    RefIds:
+    - rid: 651444425418343075
+      type: {class: L0ViewImageSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        sprite: {fileID: 21300000, guid: 97269cae3294af54baafcdb9303b4476, type: 3}
+        useSpriteSheetAnimation: 1
+        columns: 2
+        rows: 2
+        fps: 4
+        customFrames: []
+        replayAudio: {fileID: 8300000, guid: afef7afea9216404abe2b19c3ff87c1d, type: 3}
+        reverseSequenceFrames: 0
+    - rid: 651444425418343076
+      type: {class: L0ViewImageSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        sprite: {fileID: 21300000, guid: 3bc077baaf4168a4695aa814f1b7389f, type: 3}
+        useSpriteSheetAnimation: 1
+        columns: 2
+        rows: 2
+        fps: 4
+        customFrames: []
+        replayAudio: {fileID: 8300000, guid: afef7afea9216404abe2b19c3ff87c1d, type: 3}
+        reverseSequenceFrames: 0
+    - rid: 651444425418343077
+      type: {class: L0AudioControllerSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        targetMode: 1
+        playAnimation: 1
+        playAudio: 1
+        audioOverride: {fileID: 0}
+        attachBottomRightOffset: {x: -26, y: 26}
+    - rid: 651444425418343078
+      type: {class: L0ButtonControllerSettings, ns: L0Demo.V14, asm: L0Scripts.Runtime}
+      data:
+        targetMode: 1
+        playAnimation: 1
+        playAudio: 1
+        audioOverride: {fileID: 0}
+        interactionMode: 0
+        buttonLabel: "\u6309\u4F4F\u4E0D\u653E \xB7 sing"
+        quickTapMaxSeconds: 0.18
+        tapStartFrame: 0
+        tapEndFrame: 1
+        tapPlayDuration: 0.25
+        holdDurationSeconds: 1.2
+        holdStartFrame: 0
+        holdEndFrame: 3
+        releaseAfterHoldSeconds: 1.2
+        releaseStartFrame: 3
+        releaseEndFrame: 3
+        releasePlayDuration: 0.2
+        audioTiming: 3
+        passTrigger: 2
+        toggleOnQuickTap: 0
+        itemSprite: {fileID: 0}
+        slotRects: []
+        initialCount: 0
+        passHoldSeconds: 0.75
